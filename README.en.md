@@ -1,16 +1,16 @@
-# Kodaros — Landing Page Showcase
+# Kodaros, Landing Page Showcase
 
 **English** · [Português (Brasil)](README.md)
 
 **50 demo pages, each with its own niche-specific visual identity.**
 
-A project published on GitHub Pages to show real companies how a landing page can be built without a generic template — with a custom palette, hand-picked typography and content written for the business, not for SEO.
+A project published on GitHub Pages to show real companies how a landing page can be built without a generic template, with a custom palette, hand-picked typography and content written for the business, not for SEO.
 
 The hub follows the Kodaros identity: obsidian, warm ink and a single gold accent, with Instrument Serif for titles and Figtree for body text. Each page's cover is a real screenshot of its top.
 
 ## Structure
 
-```
+```text
 /
 ├── index.html              ← hub with splash, search, filter, grid and viewer
 ├── assets/
@@ -80,7 +80,7 @@ node tools/covers.mjs
 
 1. Push the repository
 2. On GitHub, Settings → Pages → Source: **Deploy from a branch**, branch `main`, folder `/ (root)`
-3. The `.nojekyll` is already at the root — Jekyll will not be triggered
+3. The `.nojekyll` is already at the root, Jekyll will not be triggered
 
 ## Covered niches
 

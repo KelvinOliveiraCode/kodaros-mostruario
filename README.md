@@ -1,16 +1,26 @@
-# Kodaros — Mostruário de Landing Pages
+# Kodaros, Mostruário de Landing Pages
 
 [English](README.en.md) · **Português (Brasil)**
 
 **50 páginas de demonstração, cada uma com a identidade visual do seu nicho.**
 
-Projeto publicado no GitHub Pages para mostrar a empresas reais como uma landing page pode ser construída sem template genérico — com paleta própria, tipografia escolhida a dedo e conteúdo escrito para o negócio, não para SEO.
+## O que é
+
+Mostruário público de 50 landing pages de demonstração, publicado no GitHub Pages, cada uma com paleta, tipografia e conteúdo escritos para um nicho de negócio.
+
+Projeto publicado no GitHub Pages para mostrar a empresas reais como uma landing page pode ser construída sem template genérico, com paleta própria, tipografia escolhida a dedo e conteúdo escrito para o negócio, não para SEO.
 
 O hub segue a identidade da Kodaros: obsidiana, tinta quente e um único sinal de ouro, com Instrument Serif nos títulos e Figtree no texto. A capa de cada página é um print real do topo dela.
 
+## Stack
+
+- HTML, CSS e JavaScript puros, sem framework.
+- Ferramentas de apoio em Node.js (`tools/*.mjs`): geração de SVG, validação, auditoria de contraste, capas e servidor local.
+- Publicação via GitHub Pages.
+
 ## Estrutura
 
-```
+```text
 /
 ├── index.html              ← hub com splash, busca, filtro, grid e viewer
 ├── assets/
@@ -80,7 +90,7 @@ node tools/covers.mjs
 
 1. Faça push do repositório
 2. No GitHub, Settings → Pages → Source: **Deploy from a branch**, branch `main`, pasta `/ (root)`
-3. O `.nojekyll` já está na raiz — o Jekyll não será acionado
+3. O `.nojekyll` já está na raiz, o Jekyll não será acionado
 
 ## Nichos cobertos
 
@@ -108,6 +118,18 @@ node tools/covers.mjs
 - Skip-link, lang pt-BR, meta description, demo notice e demo chip em todas
 - Nenhum rótulo abaixo de 11px; nenhum alvo de toque isolado abaixo de 24px
 - Tudo responde em 390px sem rolagem horizontal
+
+## Testes e qualidade
+
+O repositório tem validação mecânica própria, sem framework de teste.
+
+- `node tools/validate.mjs` percorre as páginas e reprova em erros de estrutura.
+- `node tools/contrast.mjs` audita contraste WCAG AA em todas as páginas e no hub.
+- Não há suíte de testes unitários nem integração contínua configurada.
+
+## Licença
+
+Este repositório não tem arquivo `LICENSE`. Projeto de demonstração de autoria de Kelvin Oliveira.
 
 ---
 
