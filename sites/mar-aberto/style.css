@@ -1,0 +1,26 @@
+/* Mar Aberto: tema light, estilo gallery. */
+:root {
+  --k-bg: #eef0f8;
+  --k-surface: #e3e6f4;
+  --k-surface-strong: #d7dcef;
+  --k-fg: #142033;
+  --k-muted: #52627a;
+  --k-line: #c3c9e3;
+  --k-accent: #1d9aba;
+  --k-accent-2: #b89024;
+  --k-accent-neutral: #52627a;
+  --k-ink: #f5f8fc;
+  --k-hdr: rgba(238, 240, 248, 0.92);
+  --k-status: #b89024;
+  --k-font-display: "Crimson Pro", Georgia, system-ui, sans-serif;
+  --k-font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

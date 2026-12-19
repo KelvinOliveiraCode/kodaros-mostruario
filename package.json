@@ -1,0 +1,15 @@
+{
+  "name": "kodaros-mostruario",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node -e \"console.log('Static site ready')\"",
+    "start": "node server.js",
+    "lint": "node --check server.js && node tools/validate.mjs"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

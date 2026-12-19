@@ -1,0 +1,26 @@
+/* Chave Mestra: tema dark, estilo brutalist. */
+:root {
+  --k-bg: #0f0d0a;
+  --k-surface: #1c1812;
+  --k-surface-strong: #28221a;
+  --k-fg: #f3ece4;
+  --k-muted: #b5a393;
+  --k-line: #3e3528;
+  --k-accent: #d09162;
+  --k-accent-2: #93b1a0;
+  --k-accent-neutral: #b5a393;
+  --k-ink: #18120e;
+  --k-hdr: rgba(15, 13, 10, 0.88);
+  --k-status: #93b1a0;
+  --k-font-display: "Lora", Georgia, system-ui, sans-serif;
+  --k-font-body: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

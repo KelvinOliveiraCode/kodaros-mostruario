@@ -1,0 +1,26 @@
+/* Barba de Ferro: tema light, estilo capsule. */
+:root {
+  --k-bg: #f2ece1;
+  --k-surface: #e7ddcd;
+  --k-surface-strong: #dbceb9;
+  --k-fg: #1c2230;
+  --k-muted: #5b5d63;
+  --k-line: #c9bca8;
+  --k-accent: #224f77;
+  --k-accent-2: #ab5427;
+  --k-accent-neutral: #5b5d63;
+  --k-ink: #f8f6f0;
+  --k-hdr: rgba(242, 236, 225, 0.92);
+  --k-status: #ab5427;
+  --k-font-display: "Fraunces", Georgia, system-ui, sans-serif;
+  --k-font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

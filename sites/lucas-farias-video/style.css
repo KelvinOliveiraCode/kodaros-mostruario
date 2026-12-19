@@ -1,0 +1,26 @@
+/* Lucas Farias: tema light, estilo swiss. */
+:root {
+  --k-bg: #f0f4f0;
+  --k-surface: #e2ebe2;
+  --k-surface-strong: #d4e0d4;
+  --k-fg: #19261b;
+  --k-muted: #4e6150;
+  --k-line: #bed0bf;
+  --k-accent: #2f6a61;
+  --k-accent-2: #a54a34;
+  --k-accent-neutral: #4e6150;
+  --k-ink: #f4f8f4;
+  --k-hdr: rgba(240, 244, 240, 0.92);
+  --k-status: #a54a34;
+  --k-font-display: "Outfit", Georgia, system-ui, sans-serif;
+  --k-font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

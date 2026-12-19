@@ -1,294 +1,430 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="light" data-style="atelier">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ateliê Lúmina — corte e cor com ficha técnica | Vila Madalena, São Paulo</title>
-<meta name="description" content="Salão de corte e coloração na Vila Madalena, desde 2011. Ficha técnica por cliente com química, comprimento e porosidade do fio. Corte a partir de R$ 120.">
+<title>Ateliê Lúmina, Cabelo e coloração</title>
+<meta name="description" content="Ateliê Lúmina: Corte e cor com ficha técnica do seu fio. Cabelo e coloração em Vila Madalena, São Paulo. Corte a partir de R$ 120.">
+<meta name="theme-color" content="#e6ece6">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Karla:wght@400;500;600;700&family=Azeret+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Azeret+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="top">
-  <div class="wrap top__in">
-    <p class="top__place mono">Vila Madalena · São Paulo · desde 2011</p>
-    <a class="top__brand" href="index.html">
-      <img class="top__mark" src="assets/mark.svg" alt="" width="64" height="64">
-      <span class="top__name">Ateliê Lúmina</span>
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Ateliê Lúmina, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Ateliê Lúmina</span>
     </a>
-    <nav class="top__nav" aria-label="Principal">
-      <a href="#servicos">Serviços</a>
-      <a href="#ficha">Ficha técnica</a>
-      <a href="#trabalhos">Trabalhos</a>
-      <a href="#agenda">Agenda</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Serviços</a>
+      <a href="#agenda">Horários</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#duvidas">Cuidados</a>
     </nav>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Agendar horário</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-atelie-lumina">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="conteudo">
+<div class="mobile-drawer" id="drawer-atelie-lumina">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Serviços</a>
+    <a href="#agenda">Horários</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#depoimentos">Avaliações</a>
+    <a href="#duvidas">Cuidados</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Agendar horário</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
+  </div>
+</div>
 
-  <section class="sec hero">
-    <div class="wrap">
-      <div class="hero__text">
-        <p class="eyebrow">Hora marcada, duas cadeiras</p>
-        <h1>Corte e cor com ficha técnica do seu fio</h1>
-        <p class="lede">Cada cliente daqui tem uma ficha: o que já foi aplicado, quanto o cabelo cresceu
-          desde a última visita e o que dá para manter sem quebrar o fio. A Lúcia lê a ficha antes de
-          pegar a tesoura.</p>
-        <div class="cluster hero__acts">
-          <a class="btn" href="#agenda">Marcar horário</a>
-          <a class="link-arrow" href="#servicos">Ver preços e duração
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <figure class="hero__art">
-        <img src="assets/hero.svg" alt="Linhas em tons de terracota e oliva sobre papel cru, como traços de cabelo" width="1200" height="900">
-        <figcaption>Rua Fradique Coutinho, 1.284 — duas quadras do metrô.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="sec sec--tight" id="servicos">
-    <div class="wrap">
-      <div class="sec__head center">
-        <h2>O que sai daqui pronto</h2>
-        <p class="lede">Preço fechado na cadeira, antes de começar, e o tempo reservado na agenda.
-          Se passar do combinado, o problema é nosso.</p>
-      </div>
-
-      <ul class="svc">
-        <li class="svc__row">
-          <div class="svc__main">
-            <h3>Corte</h3>
-            <p>Leitura de rosto, franja e rotina de segunda-feira. Finalização com o produto que você
-              já tem em casa, não com o que a gente quer vender.</p>
-          </div>
-          <p class="svc__time mono">1h</p>
-          <p class="svc__price">R$ 120</p>
-        </li>
-        <li class="svc__row">
-          <div class="svc__main">
-            <h3>Coloração</h3>
-            <p>Cobertura de brancos ou tonalização, com teste de mecha em 20 fios antes de aplicar.
-              A fórmula vai para a ficha com a marca e o volume.</p>
-          </div>
-          <p class="svc__time mono">2h a 2h30</p>
-          <p class="svc__price">R$ 280</p>
-        </li>
-        <li class="svc__row">
-          <div class="svc__main">
-            <h3>Mechas</h3>
-            <p>Abertura em papel, de dois a quatro tons. Quando o fio está frágil, a gente divide em
-              duas visitas com 15 dias entre elas — e explica por quê.</p>
-          </div>
-          <p class="svc__time mono">3h30</p>
-          <p class="svc__price">R$ 420</p>
-        </li>
-        <li class="svc__row">
-          <div class="svc__main">
-            <h3>Hidratação com diagnóstico</h3>
-            <p>Teste de porosidade e de elasticidade antes de escolher a máscara. Sai com o resultado
-              do teste anotado, não com promessa de brilho.</p>
-          </div>
-          <p class="svc__time mono">50 min</p>
-          <p class="svc__price">R$ 150</p>
-        </li>
-        <li class="svc__row">
-          <div class="svc__main">
-            <h3>Escova e finalização</h3>
-            <p>Para quem já é cliente ou para quem sai de um corte no mesmo dia. Com hora marcada,
-              sem fila de espera.</p>
-          </div>
-          <p class="svc__time mono">45 min</p>
-          <p class="svc__price">R$ 80</p>
-        </li>
-      </ul>
-      <p class="svc__note mono">Cabelo acima do ombro: +R$ 40 em mechas e coloração. Pagamento em
-        débito, crédito em até 2x ou Pix.</p>
-    </div>
-  </section>
-
-  <section class="sec ficha" id="ficha">
-    <div class="wrap split">
-      <div>
-        <h2>A ficha que muda o próximo corte</h2>
-        <p class="lede">A Lúcia Barbosa abriu o ateliê em 2011 e trouxe do salão antigo um hábito:
-          anotar tudo. Hoje são 1.400 fichas em ordem alfabética na gaveta da recepção — e é por isso
-          que quem volta depois de um ano não precisa explicar o próprio cabelo de novo.</p>
-        <ul class="list-check">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-            Química aplicada, marca e volume do oxidante
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-            Comprimento medido na nuca a cada visita
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-            O que não fazer — e até quando esperar
-          </li>
-        </ul>
-      </div>
-
-      <article class="record">
-        <header class="record__head">
-          <img src="assets/mark.svg" alt="" width="40" height="40">
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
           <div>
-            <p class="mono record__num">Ficha 1.204</p>
-            <h3>Marina Ruy</h3>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Beleza</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Cabelo e coloração</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Vila Madalena, São Paulo</span>
+    </div>
+            <h1 class="hero__title">Corte e cor com ficha técnica do seu fio</h1>
+            <p class="hero__lede">Cada atendimento registra química aplicada, histórico de corte e plano de manutenção.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Agendar horário</a>
+      <a class="btn btn--outline" href="#catalogo">Serviços</a>
+    </div>
           </div>
-        </header>
-        <dl class="record__rows">
-          <div><dt>Último atendimento</dt><dd>12 set 2026</dd></div>
-          <div><dt>Química</dt><dd>Coloração 7.3 + mechas abertas</dd></div>
-          <div><dt>Comprimento</dt><dd>34 cm na nuca</dd></div>
-          <div><dt>Porosidade</dt><dd>Alta nas pontas</dd></div>
-          <div><dt>Próxima visita</dt><dd>7 nov 2026</dd></div>
-        </dl>
-        <p class="record__note">Não descolorir a raiz antes de dezembro. Máscara de proteína a cada
-          duas lavagens, do meio às pontas.</p>
-        <footer class="record__foot">
-          <span class="mono">Responsável</span>
-          <span class="record__sign">Lúcia</span>
-        </footer>
-      </article>
-    </div>
-  </section>
-
-  <section class="sec" id="trabalhos">
-    <div class="wrap">
-      <div class="sec__head center">
-        <h2>O que passou pela cadeira em setembro</h2>
-        <p class="lede">Cada trabalho com o que foi feito de verdade: base, tempo de cadeira e o que
-          a cliente pediu para manter.</p>
+          
+    <aside class="specimen" aria-label="Destaques principais">
+      
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Ateliê Lúmina, Cabelo e coloração" width="960" height="540" referrerpolicy="no-referrer">
+        </div>
+      <div class="specimen__top">
+        <span>Seleção</span>
+        <strong>Corte a partir de R$ 120</strong>
       </div>
-
-      <div class="works">
-        <figure class="work">
-          <img src="assets/work-1.svg" alt="Mechas em tom mel sobre base escura" width="900" height="1200">
-          <figcaption><b>Mechas em mel</b>Base 6.0, quatro tons, 3h20 de cadeira. Pedido: manter o
-            comprimento e não clarear a raiz.</figcaption>
-        </figure>
-        <figure class="work">
-          <img src="assets/work-2.svg" alt="Corte bob curto com franja reta" width="1200" height="900">
-          <figcaption><b>Bob com franja reta</b>Corte a seco em cabelo ondulado, finalização com
-            difusor. 1h.</figcaption>
-        </figure>
-        <figure class="work">
-          <img src="assets/work-3.svg" alt="Coloração cobre em três tons" width="900" height="1200">
-          <figcaption><b>Cobre em duas visitas</b>Primeira para clarear, segunda quinze dias depois
-            para fechar o tom. R$ 420 + R$ 150 de hidratação.</figcaption>
-        </figure>
-        <figure class="work">
-          <img src="assets/work-4.svg" alt="Corte curto texturizado em cabelo fino" width="1200" height="900">
-          <figcaption><b>Curto texturizado</b>Para cabelo fino: camadas altas nas laterais, sem
-            volume artificial na nuca.</figcaption>
-        </figure>
+      <div class="specimen__list">
+        
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Corte feminino a seco</span><span class="specimen__row-sub">75 min</span></div>
+            <span class="specimen__row-val">R$ 160</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Corte de franja e contorno</span><span class="specimen__row-sub">30 min</span></div>
+            <span class="specimen__row-val">R$ 70</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Mechas em papel</span><span class="specimen__row-sub">4 horas</span></div>
+            <span class="specimen__row-val">R$ 580</span>
+          </div>
       </div>
-    </div>
-  </section>
-
-  <section class="sec sec--tight" id="depoimentos">
-    <div class="wrap">
-      <h2 class="center">Quem já tem ficha aberta</h2>
-      <div class="voices">
-        <blockquote class="voice">
-          <p>“Cheguei com o cabelo queimado de outra casa. Saí com um plano de seis meses, não com
-            promessa de milagre. Na terceira visita o fio já dobrava diferente.”</p>
-          <cite>Helena Prado, 38 anos, cliente desde 2019</cite>
-        </blockquote>
-        <blockquote class="voice">
-          <p>“Volto a cada oito semanas para retocar a raiz. Já chego sabendo o preço e a hora que
-            vou sair, porque está tudo na ficha antes de eu sentar.”</p>
-          <cite>Renata Salles, cliente desde 2022</cite>
-        </blockquote>
+    </aside>
+        </div>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Atendimento</dt>
+          <dd>Por hora marcada</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Duração média</dt>
+          <dd>90 a 180 min</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Manutenção</dt>
+          <dd>Ficha arquivada</dd>
+        </div>
+    </dl>
       </div>
-    </div>
-  </section>
+    </section>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Procedimentos</span>
+            <h2>Serviços, tempo e tabela clara</h2>
+          </div>
+          <p class="section__lead">Corte a partir de R$ 120. Filtre por categoria para consultar o que entra em cada opção.</p>
+        </div>
 
-  <section class="sec" id="agenda">
-    <div class="wrap agenda">
-      <div>
-        <h2>Agenda do ateliê</h2>
-        <p class="lede">Duas cadeiras e três profissionais: Lúcia no corte e na cor, Wesley nas
-          escovas e na hidratação, Nara na recepção e na agenda. Abre com duas semanas de
-          antecedência e fecha rápido no fim do mês.</p>
-        <dl class="hours">
-          <div><dt>Terça a sexta</dt><dd>9h às 19h</dd></div>
-          <div><dt>Sábado</dt><dd>8h às 18h</dd></div>
-          <div><dt>Domingo e segunda</dt><dd>Fechado</dd></div>
-        </dl>
-        <p class="muted">Tolerância de 15 minutos de atraso. Depois disso, a cadeira passa para quem
-          está na lista de espera.</p>
-      </div>
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-atelie-lumina">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Cortes">Cortes</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Coloração">Coloração</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Tratamentos">Tratamentos</button>
+        </div>
 
-      <div class="card visit">
-        <h3>Onde fica</h3>
-        <p>Rua Fradique Coutinho, 1.284 — Vila Madalena, São Paulo.<br>
-          Duas quadras da saída B do metrô Fradique Coutinho. Sem estacionamento próprio; tem
-          estacionamento no número 1.260.</p>
-        <dl class="visit__rows">
-          <div><dt>Telefone</dt><dd><a href="tel:+551130224418">(11) 3022-4418</a></dd></div>
-          <div><dt>WhatsApp</dt><dd><a href="tel:+5511991448802">(11) 99144-8802</a></dd></div>
-          <div><dt>E-mail</dt><dd><a href="mailto:oi@atelielumina.com.br">oi@atelielumina.com.br</a></dd></div>
-        </dl>
-        <a class="btn btn--block" href="tel:+5511991448802">Falar com a Nara no WhatsApp</a>
-        <p class="visit__note">Cancelamento sem custo até 8 horas antes do horário marcado.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap">
-      <div class="cta">
-        <h2>Se o seu cabelo tem histórico, a gente lê antes de cortar.</h2>
-        <p class="lede">Traga o nome do produto que usou nos últimos seis meses, se lembrar. Se não
-          lembrar, o teste de mecha resolve.</p>
-        <div class="cluster cta__acts">
-          <a class="btn" href="tel:+5511991448802">Marcar pelo WhatsApp</a>
-          <a class="link-arrow" href="#servicos">Ver a tabela de preços
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-          </a>
+        <div class="cards-grid" id="grid-atelie-lumina">
+          
+            <article class="item-card" data-group="Cortes">
+              <div class="item-card__meta">
+                <span>Cortes</span>
+                <span>75 min</span>
+              </div>
+              <h3>Corte feminino a seco</h3>
+              <p>Análise de caída natural, lavagem relaxante e finalização com difusor ou escova.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 160</span>
+                <span class="item-card__detail">Ateliê Lúmina</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Cortes">
+              <div class="item-card__meta">
+                <span>Cortes</span>
+                <span>30 min</span>
+              </div>
+              <h3>Corte de franja e contorno</h3>
+              <p>Ajuste rápido entre sessões mantendo a proporção do rosto.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 70</span>
+                <span class="item-card__detail">Ateliê Lúmina</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Coloração">
+              <div class="item-card__meta">
+                <span>Coloração</span>
+                <span>4 horas</span>
+              </div>
+              <h3>Mechas em papel</h3>
+              <p>Clareamento progressivo com teste de mecha prévio e tonalização personalizada.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 580</span>
+                <span class="item-card__detail">Ateliê Lúmina</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Coloração">
+              <div class="item-card__meta">
+                <span>Coloração</span>
+                <span>90 min</span>
+              </div>
+              <h3>Retoque de raiz</h3>
+              <p>Cobertura fiel ao tom da ficha técnica sem sobrecarregar o comprimento.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 240</span>
+                <span class="item-card__detail">Ateliê Lúmina</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Tratamentos">
+              <div class="item-card__meta">
+                <span>Tratamentos</span>
+                <span>60 min</span>
+              </div>
+              <h3>Reconstrução lipídica</h3>
+              <p>Reposição de massa e brilho para fios porosos ou sensibilizados por química.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 210</span>
+                <span class="item-card__detail">Ateliê Lúmina</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Tratamentos">
+              <div class="item-card__meta">
+                <span>Tratamentos</span>
+                <span>40 min</span>
+              </div>
+              <h3>Avaliação capilar</h3>
+              <p>Diagnóstico de elasticidade e cronograma realista de recuperação.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 90</span>
+                <span class="item-card__detail">Ateliê Lúmina</span>
+              </div>
+            </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
+    <section class="section" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Avaliações</span>
+            <h2>Resultados percebidos na rotina</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>Pela primeira vez saí com um loiro que não ressecou depois de três lavagens. A ficha técnica fez diferença na hora do retoque.</blockquote>
+              <figcaption>
+                <strong>Juliana Alves</strong>
+                <span>Cliente há 2 anos</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Cortei curto em outubro e o crescimento continuou alinhado até janeiro. Não precisei prender o cabelo em nenhum dia.</blockquote>
+              <figcaption>
+                <strong>Renata Costa</strong>
+                <span>Pinheiros</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Elas avisam quando uma química não vale a pena para o estado do fio. Isso gera confiança de verdade.</blockquote>
+              <figcaption>
+                <strong>Patrícia Duarte</strong>
+                <span>Perdizes</span>
+              </figcaption>
+            </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Especialistas</span>
+            <h2>Quem atende na cadeira</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Ateliê Lúmina.</p>
+        </div>
+        <div class="team-grid ">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">CN</div>
+              <h3>Camila Nogueira</h3>
+              <p class="team-card__role">Colorista sênior</p>
+              <p>Doze anos em colorimetria e correção de tons quentes e frios.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">BM</div>
+              <h3>Beatriz Mendes</h3>
+              <p class="team-card__role">Especialista em cortes</p>
+              <p>Formação em corte geométrico a seco e texturização de cachos.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">TR</div>
+              <h3>Tiago Rocha</h3>
+              <p class="team-card__role">Terapeuta capilar</p>
+              <p>Responsável por protocolos de couro cabeludo e reconstrução.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Atendimento</span>
+            <h2>Dias, encaixes e duração</h2>
+          </div>
+          <p class="section__lead">Terça a sábado, 9h às 20h. Atendimento em Vila Madalena, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>Terça e quarta</strong></td>
+                  <td class="is-gold">9h às 19h</td>
+                  <td>Cortes e tratamentos</td>
+                </tr>
+                <tr>
+                  <td><strong>Quinta e sexta</strong></td>
+                  <td class="is-gold">9h às 20h</td>
+                  <td>Coloração e mechas</td>
+                </tr>
+                <tr>
+                  <td><strong>Sábado</strong></td>
+                  <td class="is-gold">8h30 às 18h</td>
+                  <td>Agenda completa com reserva</td>
+                </tr>
+                <tr>
+                  <td><strong>Domingo e segunda</strong></td>
+                  <td class="is-gold">Fechado</td>
+                  <td>Organização técnica</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Cuidados</span>
+            <h2>Manutenção, reagendamento e produtos</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Preciso fazer teste de mecha antes de clarear?</summary>
+              <div class="faq-item__body">Sim. Toda cliente nova de coloração ou mechas passa por teste rápido antes de definir o tom e o orçamento final.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Quanto tempo dura o atendimento de mechas?</summary>
+              <div class="faq-item__body">Em média quatro horas, considerando preparação, pausa de clareamento, tonalização e tratamento final.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Vocês atendem cabelos cacheados e crespos?</summary>
+              <div class="faq-item__body">Sim. O corte pode ser feito a seco para respeitar o fator de encolhimento de cada curvatura.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Como funciona o reagendamento?</summary>
+              <div class="faq-item__body">Alterações com até 24 horas de antecedência não têm custo e podem ser feitas pelo telefone ou formulário.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Agendar horário</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Rua Harmonia, 412, Vila Madalena, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Terça a sábado, 9h às 20h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 3042 1840</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Camila Nogueira, Colorista e fundadora</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-atelie-lumina">Seu nome</label>
+                <input id="nome-atelie-lumina" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-atelie-lumina">Telefone ou email</label>
+                <input id="contato-atelie-lumina" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-atelie-lumina">Interesse principal</label>
+              <select id="opcao-atelie-lumina" name="opcao">
+                <option value="Corte feminino a seco">Corte feminino a seco (R$ 160)</option><option value="Corte de franja e contorno">Corte de franja e contorno (R$ 70)</option><option value="Mechas em papel">Mechas em papel (R$ 580)</option><option value="Retoque de raiz">Retoque de raiz (R$ 240)</option><option value="Reconstrução lipídica">Reconstrução lipídica (R$ 210)</option><option value="Avaliação capilar">Avaliação capilar (R$ 90)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-atelie-lumina">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-atelie-lumina" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Agendar horário</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap foot">
-    <div class="foot__brand">
-      <a class="top__brand" href="index.html">
-        <img class="top__mark" src="assets/mark.svg" alt="" width="64" height="64">
-        <span class="top__name">Ateliê Lúmina</span>
-      </a>
-      <p class="foot__line">Corte e coloração na Vila Madalena desde 2011. Rua Fradique Coutinho,
-        1.284 — São Paulo, SP.</p>
-      <p class="foot__line mono">(11) 3022-4418 · oi@atelielumina.com.br</p>
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Ateliê Lúmina</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Serviços</a>
+        <a href="#agenda">Horários</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#duvidas">Cuidados</a>
+        <a href="#contato">Contato</a>
+      </div>
     </div>
-    <dl class="foot__hours">
-      <div><dt>Terça a sexta</dt><dd>9h às 19h</dd></div>
-      <div><dt>Sábado</dt><dd>8h às 18h</dd></div>
-      <div><dt>Domingo e segunda</dt><dd>Fechado</dd></div>
-    </dl>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Ateliê Lúmina é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Cabelo e coloração · Vila Madalena, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+    </div>
   </div>
-  <p class="demo-notice">Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-    depoimentos são fictícios.</p>
 </footer>
 
-<a class="demo-chip" href="../../index.html">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H6"/><path d="m11 19-7-7 7-7"/></svg>
-  Voltar ao mostruário
-</a>
-
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

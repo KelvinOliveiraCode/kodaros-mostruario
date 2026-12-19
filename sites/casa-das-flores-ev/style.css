@@ -1,0 +1,26 @@
+/* Casa das Flores: tema dark, estilo gallery. */
+:root {
+  --k-bg: #0e100c;
+  --k-surface: #181b14;
+  --k-surface-strong: #23271d;
+  --k-fg: #eef2e8;
+  --k-muted: #a2ad95;
+  --k-line: #343a2c;
+  --k-accent: #cbca69;
+  --k-accent-2: #8fb88c;
+  --k-accent-neutral: #a2ad95;
+  --k-ink: #161a12;
+  --k-hdr: rgba(14, 16, 12, 0.88);
+  --k-status: #8fb88c;
+  --k-font-display: "Syne", Georgia, system-ui, sans-serif;
+  --k-font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

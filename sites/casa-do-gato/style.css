@@ -1,0 +1,26 @@
+/* Casa do Gato: tema light, estilo swiss. */
+:root {
+  --k-bg: #f1f7f5;
+  --k-surface: #e2efeb;
+  --k-surface-strong: #d4e5e0;
+  --k-fg: #142420;
+  --k-muted: #4b635d;
+  --k-line: #bbd1cb;
+  --k-accent: #17785d;
+  --k-accent-2: #a54636;
+  --k-accent-neutral: #4b635d;
+  --k-ink: #f5faf8;
+  --k-hdr: rgba(241, 247, 245, 0.92);
+  --k-status: #a54636;
+  --k-font-display: "Schibsted Grotesk", Georgia, system-ui, sans-serif;
+  --k-font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

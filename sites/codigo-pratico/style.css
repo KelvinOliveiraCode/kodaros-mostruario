@@ -1,0 +1,26 @@
+/* Código Prático: tema dark, estilo atelier. */
+:root {
+  --k-bg: #14141c;
+  --k-surface: #1d1e28;
+  --k-surface-strong: #262836;
+  --k-fg: #eef0f5;
+  --k-muted: #99a1b3;
+  --k-line: #333548;
+  --k-accent: #5edde3;
+  --k-accent-2: #e6ab6d;
+  --k-accent-neutral: #99a1b3;
+  --k-ink: #10141c;
+  --k-hdr: rgba(20, 20, 28, 0.88);
+  --k-status: #e6ab6d;
+  --k-font-display: "Schibsted Grotesk", Georgia, system-ui, sans-serif;
+  --k-font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

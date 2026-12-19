@@ -1,408 +1,425 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="light" data-style="capsule">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ateliê Sombra — aulas de pintura a óleo e aquarela | Vila Madalena</title>
-  <meta name="description" content="Quatro turmas de pintura na Vila Madalena, três horas por encontro e mensalidade de R$&nbsp;160. Modelo vivo às quintas, ateliê com luz do norte e lista de materiais aberta.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Crimson+Text:wght@400;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/kit.css">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ateliê Sombra, Pintura e aquarela</title>
+<meta name="description" content="Ateliê Sombra: Oficina de pintura a óleo e aquarela. Pintura e aquarela em Vila Madalena, São Paulo. R$ 160 por mês.">
+<meta name="theme-color" content="#f1f0df">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&amp;family=Public+Sans:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/kit.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="masthead wrap masthead--stack">
-    <a class="brand" href="#conteudo">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="26" height="26">
-      Ateliê Sombra
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Ateliê Sombra, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Ateliê Sombra</span>
     </a>
-    <nav class="nav nav--soft" aria-label="Principal">
-      <a href="#aulas">Turmas</a>
-      <a href="#materiais">Materiais</a>
-      <a href="#portfolio">Trabalhos</a>
-      <a href="#inscricao">Matrícula</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Cursos</a>
+      <a href="#agenda">Calendário</a>
+      <a href="#equipe">Docentes</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-  </header>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Reservar cavalete</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-atelie-sombra">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
-  <main id="conteudo">
+<div class="mobile-drawer" id="drawer-atelie-sombra">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Cursos</a>
+    <a href="#agenda">Calendário</a>
+    <a href="#equipe">Docentes</a>
+    <a href="#depoimentos">Ex-alunos</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Reservar cavalete</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
+  </div>
+</div>
 
-    <section class="hero hero--center" aria-labelledby="titulo-hero">
-      <div class="wrap wrap--hero">
-        <p class="eyebrow">Ateliê de pintura · Vila Madalena</p>
-        <h1 class="hero__title" id="titulo-hero">Três horas de tela toda semana</h1>
-        <p class="lede hero__lede">
-          O ateliê da Rua Girassol 402 abre de terça a sábado com quatro turmas de
-          óleo e aquarela. A mensalidade é R$&nbsp;160 e inclui cavalete, prancheta,
-          panos e a luz do norte que entra pela janela do fundo.
-        </p>
-        <div class="cluster">
-          <a class="btn" href="#aulas">Ver as quatro turmas</a>
-          <a class="btn btn--ghost" href="#materiais">Lista de materiais</a>
-        </div>
-
-        <figure class="hero__frame">
-          <img src="assets/hero.svg" alt="Estudo abstrato em óleo com faixas de terra queimada e azul acinzentado" width="1200" height="900">
-          <figcaption>
-            Estudo de luz da janela norte · óleo sobre linho, 40 × 50 cm ·
-            turma de sábado, 2023
-          </figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section class="sec" id="aulas" aria-labelledby="titulo-aulas">
-      <div class="wrap wrap--narrow">
-        <div class="sec__head sec__head--center">
-          <h2 id="titulo-aulas">Quatro turmas, três horas por encontro</h2>
-          <p class="lede">
-            Cada turma tem no máximo seis pessoas e um professor. A aula começa
-            com vinte minutos de demonstração no cavalete dele; o resto do tempo
-            é seu, com ele passando de mesa em mesa.
-          </p>
-        </div>
-
-        <table class="schedule">
-          <caption class="visually-hidden">Turmas, dias, horários e vagas do ateliê</caption>
-          <thead>
-            <tr>
-              <th scope="col">Dia</th>
-              <th scope="col">Turma</th>
-              <th scope="col">Horário</th>
-              <th scope="col">Vagas</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Terça</td>
-              <td>Óleo · iniciante</td>
-              <td>19h – 22h</td>
-              <td>4 vagas</td>
-            </tr>
-            <tr>
-              <td>Quarta</td>
-              <td>Aquarela</td>
-              <td>14h – 17h</td>
-              <td>6 vagas</td>
-            </tr>
-            <tr>
-              <td>Quinta</td>
-              <td>Modelo vivo</td>
-              <td>19h – 22h</td>
-              <td>2 vagas</td>
-            </tr>
-            <tr>
-              <td>Sábado</td>
-              <td>Óleo · avançado</td>
-              <td>9h – 12h</td>
-              <td class="is-off">lista de espera</td>
-            </tr>
-          </tbody>
-        </table>
-
-        <ul class="team-row">
-          <li>
-            <span class="avatar" aria-hidden="true">IS</span>
-            <span class="team-row__name">Ivone Sombra</span>
-            <span class="team-row__meta">ter e sáb</span>
-            <span class="team-row__role">Óleo sobre tela. Formada em artes visuais pela ECA-USP em 2009; abre o ateliê desde 2011.</span>
-          </li>
-          <li>
-            <span class="avatar" aria-hidden="true">DN</span>
-            <span class="team-row__name">Davi Nunes</span>
-            <span class="team-row__meta">qua</span>
-            <span class="team-row__role">Aquarela em papel Arches 300 g. Trabalha com ilustração de livro didático há onze anos.</span>
-          </li>
-          <li>
-            <span class="avatar" aria-hidden="true">RP</span>
-            <span class="team-row__name">Regina Paes</span>
-            <span class="team-row__meta">qui</span>
-            <span class="team-row__role">Modelo vivo. Sandra e Jorge se revezam com ela em poses de 20 minutos, duas longas no fim da aula.</span>
-          </li>
-        </ul>
-
-        <p class="note">
-          A sala tem 46 m², pé-direito de 4,2 m e três janelas viradas para o sul —
-          a luz indireta que não queima a sombra. O chá sai às 16h45 e às 21h15.
-        </p>
-      </div>
-    </section>
-
-    <section class="sec sec--soft" id="materiais" aria-labelledby="titulo-materiais">
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
       <div class="wrap">
-        <div class="sec__head sec__head--center">
-          <h2 id="titulo-materiais">O que fica no ateliê e o que você traz</h2>
-          <p class="lede">
-            Tinta e tela são suas, porque a mão de cada um gasta diferente. O
-            resto do equipamento é do ateliê e não sai na mochila.
-          </p>
-        </div>
-
-        <div class="grid grid-2 stay-go">
-          <div class="card">
-            <h3>Fica no ateliê</h3>
-            <ul class="list-check">
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Cavalete de campo e cavalete de estudo, sete no total
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Prancheta A2 e fita de papel para a turma de aquarela
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Potes de vidro, panos de algodão e o secador de cabelo
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M4 12.5 9.5 18 20 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Armário com chave para guardar tela molhada entre as aulas
-              </li>
-            </ul>
-          </div>
-
-          <div class="card">
-            <h3>Você traz</h3>
-            <ul class="list-check">
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-                Três tubos de óleo 37 ml para começar: branco, ocre e um azul
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-                Pincel chato de cerda nº 8 e nº 12, um redondo fino
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-                Tela 40 × 50 de algodão cru, duas por mês
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" aria-hidden="true" class="ico"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-                Avental de brim — o ateliê vende o dele por R$&nbsp;60
-              </li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="grid grid-2 pal-wrap">
+        <div class="hero__grid">
           <div>
-            <h3 class="sub">Quanto custa repor</h3>
-            <ul class="price-list">
-              <li><span>Tela 40 × 50, algodão cru<small>Papel &amp; Tinta, Rua Harmonia 88</small></span><b>R$&nbsp;42</b></li>
-              <li><span>Óleo 37 ml, marca de estudante<small>Branco de titânio, ocre amarelo, azul</small></span><b>R$&nbsp;28</b></li>
-              <li><span>Pincel chato de cerda nº 12<small>Dura de dois a três meses com lavagem</small></span><b>R$&nbsp;36</b></li>
-              <li><span>Aquarela em pastilha, 12 cores<small>Meia-cuba, com pincel de reservatório</small></span><b>R$&nbsp;95</b></li>
-              <li><span>Papel Arches 300 g, folha 56 × 76<small>Rende quatro estudos de 26 × 36</small></span><b>R$&nbsp;78</b></li>
-            </ul>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Educação</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Pintura e aquarela</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Vila Madalena, São Paulo</span>
+    </div>
+            <h1 class="hero__title">Oficina de pintura a óleo e aquarela</h1>
+            <p class="hero__lede">Aulas semanais de três horas em sala com luz natural e modelo vivo quinzenal.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Reservar cavalete</a>
+      <a class="btn btn--outline" href="#catalogo">Cursos</a>
+    </div>
           </div>
-
+          
+      <aside class="specimen" aria-label="Resumo da casa">
+        
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Ateliê Sombra, Pintura e aquarela" width="960" height="540" referrerpolicy="no-referrer">
+        </div>
+        <div class="specimen__top">
+          <span>Educação</span>
+          <strong>R$ 160 por mês</strong>
+        </div>
+        <div class="specimen__monogram">
           <div>
-            <h3 class="sub">A paleta de outubro</h3>
-            <p class="pal-lede">
-              Todo mês a turma pinta com cinco cores fixas e mistura o resto.
-              Outubro é o mês das terras: nenhum verde sai do tubo.
-            </p>
-            <ul class="palette">
-              <li class="swatch">
-                <span class="swatch__chip" style="background:#a0552f"></span>
-                <span class="swatch__name">Terra de Siena queimada</span>
-                <span class="swatch__code">PBr7</span>
-              </li>
-              <li class="swatch">
-                <span class="swatch__chip" style="background:#2b4a63"></span>
-                <span class="swatch__name">Azul da Prússia</span>
-                <span class="swatch__code">PB27</span>
-              </li>
-              <li class="swatch">
-                <span class="swatch__chip" style="background:#c08a3e"></span>
-                <span class="swatch__name">Ocre amarelo</span>
-                <span class="swatch__code">PY43</span>
-              </li>
-              <li class="swatch">
-                <span class="swatch__chip" style="background:#f2eee6"></span>
-                <span class="swatch__name">Branco de titânio</span>
-                <span class="swatch__code">PW6</span>
-              </li>
-              <li class="swatch">
-                <span class="swatch__chip" style="background:#3f5c45"></span>
-                <span class="swatch__name">Verde de cádmio</span>
-                <span class="swatch__code">PG7</span>
-              </li>
-            </ul>
+            <img src="mark.svg" alt="" width="56" height="56" style="margin:0 auto 10px">
+            <div class="specimen__caption">Ateliê Sombra</div>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section class="sec" id="portfolio" aria-labelledby="titulo-portfolio">
-      <div class="wrap">
-        <div class="sec__head sec__head--center">
-          <h2 id="titulo-portfolio">Trabalhos que saíram do ateliê</h2>
-          <p class="lede">
-            Cinco telas que ficaram na parede do fundo. Todas foram pintadas em
-            aula, em três horas, com uma quarta para secar antes de sair.
-          </p>
-        </div>
-
-        <div class="wall">
-          <figure class="work">
-            <img src="assets/work-1.svg" alt="Tela vertical em tons de terra com mesa e objetos sobre fundo neutro" width="900" height="1200" loading="lazy">
-            <figcaption>
-              <strong>Mesa de café</strong>
-              Marli Prado · óleo sobre tela 40 × 50 · turma de terça, 2023
-            </figcaption>
-          </figure>
-
-          <figure class="work">
-            <img src="assets/work-2.svg" alt="Aquarela horizontal com manchas claras e uma janela sugerida" width="1200" height="900" loading="lazy">
-            <figcaption>
-              <strong>Janela da cozinha</strong>
-              Cláudia Ferraz · aquarela sobre Arches 300 g, 26 × 36 · 2023
-            </figcaption>
-          </figure>
-
-          <figure class="work">
-            <img src="assets/work-3.svg" alt="Estudo vertical de figura com sombras marcadas" width="900" height="1200" loading="lazy">
-            <figcaption>
-              <strong>Duas poses de vinte minutos</strong>
-              Rodrigo Tanaka · carvão e óleo sobre papelão · 2023
-            </figcaption>
-          </figure>
-
-          <figure class="work">
-            <img src="assets/work-4.svg" alt="Natureza morta horizontal com formas arredondadas e fundo escuro" width="1200" height="900" loading="lazy">
-            <figcaption>
-              <strong>Natureza morta com cabaça</strong>
-              turma de sábado · óleo sobre linho 50 × 70 · 2022
-            </figcaption>
-          </figure>
-
-          <figure class="work">
-            <img src="assets/work-5.svg" alt="Retrato vertical com luz lateral forte e fundo terroso" width="900" height="1200" loading="lazy">
-            <figcaption>
-              <strong>Autorretrato com luz de quinta</strong>
-              Bruna Alencar · óleo sobre tela 30 × 40 · 2022
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec sec--soft" id="depoimentos" aria-labelledby="titulo-depoimentos">
-      <div class="wrap">
-        <div class="sec__head sec__head--center">
-          <h2 id="titulo-depoimentos">Quem já pinta aqui</h2>
-        </div>
-
-        <div class="grid grid-2">
-          <figure class="quote">
-            <blockquote>
-              <p>
-                Cheguei em 2021 sem saber misturar ocre com branco. No segundo
-                mês a Ivone me colocou na turma de modelo vivo, e foi ali que a
-                mão soltou.
-              </p>
-            </blockquote>
-            <cite>Cláudia Ferraz — turma de quinta desde 2022</cite>
-          </figure>
-
-          <figure class="quote">
-            <blockquote>
-              <p>
-                Pago R$&nbsp;160 e levo cavalete, prancheta e chá. Só compro tinta e
-                tela, e a tela eu compro na Harmonia mesmo, no caminho.
-              </p>
-            </blockquote>
-            <cite>Rodrigo Tanaka — turma de sábado desde 2019</cite>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="sec" id="inscricao" aria-labelledby="titulo-inscricao">
-      <div class="wrap">
-        <div class="sec__head sec__head--center">
-          <h2 id="titulo-inscricao">Matrícula aberta para outubro</h2>
-          <p class="lede">
-            A aula experimental custa R$&nbsp;40 e desconta da primeira mensalidade se
-            você ficar. Traga avental, um pincel e a vontade de errar duas telas.
-          </p>
-        </div>
-
-        <div class="enroll">
-          <div class="card enroll__prices">
-            <p class="mono enroll__label">Mensalidade</p>
-            <p class="enroll__amount">R$&nbsp;160<span>/mês</span></p>
-            <ul class="price-list price-list--tight">
-              <li><span>Quatro aulas de três horas<small>Uma por semana, no dia da sua turma</small></span><b>incluso</b></li>
-              <li><span>Aula avulsa<small>Para repor falta ou conhecer a turma</small></span><b>R$&nbsp;55</b></li>
-              <li><span>Modelo vivo, avulso<small>Quinta, 19h às 22h</small></span><b>R$&nbsp;70</b></li>
-              <li><span>Matrícula<small>Avental de brim e armário com chave</small></span><b>R$&nbsp;90</b></li>
-            </ul>
-            <p class="note note--tight">
-              Pix, dinheiro ou cartão em duas vezes. Falta avisada com um dia de
-              antecedência pode ser reposta na turma de sábado.
-            </p>
+        <div class="specimen__list">
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Localização</span><span class="specimen__row-sub">Rua Purpurina, 214</span></div>
+            <span class="specimen__row-val">Vila Madalena</span>
           </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Atendimento</span><span class="specimen__row-sub">Terça a sábado, 9h às 20h</span></div>
+            <span class="specimen__row-val">(11) 3034 1982</span>
+          </div>
+        </div>
+      </aside>
+        </div>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Duração</dt>
+          <dd>3 horas por aula</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Luz</dt>
+          <dd>Janela voltada ao norte</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Turma</dt>
+          <dd>8 cavaletes</dd>
+        </div>
+    </dl>
+      </div>
+    </section>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Programas</span>
+            <h2>Turmas, conteúdo e investimento</h2>
+          </div>
+          <p class="section__lead">R$ 160 por mês. Filtre por categoria para consultar o que entra em cada opção.</p>
+        </div>
 
-          <form class="card enroll__form" aria-labelledby="form-titulo">
-            <h3 id="form-titulo">Reservar uma experimental</h3>
-            <div class="field">
-              <label for="nome">Nome</label>
-              <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como você quer ser chamada">
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-atelie-sombra">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Cursos">Cursos</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Oficinas">Oficinas</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Material">Material</button>
+        </div>
+
+        <div class="cards-grid" id="grid-atelie-sombra">
+          
+            <article class="item-card" data-group="Cursos">
+              <div class="item-card__meta">
+                <span>Cursos</span>
+                <span>Mensal</span>
+              </div>
+              <h3>Aquarela básica</h3>
+              <p>Controle de água, transparência, mistura de cor e composição em papel algodão.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 160</span>
+                <span class="item-card__detail">Ateliê Sombra</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Cursos">
+              <div class="item-card__meta">
+                <span>Cursos</span>
+                <span>Mensal</span>
+              </div>
+              <h3>Pintura a óleo</h3>
+              <p>Estudo de luz e sombra, paleta limitada e tempo de secagem.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 240</span>
+                <span class="item-card__detail">Ateliê Sombra</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Cursos">
+              <div class="item-card__meta">
+                <span>Cursos</span>
+                <span>Mensal</span>
+              </div>
+              <h3>Desenho de observação</h3>
+              <p>Proporção, perspectiva e traço em grafite e carvão.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 160</span>
+                <span class="item-card__detail">Ateliê Sombra</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Oficinas">
+              <div class="item-card__meta">
+                <span>Oficinas</span>
+                <span>Avulsa</span>
+              </div>
+              <h3>Sessão modelo vivo</h3>
+              <p>Poses curtas e longas em sábados alternados.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 75</span>
+                <span class="item-card__detail">Ateliê Sombra</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Oficinas">
+              <div class="item-card__meta">
+                <span>Oficinas</span>
+                <span>Mensal</span>
+              </div>
+              <h3>Ateliê livre</h3>
+              <p>Uso de cavalete e bancada para desenvolver projetos próprios.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 190</span>
+                <span class="item-card__detail">Ateliê Sombra</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Material">
+              <div class="item-card__meta">
+                <span>Material</span>
+                <span>Primeiro mês</span>
+              </div>
+              <h3>Kit inicial emprestado</h3>
+              <p>Permite começar antes de investir nos próprios pincéis e tintas.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">Incluso</span>
+                <span class="item-card__detail">Ateliê Sombra</span>
+              </div>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Calendário</span>
+            <h2>Turnos, encontros e ritmo</h2>
+          </div>
+          <p class="section__lead">Terça a sábado, 9h às 20h. Atendimento em Vila Madalena, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>Terça e quarta</strong></td>
+                  <td class="is-gold">14h às 17h</td>
+                  <td>Aquarela e desenho</td>
+                </tr>
+                <tr>
+                  <td><strong>Quinta</strong></td>
+                  <td class="is-gold">18h30 às 21h30</td>
+                  <td>Pintura a óleo</td>
+                </tr>
+                <tr>
+                  <td><strong>Sábado</strong></td>
+                  <td class="is-gold">9h às 12h</td>
+                  <td>Modelo vivo quinzenal</td>
+                </tr>
+                <tr>
+                  <td><strong>Sábado</strong></td>
+                  <td class="is-gold">14h às 17h</td>
+                  <td>Ateliê livre</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Docentes</span>
+            <h2>Professores e mentores da casa</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Ateliê Sombra.</p>
+        </div>
+        <div class="team-grid cards-grid--2">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">IC</div>
+              <h3>Inês Cavalcanti</h3>
+              <p class="team-card__role">Professora</p>
+              <p>Formada em artes visuais com exposições individuais em São Paulo e Curitiba.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">TR</div>
+              <h3>Tomás Ribeiro</h3>
+              <p class="team-card__role">Desenho</p>
+              <p>Conduz oficinas de anatomia artística e observação.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Ex-alunos</span>
+            <h2>Quem concluiu o programa</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>Entrei sem saber misturar cor e em um semestre terminei três telas que realmente gostei.</blockquote>
+              <figcaption>
+                <strong>Mariana Rocha</strong>
+                <span>Vila Madalena</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Três horas inteiras sem olhar para o celular viraram o melhor momento da minha semana.</blockquote>
+              <figcaption>
+                <strong>Ricardo Alves</strong>
+                <span>Pinheiros</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>A lista de materiais é honesta e você começa usando os pigmentos do próprio ateliê.</blockquote>
+              <figcaption>
+                <strong>Beatriz Dias</strong>
+                <span>Sumaré</span>
+              </figcaption>
+            </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Matrícula</span>
+            <h2>Material, reposição e certificação</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Preciso ter experiência com desenho?</summary>
+              <div class="faq-item__body">Não. Os exercícios começam da observação básica e evoluem no ritmo de cada aluno.</div>
+            </details>
+            <details class="faq-item">
+              <summary>O que preciso comprar para começar?</summary>
+              <div class="faq-item__body">No primeiro mês emprestamos todo o material. Depois enviamos uma lista enxuta e acessível.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Quantos alunos por horário?</summary>
+              <div class="faq-item__body">No máximo oito cavaletes para que a professora acompanhe cada pintura.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Há exposição dos trabalhos?</summary>
+              <div class="faq-item__body">Organizamos uma mostra aberta todo mês de dezembro para convidados.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Reservar cavalete</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Rua Purpurina, 214, Vila Madalena, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Terça a sábado, 9h às 20h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 3034 1982</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Inês Cavalcanti, Artista plástica</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-atelie-sombra">Seu nome</label>
+                <input id="nome-atelie-sombra" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-atelie-sombra">Telefone ou email</label>
+                <input id="contato-atelie-sombra" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
             </div>
             <div class="field">
-              <label for="contato">E-mail ou WhatsApp</label>
-              <input id="contato" name="contato" type="text" autocomplete="email" placeholder="(11) 9 0000-0000">
-            </div>
-            <div class="field">
-              <label for="turma">Turma de interesse</label>
-              <select id="turma" name="turma">
-                <option>Terça · óleo, iniciante</option>
-                <option>Quarta · aquarela</option>
-                <option>Quinta · modelo vivo</option>
-                <option>Sábado · óleo, avançado</option>
+              <label for="opcao-atelie-sombra">Interesse principal</label>
+              <select id="opcao-atelie-sombra" name="opcao">
+                <option value="Aquarela básica">Aquarela básica (R$ 160)</option><option value="Pintura a óleo">Pintura a óleo (R$ 240)</option><option value="Desenho de observação">Desenho de observação (R$ 160)</option><option value="Sessão modelo vivo">Sessão modelo vivo (R$ 75)</option><option value="Ateliê livre">Ateliê livre (R$ 190)</option><option value="Kit inicial emprestado">Kit inicial emprestado (Incluso)</option>
               </select>
             </div>
             <div class="field">
-              <label for="recado">Já pintou alguma coisa? (opcional)</label>
-              <textarea id="recado" name="recado" rows="3" placeholder="Um curso, um livro, uma parede da casa"></textarea>
+              <label for="mensagem-atelie-sombra">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-atelie-sombra" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
             </div>
-            <button class="btn btn--block" type="submit">Reservar aula experimental</button>
-            <p class="note note--tight">
-              A resposta sai em até um dia útil, pelo mesmo número que você deixar aqui.
-            </p>
+            <button class="btn btn--primary" type="submit">Reservar cavalete</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
           </form>
         </div>
       </div>
     </section>
+</main>
 
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer__in">
-      <div>
-        <p class="footer__brand">Ateliê Sombra</p>
-        <p>Rua Girassol, 402 — Vila Madalena, São Paulo</p>
-        <p>Terça a sábado, 14h às 22h</p>
-        <p><a href="tel:+551135554021">(11) 3555-4021</a></p>
-        <p><a href="mailto:oi@ateliesombra.art">oi@ateliesombra.art</a></p>
-        <p><a href="https://wa.me/5511955554021" target="_blank" rel="noopener">WhatsApp · (11) 95555-4021</a></p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Ateliê Sombra</span>
       </div>
-      <div>
-        <p class="footer__label">Turmas</p>
-        <p>Ter 19h · Qua 14h · Qui 19h · Sáb 9h</p>
-        <p><a href="#aulas">Ver horários e vagas</a></p>
+      <div class="site-footer__links">
+        <a href="#catalogo">Cursos</a>
+        <a href="#agenda">Calendário</a>
+        <a href="#equipe">Docentes</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
       </div>
-      <p class="demo-notice">
-        Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-        depoimentos são fictícios.
-      </p>
     </div>
-  </footer>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Ateliê Sombra é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Pintura e aquarela · Vila Madalena, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+    </div>
+  </div>
+</footer>
 
-  <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

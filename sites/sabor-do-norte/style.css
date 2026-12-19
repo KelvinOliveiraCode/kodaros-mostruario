@@ -1,0 +1,26 @@
+/* Sabor do Norte: tema dark, estilo organic. */
+:root {
+  --k-bg: #0d0f0b;
+  --k-surface: #171a14;
+  --k-surface-strong: #21261c;
+  --k-fg: #eef2e8;
+  --k-muted: #a2ad95;
+  --k-line: #323a2c;
+  --k-accent: #c88a6c;
+  --k-accent-2: #8db79c;
+  --k-accent-neutral: #a2ad95;
+  --k-ink: #161a12;
+  --k-hdr: rgba(13, 15, 11, 0.88);
+  --k-status: #8db79c;
+  --k-font-display: "Fraunces", Georgia, system-ui, sans-serif;
+  --k-font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

@@ -1,408 +1,424 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="light" data-style="capsule">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Escola Cedro — rotina de hora em hora, 2 a 6 anos | Alto de Pinheiros</title>
-<meta name="description" content="Educação infantil no Alto de Pinheiros, São Paulo. Turmas de doze crianças, rotina escrita na parede, hora de leitura diária e mensalidade de R$ 980 com alimentação inclusa.">
+<title>Escola Cedro, Educação infantil</title>
+<meta name="description" content="Escola Cedro: Educação infantil de 2 a 6 anos em turmas pequenas. Educação infantil em Alto de Pinheiros, São Paulo. Mensalidade R$ 980.">
+<meta name="theme-color" content="#e6eff5">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=Figtree:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Work+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="masthead">
-  <div class="wrap masthead__in">
-    <a class="brand" href="index.html">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
-      <span>Escola Cedro<small>Educação infantil · Alto de Pinheiros</small></span>
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Escola Cedro, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Escola Cedro</span>
     </a>
-    <nav class="nav nav--responsive" aria-label="Principal">
-      <a href="#rotina">Rotina</a>
-      <a href="#turmas">Turmas</a>
-      <a href="#equipe">Quem fica com eles</a>
-      <a href="#matricula">Matrícula</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Cursos</a>
+      <a href="#agenda">Calendário</a>
+      <a href="#equipe">Docentes</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-    <p class="masthead__vagas mono">4 vagas · Maternal I</p>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Agendar visita</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-escola-cedro">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="conteudo">
-
-  <section class="hero hero--inset hero--center" aria-labelledby="h-hero">
-    <span class="hero__band" aria-hidden="true"></span>
-    <div class="wrap">
-      <div class="hero__card">
-        <p class="eyebrow">De 2 a 6 anos · portão abre 7h</p>
-        <h1 class="hero__title" id="h-hero">Doze crianças por turma, rotina de hora em hora</h1>
-        <p class="lede hero__lede">O dia inteiro fica escrito na parede, em cartões com desenho e
-          na altura dos olhos de quem ainda não lê. Mensalidade de R$ 980, com almoço, lanche
-          da manhã e da tarde inclusos. Duas educadoras por sala, sempre as mesmas.</p>
-        <div class="cluster">
-          <a class="btn" href="#matricula">Agendar visita</a>
-          <a class="link-arrow" href="#rotina">Ver a rotina do dia
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-          </a>
-        </div>
-      </div>
-
-      <figure class="hero__faixa">
-        <img src="assets/hero.svg" alt="Ilustração da fachada da Escola Cedro em verde e areia, com o quintal ao fundo" width="1200" height="900">
-        <figcaption class="mono">Casa de 1974 na Rua Pio XI. O quintal tem duas jabuticabeiras e a
-          horta que o Pré I cuida.</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <div class="wrap">
-    <ul class="fatos">
-      <li><span class="mono">Idades</span><b>2 a 6 anos</b></li>
-      <li><span class="mono">Por turma</span><b>12 crianças</b></li>
-      <li><span class="mono">Por sala</span><b>2 educadoras</b></li>
-      <li><span class="mono">Portão</span><b>7h às 19h</b></li>
-    </ul>
+<div class="mobile-drawer" id="drawer-escola-cedro">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Cursos</a>
+    <a href="#agenda">Calendário</a>
+    <a href="#equipe">Docentes</a>
+    <a href="#depoimentos">Ex-alunos</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Agendar visita</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
   </div>
+</div>
 
-  <section class="sec rotina" id="rotina" aria-labelledby="h-rot">
-    <div class="wrap rotina__in">
-      <div class="rotina__intro">
-        <p class="eyebrow">Um dia comum</p>
-        <h2 id="h-rot">A rotina não muda de turma para turma</h2>
-        <p class="lede">O horário é o mesmo do Maternal I ao Pré II. O que muda é quanto tempo
-          cada grupo aguenta em cada coisa: o Maternal I fica quinze minutos no ateliê, o Pré II
-          fica quarenta.</p>
-        <p class="rotina__txt">A Rita, coordenadora, imprime a rotina toda segunda e cola na
-          parede da sala. Se chove e o parque vira sala de movimento, o cartão do parque sai da
-          parede e outro entra. As crianças reclamam quando o cartão não muda.</p>
-      </div>
-
-      <ol class="dia">
-        <li>
-          <span class="dia__hora mono">7h</span>
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
           <div>
-            <h3>Acolhida</h3>
-            <p>Cada criança guarda a mochila no escaninho com o nome e vai para a mesa de
-              massinha. Quem chega chorando fica com a educadora na porta até se soltar.</p>
-          </div>
-        </li>
-        <li>
-          <span class="dia__hora mono">8h15</span>
-          <div>
-            <h3>Roda de leitura</h3>
-            <p>Um livro por dia, lido em voz alta com o livro virado para a roda. O mesmo
-              título fica três dias na sala — é assim que a criança reconta a história de
-              cabeça.</p>
-          </div>
-        </li>
-        <li>
-          <span class="dia__hora mono">9h</span>
-          <div>
-            <h3>Lanche da manhã</h3>
-            <p>Fruta da estação cortada, sem açúcar e sem suco. Quem tem restrição alimentar
-              tem prato separado, com a lista na porta da cozinha.</p>
-          </div>
-        </li>
-        <li>
-          <span class="dia__hora mono">9h30</span>
-          <div>
-            <h3>Quintal</h3>
-            <p>Duas jabuticabeiras, areia e o escorregador de madeira. Sol de manhã é o único
-              horário em que o quintal pega sombra de verdade.</p>
-          </div>
-        </li>
-        <li>
-          <span class="dia__hora mono">11h</span>
-          <div>
-            <h3>Almoço</h3>
-            <p>Arroz, feijão, uma proteína e dois legumes, cozinhados na escola. O cardápio da
-              semana fica no mural da entrada, assinado pela nutricionista.</p>
-          </div>
-        </li>
-        <li>
-          <span class="dia__hora mono">12h</span>
-          <div>
-            <h3>Descanso</h3>
-            <p>Colchonete, meia-luz e música baixa até as 14h. Quem não dorme fica na mesa de
-              livros com a educadora, sem tela.</p>
-          </div>
-        </li>
-        <li>
-          <span class="dia__hora mono">14h30</span>
-          <div>
-            <h3>Lanche da tarde</h3>
-            <p>Pão feito na casa ou bolo de banana, com leite. Nada de biscoito recheado —
-              está escrito no combinado com as famílias desde 2018.</p>
-          </div>
-        </li>
-        <li>
-          <span class="dia__hora mono">15h</span>
-          <div>
-            <h3>Ateliê</h3>
-            <p>Barro, tinta guache, colagem e sucata. A produção do dia seca na grade do
-              corredor e vai para casa na sexta, com o nome e a data no verso.</p>
-          </div>
-        </li>
-        <li>
-          <span class="dia__hora mono">17h</span>
-          <div>
-            <h3>Saída</h3>
-            <p>A partir das 17h, na porta da sala. Quem fica até as 19h tem jantar leve e
-              jogo de encaixe no salão.</p>
-          </div>
-        </li>
-      </ol>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Educação</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Educação infantil</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Alto de Pinheiros, São Paulo</span>
     </div>
-  </section>
-
-  <section class="sec sec--tight turmas" id="turmas" aria-labelledby="h-tur">
-    <div class="wrap">
-      <div class="sec__head turmas__head">
-        <h2 id="h-tur">Quatro turmas, doze lugares em cada</h2>
-        <p class="lede">A criança fica dois anos com a mesma educadora de referência. Quando
-          muda de turma, muda de sala e de educadora — e a passagem é feita em três visitas
-          antes do ano começar.</p>
-      </div>
-
-      <div class="turmas__scroll">
-        <table class="schedule turmas__tab">
-          <caption class="visually-hidden">Turmas, idades e mensalidades</caption>
-          <thead>
-            <tr>
-              <th scope="col">Turma</th><th scope="col">Idade em março</th>
-              <th scope="col">Crianças</th><th scope="col">Adultos</th>
-              <th scope="col">Integral</th><th scope="col">Meio período</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>Maternal I</td><td>2 anos</td><td>12</td><td>2 + 1 apoio</td><td>R$ 980</td><td>R$ 720</td></tr>
-            <tr><td>Maternal II</td><td>3 anos</td><td>12</td><td>2</td><td>R$ 980</td><td>R$ 720</td></tr>
-            <tr><td>Pré I</td><td>4 anos</td><td>12</td><td>2</td><td>R$ 980</td><td>R$ 720</td></tr>
-            <tr><td>Pré II</td><td>5 anos</td><td>12</td><td>2</td><td>R$ 980</td><td>R$ 720</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <div class="turmas__notas">
-        <div>
-          <h3>O que está incluso</h3>
-          <ul class="list-check">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-              <span>Alimentação completa: lanche da manhã, almoço, lanche da tarde e jantar
-                para quem fica até as 19h.</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-              <span>Material de ateliê, fralda de pano do Maternal I e uniforme de duas
-                camisetas por ano.</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-              <span>Um caderno de recado por criança, escrito à mão pela educadora, que vai e
-                volta na mochila.</span>
-            </li>
-          </ul>
+            <h1 class="hero__title">Educação infantil de 2 a 6 anos em turmas pequenas</h1>
+            <p class="hero__lede">Doze crianças por sala, quintal com terra e árvores, leitura diária e rotina visível.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Agendar visita</a>
+      <a class="btn btn--outline" href="#catalogo">Cursos</a>
+    </div>
+          </div>
+          
+    <aside class="specimen" aria-label="Destaques principais">
+      
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Escola Cedro, Educação infantil" width="960" height="540" referrerpolicy="no-referrer">
         </div>
-        <dl class="turmas__valores">
-          <div><dt>Matrícula</dt><dd>R$ 480, uma vez por ano</dd></div>
-          <div><dt>Mensalidade integral</dt><dd>R$ 980 · 7h às 19h</dd></div>
-          <div><dt>Mensalidade meio período</dt><dd>R$ 720 · 7h às 13h</dd></div>
-          <div><dt>Segundo filho</dt><dd>15% de desconto na mensalidade menor</dd></div>
-          <div><dt>Reajuste</dt><dd>uma vez por ano, em janeiro, com aviso em outubro</dd></div>
-        </dl>
+      <div class="specimen__top">
+        <span>Seleção</span>
+        <strong>Mensalidade R$ 980</strong>
       </div>
-    </div>
-  </section>
-
-  <section class="sec equipe-sec" id="equipe" aria-labelledby="h-eq">
-    <div class="wrap equipe">
-      <div class="equipe__intro">
-        <h2 id="h-eq">Quem fica com eles das 7h às 19h</h2>
-        <p class="lede">Dezenove pessoas na casa, contando cozinha e limpeza. A educadora de
-          referência não troca no meio do ano — é o combinado com as famílias desde a
-          fundação, em 2011.</p>
+      <div class="specimen__list">
+        
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Meio período manhã</span><span class="specimen__row-sub">7h30 às 12h30</span></div>
+            <span class="specimen__row-val">R$ 980</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Meio período tarde</span><span class="specimen__row-sub">13h30 às 18h30</span></div>
+            <span class="specimen__row-val">R$ 980</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Período integral</span><span class="specimen__row-sub">7h30 às 18h30</span></div>
+            <span class="specimen__row-val">R$ 1.850</span>
+          </div>
       </div>
-      <ul class="equipe__grid">
-        <li class="person">
-          <span class="avatar" aria-hidden="true">RC</span>
-          <div>
-            <p class="person__nome">Rita Camargo</p>
-            <p class="person__role">Coordenação pedagógica</p>
-            <p class="person__bio">Pedagoga pela PUC-SP, 14 anos em educação infantil. Faz a
-              entrevista de matrícula e a passagem de turma.</p>
-          </div>
-        </li>
-        <li class="person">
-          <span class="avatar" aria-hidden="true">SB</span>
-          <div>
-            <p class="person__nome">Soraia Bento</p>
-            <p class="person__role">Maternal I · referência</p>
-            <p class="person__bio">Trabalha com dois anos há nove anos. É dela o cartão de
-              rotina com desenho do penico, que fica na porta da sala.</p>
-          </div>
-        </li>
-        <li class="person">
-          <span class="avatar" aria-hidden="true">JA</span>
-          <div>
-            <p class="person__nome">Jéssica Amaral</p>
-            <p class="person__role">Maternal II · referência</p>
-            <p class="person__bio">Formada em Letras, conta história com fantoche toda
-              quarta. Também cuida da horta com o grupo.</p>
-          </div>
-        </li>
-        <li class="person">
-          <span class="avatar" aria-hidden="true">DF</span>
-          <div>
-            <p class="person__nome">Diego Ferraz</p>
-            <p class="person__role">Pré I e Pré II · referência</p>
-            <p class="person__bio">Educador físico. Faz a passagem para o fundamental com a
-              escola de destino, em outubro, criança por criança.</p>
-          </div>
-        </li>
-        <li class="person">
-          <span class="avatar" aria-hidden="true">ML</span>
-          <div>
-            <p class="person__nome">Marli Duque</p>
-            <p class="person__role">Cozinha</p>
-            <p class="person__bio">Cozinha há 11 anos na casa. Faz o pão de toda manhã e
-              guarda o prato de quem tem restrição, separado e etiquetado.</p>
-          </div>
-        </li>
-        <li class="person">
-          <span class="avatar" aria-hidden="true">TM</span>
-          <div>
-            <p class="person__nome">Tânia Muniz</p>
-            <p class="person__role">Apoio · Maternal I</p>
-            <p class="person__bio">Fica com o grupo do berçário ao lado da Soraia. Cuida da
-              troca, do sono e do contato com a família no fim do dia.</p>
-          </div>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="sec matricula" id="matricula" aria-labelledby="h-mat">
-    <div class="wrap matricula__in">
-      <div class="matricula__txt">
-        <h2 id="h-mat">Matrícula para 2027 abre em 3 de agosto</h2>
-        <p class="lede">Quatro vagas no Maternal I e duas no Pré I. A visita é com a Rita, dura
-          quarenta minutos e inclui passar na sala com as crianças lá dentro — não é visita
-          com a escola vazia.</p>
-        <p class="matricula__dias mono">Visitas: terça e quinta, às 10h, com agendamento por
-          telefone.</p>
-        <ol class="steps matricula__steps">
-          <li>
-            <div>
-              <h3>Visita</h3>
-              <p>Quarenta minutos com a coordenação. Você vê a rotina acontecendo e pergunta
-                o que quiser sobre alimentação, sono e adaptação.</p>
-            </div>
-          </li>
-          <li>
-            <div>
-              <h3>Entrevista</h3>
-              <p>Uma conversa só com os adultos, sem a criança. Rotina de casa, alergias,
-                quem busca, o que ela já come sozinha.</p>
-            </div>
-          </li>
-          <li>
-            <div>
-              <h3>Documentos e contrato</h3>
-              <p>Certidão de nascimento, carteira de vacina atualizada e comprovante de
-                residência. Contrato assinado na hora, matrícula paga no pix.</p>
-            </div>
-          </li>
-          <li>
-            <div>
-              <h3>Adaptação de cinco dias</h3>
-              <p>Uma hora no primeiro dia, com o adulto na sala de espera. Aumenta meia hora
-                por dia, e o horário cheio só entra quando a criança come e dorme aqui.</p>
-            </div>
-          </li>
-        </ol>
+    </aside>
+        </div>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Turmas</dt>
+          <dd>Até 12 crianças</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Área externa</dt>
+          <dd>Quintal arborizado</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Alimentação</dt>
+          <dd>Cozinha própria</dd>
+        </div>
+    </dl>
       </div>
+    </section>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Programas</span>
+            <h2>Turmas, conteúdo e investimento</h2>
+          </div>
+          <p class="section__lead">Mensalidade R$ 980. Filtre por categoria para consultar o que entra em cada opção.</p>
+        </div>
 
-      <aside class="matricula__card">
-        <h3>Agendar visita</h3>
-        <dl class="matricula__contato">
-          <div><dt>Telefone</dt><dd><a href="tel:+551130247788">(11) 3024-7788</a></dd></div>
-          <div><dt>WhatsApp</dt><dd><a href="tel:+5511992770541">(11) 99277-0541</a></dd></div>
-          <div><dt>E-mail</dt><dd><a href="mailto:secretaria@escolacedro.com.br">secretaria@escolacedro.com.br</a></dd></div>
-          <div><dt>Endereço</dt><dd>Rua Pio XI, 660<br>Alto de Pinheiros, São Paulo — SP</dd></div>
-          <div><dt>Portão</dt><dd>7h às 19h · saída a partir das 17h</dd></div>
-        </dl>
-        <p class="matricula__obs mono">Sem lista de espera cobrada. Se a turma lotar, o nome
-          fica arquivado por um ano e a escola liga se abrir vaga.</p>
-      </aside>
-    </div>
-  </section>
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-escola-cedro">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Períodos">Períodos</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Turmas">Turmas</button>
+        </div>
 
-  <section class="sec depoimentos" aria-labelledby="h-dep">
-    <div class="wrap">
-      <h2 id="h-dep" class="depoimentos__h">O que as famílias contam</h2>
-      <div class="depoimentos__grid">
-        <blockquote>
-          <p>O Tomás começou a arrumar o sapato sozinho porque o cartão do "calçar" estava na
-            parede. Em casa eu repetia a mesma frase todo dia e não funcionava. Na escola,
-            funcionou em duas semanas.</p>
-          <cite>Helena Rocha, mãe do Tomás (Pré I) — Alto de Pinheiros</cite>
-        </blockquote>
-        <blockquote>
-          <p>A Lia entrou no Maternal I com dois anos e não falava. A Soraia mandava três
-            linhas no caderno todo dia, contando o que ela tinha feito. Em maio ela já pedia
-            água.</p>
-          <cite>Ivan Meireles, pai da Lia (Maternal I) — Sumaré</cite>
-        </blockquote>
+        <div class="cards-grid" id="grid-escola-cedro">
+          
+            <article class="item-card" data-group="Períodos">
+              <div class="item-card__meta">
+                <span>Períodos</span>
+                <span>7h30 às 12h30</span>
+              </div>
+              <h3>Meio período manhã</h3>
+              <p>Acolhimento, roda de leitura, oficina criativa, lanche e quintal.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 980</span>
+                <span class="item-card__detail">Escola Cedro</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Períodos">
+              <div class="item-card__meta">
+                <span>Períodos</span>
+                <span>13h30 às 18h30</span>
+              </div>
+              <h3>Meio período tarde</h3>
+              <p>Atividades de movimento, música, artes e horário de lanche.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 980</span>
+                <span class="item-card__detail">Escola Cedro</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Períodos">
+              <div class="item-card__meta">
+                <span>Períodos</span>
+                <span>7h30 às 18h30</span>
+              </div>
+              <h3>Período integral</h3>
+              <p>Almoço caseiro, descanso assistido e oficinas complementares.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 1.850</span>
+                <span class="item-card__detail">Escola Cedro</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Turmas">
+              <div class="item-card__meta">
+                <span>Turmas</span>
+                <span>2 educadoras</span>
+              </div>
+              <h3>Maternal</h3>
+              <p>Foco em linguagem, autonomia básica e exploração sensorial.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">2 a 3 anos</span>
+                <span class="item-card__detail">Escola Cedro</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Turmas">
+              <div class="item-card__meta">
+                <span>Turmas</span>
+                <span>2 educadoras</span>
+              </div>
+              <h3>Jardim</h3>
+              <p>Projetos investigativos, histórias e contato lúdico com letras e números.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">4 a 5 anos</span>
+                <span class="item-card__detail">Escola Cedro</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Turmas">
+              <div class="item-card__meta">
+                <span>Turmas</span>
+                <span>1 educadora + aux</span>
+              </div>
+              <h3>Pré escola</h3>
+              <p>Preparação tranquila para o ensino fundamental sem excesso de fichas.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">5 a 6 anos</span>
+                <span class="item-card__detail">Escola Cedro</span>
+              </div>
+            </article>
+        </div>
       </div>
-      <p class="depoimentos__nota mono">Depoimentos colhidos na reunião de famílias de
-        novembro, com autorização de uso.</p>
-    </div>
-  </section>
+    </section>
 
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Calendário</span>
+            <h2>Turnos, encontros e ritmo</h2>
+          </div>
+          <p class="section__lead">Segunda a sexta, 7h30 às 18h30. Atendimento em Alto de Pinheiros, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>07h30</strong></td>
+                  <td class="is-gold">Chegada</td>
+                  <td>Acolhimento livre nas mesas</td>
+                </tr>
+                <tr>
+                  <td><strong>09h00</strong></td>
+                  <td class="is-gold">Roda</td>
+                  <td>Leitura e conversa do dia</td>
+                </tr>
+                <tr>
+                  <td><strong>10h30</strong></td>
+                  <td class="is-gold">Quintal</td>
+                  <td>Brincadeira ao ar livre</td>
+                </tr>
+                <tr>
+                  <td><strong>Visitas</strong></td>
+                  <td class="is-gold">Terça e quinta</td>
+                  <td>Agendadas às 9h30 ou 15h</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Docentes</span>
+            <h2>Professores e mentores da casa</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Escola Cedro.</p>
+        </div>
+        <div class="team-grid cards-grid--2">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">BN</div>
+              <h3>Beatriz Nogueira</h3>
+              <p class="team-card__role">Pedagoga</p>
+              <p>Quinze anos dirigindo educação infantil com foco em escuta e brincar.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">HC</div>
+              <h3>Helena Castro</h3>
+              <p class="team-card__role">Nutricionista</p>
+              <p>Planeja cardápio sem açúcar refinado preparado diariamente na casa.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Ex-alunos</span>
+            <h2>Quem concluiu o programa</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>A adaptação do meu filho foi respeitada no ritmo dele, sem pressa nem choro forçado.</blockquote>
+              <figcaption>
+                <strong>Gabriela Dias</strong>
+                <span>Mãe do maternal</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Ele volta sujo de terra e cheio de histórias do quintal. É exatamente o que queríamos.</blockquote>
+              <figcaption>
+                <strong>Rafael Torres</strong>
+                <span>Pai do jardim</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>A comunicação com a família é direta e o cardápio muda conforme a estação.</blockquote>
+              <figcaption>
+                <strong>Lívia Martins</strong>
+                <span>Alto de Pinheiros</span>
+              </figcaption>
+            </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Matrícula</span>
+            <h2>Material, reposição e certificação</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Qual a política de telas na escola?</summary>
+              <div class="faq-item__body">Não utilizamos tablets ou televisão em nenhuma faixa etária.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Vocês aceitam lancheira de casa?</summary>
+              <div class="faq-item__body">As refeições são preparadas pela nossa cozinha para garantir segurança contra alergias.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Como funciona o período de adaptação?</summary>
+              <div class="faq-item__body">Uma semana gradual com presença combinada dos responsáveis no primeiro momento.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Há taxa de material?</summary>
+              <div class="faq-item__body">Lista anual simples enviada em janeiro, sem cobrança abusiva.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Agendar visita</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Rua Pio XI, 610, Alto de Pinheiros, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Segunda a sexta, 7h30 às 18h30</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 3831 2400</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Beatriz Nogueira, Diretora pedagógica</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-escola-cedro">Seu nome</label>
+                <input id="nome-escola-cedro" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-escola-cedro">Telefone ou email</label>
+                <input id="contato-escola-cedro" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-escola-cedro">Interesse principal</label>
+              <select id="opcao-escola-cedro" name="opcao">
+                <option value="Meio período manhã">Meio período manhã (R$ 980)</option><option value="Meio período tarde">Meio período tarde (R$ 980)</option><option value="Período integral">Período integral (R$ 1.850)</option><option value="Maternal">Maternal (2 a 3 anos)</option><option value="Jardim">Jardim (4 a 5 anos)</option><option value="Pré escola">Pré escola (5 a 6 anos)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-escola-cedro">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-escola-cedro" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Agendar visita</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap rodape">
-    <div>
-      <a class="brand" href="index.html">
-        <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
-        <span>Escola Cedro</span>
-      </a>
-      <p class="rodape__p">Educação infantil de 2 a 6 anos no Alto de Pinheiros. Turmas de
-        doze crianças, rotina na parede e leitura em voz alta todos os dias.</p>
-    </div>
-    <div>
-      <h4>A escola</h4>
-      <ul>
-        <li><a href="#rotina">Rotina do dia</a></li>
-        <li><a href="#turmas">Turmas e valores</a></li>
-        <li><a href="#equipe">Equipe</a></li>
-        <li><a href="#matricula">Matrícula</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contato</h4>
-      <ul>
-        <li><a href="tel:+551130247788">(11) 3024-7788</a></li>
-        <li><a href="mailto:secretaria@escolacedro.com.br">secretaria@escolacedro.com.br</a></li>
-        <li>Rua Pio XI, 660</li>
-        <li class="mono">Alto de Pinheiros · São Paulo</li>
-      </ul>
-    </div>
-  </div>
   <div class="wrap">
-    <p class="demo-notice">Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-      depoimentos são fictícios.</p>
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Escola Cedro</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Cursos</a>
+        <a href="#agenda">Calendário</a>
+        <a href="#equipe">Docentes</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Escola Cedro é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Educação infantil · Alto de Pinheiros, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+    </div>
   </div>
 </footer>
 
-<a class="demo-chip" href="../../index.html">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H6"/><path d="m11 19-7-7 7-7"/></svg>
-  Voltar ao mostruário
-</a>
-
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

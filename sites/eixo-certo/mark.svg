@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Eixo Certo">
+  <title>Eixo Certo (eixo-certo)</title>
+  <rect width="36" height="36" rx="2" fill="#922158"/>
+  <g transform="rotate(90 18 18)"><polygon points="18,7 28,18 18,29 8,18" fill="none" stroke="#fcf6f6" stroke-width="2.2"/><polygon points="18,12 23,18 18,24 13,18" fill="#fcf6f6"/></g>
+</svg>

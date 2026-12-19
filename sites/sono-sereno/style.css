@@ -1,0 +1,26 @@
+/* Sono Sereno: tema light, estilo organic. */
+:root {
+  --k-bg: #e8eee9;
+  --k-surface: #dae5da;
+  --k-surface-strong: #ccdacc;
+  --k-fg: #19261b;
+  --k-muted: #4e6150;
+  --k-line: #b6cab7;
+  --k-accent: #356454;
+  --k-accent-2: #a05939;
+  --k-accent-neutral: #4e6150;
+  --k-ink: #f4f8f4;
+  --k-hdr: rgba(232, 238, 233, 0.92);
+  --k-status: #a05939;
+  --k-font-display: "Merriweather", Georgia, system-ui, sans-serif;
+  --k-font-body: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

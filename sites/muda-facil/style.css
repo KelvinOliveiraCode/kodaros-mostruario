@@ -1,0 +1,26 @@
+/* Muda Fácil: tema light, estilo modular. */
+:root {
+  --k-bg: #eaf2f3;
+  --k-surface: #dce8eb;
+  --k-surface-strong: #cfdee2;
+  --k-fg: #122428;
+  --k-muted: #496369;
+  --k-line: #b6cbd1;
+  --k-accent: #1a5775;
+  --k-accent-2: #a04b3b;
+  --k-accent-neutral: #496369;
+  --k-ink: #f2f8f9;
+  --k-hdr: rgba(234, 242, 243, 0.92);
+  --k-status: #a04b3b;
+  --k-font-display: "Libre Baskerville", Georgia, system-ui, sans-serif;
+  --k-font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

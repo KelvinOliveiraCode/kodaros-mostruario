@@ -1,311 +1,424 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="light" data-style="capsule">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clínica Pata — consulta com hora marcada, plantão até 22h | Vila Mariana</title>
-<meta name="description" content="Clínica veterinária de cães e gatos na Vila Mariana. Consulta de 40 minutos por R$ 180, vacinação com lote anotado na caderneta e plantão por telefone até 22h.">
+<title>Clínica Pata, Veterinária</title>
+<meta name="description" content="Clínica Pata: Clínica para cães e gatos com plantão noturno. Veterinária em Vila Mariana, São Paulo. Consulta R$ 180.">
+<meta name="theme-color" content="#f7eeef">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Nunito+Sans:opsz,wght@6..12,400..700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&amp;family=Manrope:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<div class="plantao">
-  <div class="wrap plantao__in">
-    <p class="plantao__tag"><span class="dot" aria-hidden="true"></span> Plantão</p>
-    <p class="plantao__txt">Emergência até 22h, todos os dias. Ligue antes de sair de casa: <a href="tel:+551150837712">(11) 5083-7712</a></p>
-  </div>
-</div>
-
-<header class="masthead">
-  <div class="wrap masthead__in">
-    <a class="brand" href="index.html">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
-      <span>Clínica Pata<small>Vila Mariana · desde 2009</small></span>
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Clínica Pata, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Clínica Pata</span>
     </a>
-    <nav class="nav nav--responsive" aria-label="Principal">
-      <a href="#servicos">Serviços</a>
-      <a href="#equipe">Quem atende</a>
-      <a href="#vacinas">Vacinas</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Cuidados</a>
       <a href="#agenda">Horários</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#duvidas">Tutores</a>
     </nav>
-    <p class="masthead__tel mono">(11) 99144-2280</p>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Agendar consulta</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-clinica-pata">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="conteudo">
-
-  <section class="hero hero--split" aria-labelledby="h-hero">
-    <div class="wrap hero__in">
-      <figure class="hero__art">
-        <img src="assets/hero.svg" alt="Ilustração geométrica da fachada da Clínica Pata em azul-petróleo e laranja" width="1200" height="900">
-        <figcaption class="mono">Loja 2 · entrada pela Rua Domingos de Morais</figcaption>
-      </figure>
-      <div>
-        <p class="eyebrow">Cães e gatos de pequeno porte</p>
-        <h1 class="hero__title" id="h-hero">Consulta com hora marcada e plantão até 22h</h1>
-        <p class="lede hero__lede">A consulta dura 40 minutos e custa R$ 180, com retorno em 15 dias
-          incluso. Exame de sangue sai no mesmo dia e o raio-x fica pronto em pé, com laudo em
-          30 minutos. Depois das 20h a porta dos fundos segue aberta para emergência.</p>
-        <div class="cluster">
-          <a class="btn" href="#agenda">Marcar consulta</a>
-          <a class="link-arrow" href="#servicos">Ver tabela de preços
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="wrap">
-    <dl class="ficha">
-      <div><dt>Consulta</dt><dd>40 min · R$ 180</dd></div>
-      <div><dt>Retorno</dt><dd>15 dias, incluso</dd></div>
-      <div><dt>Exames</dt><dd>no mesmo dia</dd></div>
-      <div><dt>Plantão</dt><dd>até 22h, todo dia</dd></div>
-      <div><dt>Caderneta</dt><dd>lote e fabricante</dd></div>
-    </dl>
+<div class="mobile-drawer" id="drawer-clinica-pata">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Cuidados</a>
+    <a href="#agenda">Horários</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#depoimentos">Tutores</a>
+    <a href="#duvidas">Tutores</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Agendar consulta</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
   </div>
+</div>
 
-  <section class="sec" id="servicos" aria-labelledby="h-serv">
-    <div class="wrap servicos">
-      <div class="servicos__head">
-        <p class="eyebrow">Tabela</p>
-        <h2 id="h-serv">O que é feito aqui, com preço dito antes</h2>
-        <p class="lede">Cirurgia e exame de imagem só entram na conta depois do orçamento
-          impresso. Se o valor mudar no meio do procedimento, a recepção liga antes de
-          continuar — não existe cobrança descoberta na saída.</p>
-        <p class="mono servicos__nota">Formas: pix, débito e crédito em até 3x sem juros.<br>
-          Estacionamento conveniado na Rua Joaquim Távora.</p>
-      </div>
-
-      <ul class="price-list servicos__lista">
-        <li><span><span class="cod">CV-01</span> Consulta clínica
-          <small>40 minutos com o veterinário, receita impressa e retorno em 15 dias</small></span><b>R$ 180</b></li>
-        <li><span><span class="cod">CV-02</span> Consulta de retorno
-          <small>dentro dos 15 dias, para reavaliar o mesmo quadro</small></span><b>isenta</b></li>
-        <li><span><span class="cod">VAC-03</span> Vacina V8 ou V10
-          <small>dose com número de lote e fabricante anotados na caderneta</small></span><b>R$ 120</b></li>
-        <li><span><span class="cod">VAC-04</span> Antirrábica
-          <small>a partir dos 4 meses, com comprovante para viagem</small></span><b>R$ 90</b></li>
-        <li><span><span class="cod">LAB-05</span> Hemograma e perfil bioquímico
-          <small>coleta com jejum de 8h, resultado no fim do dia por WhatsApp</small></span><b>R$ 130</b></li>
-        <li><span><span class="cod">IMG-06</span> Raio-x digital
-          <small>duas posições, laudo do radiologista em 30 minutos</small></span><b>R$ 190</b></li>
-        <li><span><span class="cod">IMG-07</span> Ultrassom abdominal
-          <small>com laudo em vídeo, precisa de jejum e bexiga cheia</small></span><b>R$ 240</b></li>
-        <li><span><span class="cod">CIR-08</span> Castração
-          <small>anestesia inalatória com monitor de capnografia; R$ 420 a R$ 680 conforme o porte</small></span><b>R$ 420+</b></li>
-        <li><span><span class="cod">CIR-09</span> Limpeza de tártaro
-          <small>ultrassom dental, sem extração; extração é cobrada à parte</small></span><b>R$ 350</b></li>
-        <li><span><span class="cod">INT-10</span> Internação
-          <small>diária com fluido, medicação e boletim às 10h e às 18h</small></span><b>R$ 210/dia</b></li>
-      </ul>
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid hero__grid--wide">
+          <div>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Pets</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Veterinária</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Vila Mariana, São Paulo</span>
     </div>
-  </section>
-
-  <section class="sec sec--tight equipe-sec" id="equipe" aria-labelledby="h-eq">
-    <div class="wrap equipe">
-      <div>
-        <h2 id="h-eq">Três veterinários, três cabeças diferentes</h2>
-        <p class="lede">Quem examina o seu animal é quem assina o receituário — não tem
-          rodízio de plantão nem estagiário atendendo sozinho.</p>
-        <ul class="team-row equipe__lista">
-          <li>
-            <span class="avatar" aria-hidden="true">IS</span>
-            <span><span class="team-row__name">Dra. Ivone Sampaio</span>
-              <span class="team-row__role">Clínica médica de cães. Formada pela USP, 21 anos de
-              consultório. Atende segunda, terça e quinta.</span></span>
-            <span class="team-row__meta">CRMV-SP<br>18.442</span>
-          </li>
-          <li>
-            <span class="avatar" aria-hidden="true">TR</span>
-            <span><span class="team-row__name">Dra. Talita Reis</span>
-              <span class="team-row__role">Cirurgia e ortopedia. Faz a castração de quarta e
-              sexta e fecha os casos de fratura.</span></span>
-            <span class="team-row__meta">CRMV-SP<br>27.903</span>
-          </li>
-          <li>
-            <span class="avatar" aria-hidden="true">NF</span>
-            <span><span class="team-row__name">Dr. Nelson Fujii</span>
-              <span class="team-row__role">Dermatologia e ouvido. Sábado é o dia de otite e
-              de alergia de pele.</span></span>
-            <span class="team-row__meta">CRMV-SP<br>31.075</span>
-          </li>
-        </ul>
-      </div>
-      <figure class="equipe__art">
-        <img src="assets/work-2.svg" alt="Composição gráfica da sala de exame com mesa e balança" width="1200" height="900">
-        <figcaption>Consultório 1, onde ficam a balança e o otoscópio de vídeo.
-          O gato sai primeiro: sala separada e feromônio na toalha.</figcaption>
-      </figure>
+            <h1 class="hero__title">Clínica para cães e gatos com plantão noturno</h1>
+            <p class="hero__lede">Consultas sem pressa, vacinação atualizada, exames laboratoriais e sala separada para gatos.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Agendar consulta</a>
+      <a class="btn btn--outline" href="#catalogo">Cuidados</a>
     </div>
-  </section>
-
-  <section class="sec vacinas" id="vacinas" aria-labelledby="h-vac">
-    <div class="wrap vacinas__in">
-      <div class="vacinas__txt">
-        <h2 id="h-vac">Filhote: três doses, 21 dias de intervalo</h2>
-        <p class="lede">A caderneta é preenchida na frente do tutor, com data, lote e
-          fabricante. Se a etiqueta do frasco não bater com o que foi escrito, não assinamos.</p>
-        <table class="schedule vacinas__tab">
-          <caption class="visually-hidden">Protocolo de vacinação por idade</caption>
-          <thead>
-            <tr><th scope="col">Idade</th><th scope="col">O que entra</th><th scope="col">Valor</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>2 meses</td><td>1ª dose V8/V10</td><td>R$ 120</td></tr>
-            <tr><td>3 meses</td><td>2ª dose V8/V10</td><td>R$ 120</td></tr>
-            <tr><td>4 meses</td><td>3ª dose V8/V10 + antirrábica</td><td>R$ 210</td></tr>
-            <tr><td>a partir de 1 ano</td><td>reforço anual das duas</td><td>R$ 210</td></tr>
-            <tr class="is-off"><td>gatos</td><td>V4 ou V5 + FeLV, conforme risco</td><td>R$ 140</td></tr>
-          </tbody>
-        </table>
-        <ul class="list-check vacinas__check">
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-            <span>Traga a caderneta anterior, mesmo de outro veterinário. A gente transcreve.</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-            <span>Filhote de raça grande: traga cedo. A janela entre a 1ª e a 2ª dose é curta
-              e atraso de uma semana já muda o esquema.</span>
-          </li>
-          <li>
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-            <span>Vacina com febre acima de 39,5 °C não é aplicada. Remarcamos sem cobrar.</span>
-          </li>
-        </ul>
+          </div>
+          
+    <aside class="specimen" aria-label="Destaques principais">
+      
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Clínica Pata, Veterinária" width="960" height="540" referrerpolicy="no-referrer">
+        </div>
+      <div class="specimen__top">
+        <span>Seleção</span>
+        <strong>Consulta R$ 180</strong>
       </div>
-      <figure class="vacinas__art">
-        <img src="assets/work-1.svg" alt="Composição gráfica de frascos e seringa em azul e laranja" width="900" height="1200">
-        <figcaption>Geladeira de vacina com termômetro de máxima e mínima, conferido às 8h.</figcaption>
-      </figure>
-    </div>
-  </section>
+      <div class="specimen__list">
+        
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Consulta geral</span><span class="specimen__row-sub">40 min</span></div>
+            <span class="specimen__row-val">R$ 180</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Atendimento noturno</span><span class="specimen__row-sub">18h às 22h</span></div>
+            <span class="specimen__row-val">R$ 240</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Protocolo anual cão</span><span class="specimen__row-sub">Por dose</span></div>
+            <span class="specimen__row-val">R$ 135</span>
+          </div>
+      </div>
+    </aside>
+        </div>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Plantão</dt>
+          <dd>Até 22h diárias</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Gatos</dt>
+          <dd>Sala silenciosa</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Exames</dt>
+          <dd>Sangue e imagem</dd>
+        </div>
+    </dl>
+      </div>
+    </section>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Cuidados</span>
+            <h2>Consultas, banho e acompanhamento</h2>
+          </div>
+          <p class="section__lead">Consulta R$ 180. Filtre por categoria para consultar o que entra em cada opção.</p>
+        </div>
 
-  <section class="sec band--dark prova" aria-labelledby="h-dep">
-    <div class="wrap">
-      <h2 id="h-dep" class="prova__h">Quem já passou pela porta dos fundos</h2>
-      <div class="prova__grid">
-        <blockquote class="quote">
-          Cheguei 21h40 com o Bidu engasgado num pedaço de osso. Chamaram a Dra. Talita
-          pelo celular, ela abriu a sala e eu fiquei vendo pelo vidro até ele voltar a
-          respirar. Saí daqui às 23h com o raio-x na mão.
-          <cite>Marta Nogueira, tutora do Bidu (shih-tzu, 9 anos) — Vila Mariana, cliente desde 2019</cite>
-        </blockquote>
-        <div class="prova__lado">
-          <blockquote class="prova__mini">
-            A Dra. Talita girou o monitor e explicou osso por osso antes de falar em
-            cirurgia. Foi a primeira vez que entendi o que tinha na pata da Kiwi.
-            <cite>Rodrigo Salles, tutor da Kiwi (gata SRD, 4 anos) — Saúde</cite>
-          </blockquote>
-          <dl class="prova__dados">
-            <div><dt>Consultas por dia</dt><dd>14, com 40 min cada</dd></div>
-            <div><dt>Plantão</dt><dd>por telefone até 22h</dd></div>
-            <div><dt>Cirurgia</dt><dd>terça, quarta e sexta</dd></div>
-          </dl>
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-clinica-pata">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Consultas">Consultas</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Vacinas">Vacinas</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Exames">Exames</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Cirurgia">Cirurgia</button>
+        </div>
+
+        <div class="cards-grid" id="grid-clinica-pata">
+          
+            <article class="item-card" data-group="Consultas">
+              <div class="item-card__meta">
+                <span>Consultas</span>
+                <span>40 min</span>
+              </div>
+              <h3>Consulta geral</h3>
+              <p>Avaliação física completa, revisão de peso, carteira e histórico alimentar.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 180</span>
+                <span class="item-card__detail">Clínica Pata</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Consultas">
+              <div class="item-card__meta">
+                <span>Consultas</span>
+                <span>18h às 22h</span>
+              </div>
+              <h3>Atendimento noturno</h3>
+              <p>Encaixe para vômito, ferimentos, febre ou desconforto repentino.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 240</span>
+                <span class="item-card__detail">Clínica Pata</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Vacinas">
+              <div class="item-card__meta">
+                <span>Vacinas</span>
+                <span>Por dose</span>
+              </div>
+              <h3>Protocolo anual cão</h3>
+              <p>Vacinas importadas com registro completo em carteira digital.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 135</span>
+                <span class="item-card__detail">Clínica Pata</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Vacinas">
+              <div class="item-card__meta">
+                <span>Vacinas</span>
+                <span>Por dose</span>
+              </div>
+              <h3>Protocolo anual gato</h3>
+              <p>Aplicação em sala tranquila para reduzir estresse do felino.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 145</span>
+                <span class="item-card__detail">Clínica Pata</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Exames">
+              <div class="item-card__meta">
+                <span>Exames</span>
+                <span>Pacote</span>
+              </div>
+              <h3>Checkup sênior</h3>
+              <p>Hemograma, função renal, hepática e aferição de pressão arterial.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 390</span>
+                <span class="item-card__detail">Clínica Pata</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Cirurgia">
+              <div class="item-card__meta">
+                <span>Cirurgia</span>
+                <span>Pré operatório</span>
+              </div>
+              <h3>Castração segura</h3>
+              <p>Anestesia inalatória e monitoração contínua até a recuperação.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">Sob avaliação</span>
+                <span class="item-card__detail">Clínica Pata</span>
+              </div>
+            </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="sec" id="agenda" aria-labelledby="h-ag">
-    <div class="wrap agenda">
-      <div>
-        <p class="eyebrow">Horários</p>
-        <h2 id="h-ag">A recepção responde em até 2 horas úteis</h2>
-        <p class="lede">A agenda abre com 8 dias de antecedência. Consulta de urgência entra
-          no buraco do dia: ligue e a recepção encaixa entre um atendimento e outro.</p>
-        <table class="schedule agenda__tab">
-          <caption class="visually-hidden">Horário de funcionamento</caption>
-          <thead><tr><th scope="col">Dia</th><th scope="col">Recepção</th><th scope="col">Plantão</th></tr></thead>
-          <tbody>
-            <tr><td>Segunda a sexta</td><td>8h às 20h</td><td>até 22h</td></tr>
-            <tr><td>Sábado</td><td>8h às 14h</td><td>até 22h</td></tr>
-            <tr><td>Domingo e feriado</td><td>fechado</td><td>só telefone</td></tr>
-          </tbody>
-        </table>
-        <address class="agenda__end">
-          Rua Domingos de Morais, 1.284 — loja 2<br>
-          Vila Mariana, São Paulo — SP, 04010-200<br>
-          <span class="mono">Metrô Ana Rosa, 550 m · sem escada na entrada</span>
-        </address>
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Rotina</span>
+            <h2>Janelas de atendimento e plantão</h2>
+          </div>
+          <p class="section__lead">Todos os dias, 8h às 22h. Atendimento em Vila Mariana, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>Segunda a sexta</strong></td>
+                  <td class="is-gold">8h às 22h</td>
+                  <td>Consulta e vacinação</td>
+                </tr>
+                <tr>
+                  <td><strong>Sábado e domingo</strong></td>
+                  <td class="is-gold">9h às 20h</td>
+                  <td>Plantão clínico</td>
+                </tr>
+                <tr>
+                  <td><strong>Exames de imagem</strong></td>
+                  <td class="is-gold">Terça e quinta</td>
+                  <td>Ultrassom agendado</td>
+                </tr>
+                <tr>
+                  <td><strong>Estacionamento</strong></td>
+                  <td class="is-gold">Frente da loja</td>
+                  <td>Fácil desembarque</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
+    </section>
 
-      <form class="agenda__form card" aria-labelledby="h-form">
-        <h3 id="h-form">Pedido de hora marcada</h3>
-        <div class="field">
-          <label for="tutor">Seu nome</label>
-          <input id="tutor" name="tutor" type="text" placeholder="Marta Nogueira" autocomplete="name">
+    <section class="section section--alt" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Equipe pet</span>
+            <h2>Profissionais que recebem seu animal</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Clínica Pata.</p>
         </div>
-        <div class="field">
-          <label for="pet">Animal e idade</label>
-          <input id="pet" name="pet" type="text" placeholder="Bidu, shih-tzu, 9 anos">
+        <div class="team-grid cards-grid--2">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">JP</div>
+              <h3>Juliana Prado</h3>
+              <p class="team-card__role">Clínica médica</p>
+              <p>Quatorze anos cuidando de cães idosos e doenças renais.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">MP</div>
+              <h3>Marcelo Pinto</h3>
+              <p class="team-card__role">Medicina felina</p>
+              <p>Especialista em manejo amigável e clínica exclusiva de gatos.</p>
+            </article>
         </div>
-        <div class="field">
-          <label for="motivo">Motivo</label>
-          <select id="motivo" name="motivo">
-            <option>Consulta clínica</option>
-            <option>Vacina</option>
-            <option>Retorno</option>
-            <option>Exame ou imagem</option>
-            <option>Cirurgia — orçamento</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="quando">Dia preferido</label>
-          <input id="quando" name="quando" type="text" placeholder="terça de manhã, ou 12/11">
-        </div>
-        <button class="btn btn--block" type="submit">Enviar pedido</button>
-        <p class="mono agenda__obs">Confirmamos por WhatsApp. Não cobramos taxa de reserva.</p>
-      </form>
-    </div>
-  </section>
+      </div>
+    </section>
 
+    <section class="section" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Guia do tutor</span>
+            <h2>Vacinas, transporte e adaptação</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Preciso agendar para vacinação?</summary>
+              <div class="faq-item__body">Recomendamos agendar para evitar encontro de filhotes com animais doentes na recepção.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Vocês atendem animais silvestres?</summary>
+              <div class="faq-item__body">Nosso foco é exclusivamente cães e gatos de pequeno e médio porte.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Há internação 24 horas?</summary>
+              <div class="faq-item__body">Mantemos observação diurna até 22h. Casos graves noturnos são encaminhados a hospital parceiro.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Qual a recomendação para filhotes?</summary>
+              <div class="faq-item__body">Evitar passeios na rua até completar todas as doses iniciais e aguardar a janela orientada.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Tutores</span>
+            <h2>Experiência de famílias atendidas</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>Meu gato sempre tremeu em veterinário até conhecer a sala silenciosa da Pata.</blockquote>
+              <figcaption>
+                <strong>Camila Torres</strong>
+                <span>Vila Mariana</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Explicaram o exame sem alarmismo e deram o custo exato antes de iniciar o tratamento.</blockquote>
+              <figcaption>
+                <strong>André Barros</strong>
+                <span>Saúde</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Atenderam nossa cachorra às 21h em uma emergência de domingo com muita calma.</blockquote>
+              <figcaption>
+                <strong>Patrícia Lima</strong>
+                <span>Chácara Klabin</span>
+              </figcaption>
+            </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Agendar consulta</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Rua Domingos de Morais, 1840, Vila Mariana, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Todos os dias, 8h às 22h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 5571 3340</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Dra. Juliana Prado, Médica veterinária CRMV SP</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-clinica-pata">Seu nome</label>
+                <input id="nome-clinica-pata" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-clinica-pata">Telefone ou email</label>
+                <input id="contato-clinica-pata" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-clinica-pata">Interesse principal</label>
+              <select id="opcao-clinica-pata" name="opcao">
+                <option value="Consulta geral">Consulta geral (R$ 180)</option><option value="Atendimento noturno">Atendimento noturno (R$ 240)</option><option value="Protocolo anual cão">Protocolo anual cão (R$ 135)</option><option value="Protocolo anual gato">Protocolo anual gato (R$ 145)</option><option value="Checkup sênior">Checkup sênior (R$ 390)</option><option value="Castração segura">Castração segura (Sob avaliação)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-clinica-pata">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-clinica-pata" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Agendar consulta</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap rodape">
-    <div>
-      <a class="brand" href="index.html">
-        <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
-        <span>Clínica Pata</span>
-      </a>
-      <p class="rodape__p">Clínica veterinária de cães e gatos de pequeno porte na Vila Mariana.
-        Consulta de 40 minutos, exames no mesmo dia e plantão por telefone até 22h.</p>
-    </div>
-    <div>
-      <h4>Contato</h4>
-      <ul>
-        <li><a href="tel:+551150837712">(11) 5083-7712</a> recepção</li>
-        <li><a href="tel:+5511991442280">(11) 99144-2280</a> WhatsApp</li>
-        <li><a href="mailto:recepcao@clinicapata.com.br">recepcao@clinicapata.com.br</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Endereço</h4>
-      <ul>
-        <li>Rua Domingos de Morais, 1.284 — loja 2</li>
-        <li>Vila Mariana, São Paulo — SP</li>
-        <li class="mono">CEP 04010-200</li>
-      </ul>
-    </div>
-  </div>
   <div class="wrap">
-    <p class="demo-notice">Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-      depoimentos são fictícios.</p>
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Clínica Pata</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Cuidados</a>
+        <a href="#agenda">Horários</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#duvidas">Tutores</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Clínica Pata é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Veterinária · Vila Mariana, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+    </div>
   </div>
 </footer>
 
-<a class="demo-chip" href="../../index.html">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H6"/><path d="m11 19-7-7 7-7"/></svg>
-  Voltar ao mostruário
-</a>
-
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

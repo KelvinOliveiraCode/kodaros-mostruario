@@ -1,0 +1,26 @@
+/* Pele Livre: tema light, estilo swiss. */
+:root {
+  --k-bg: #ebefea;
+  --k-surface: #dfe7dc;
+  --k-surface-strong: #d2dcce;
+  --k-fg: #19261b;
+  --k-muted: #4e6150;
+  --k-line: #bdccb8;
+  --k-accent: #316846;
+  --k-accent-2: #a36c36;
+  --k-accent-neutral: #4e6150;
+  --k-ink: #f4f8f4;
+  --k-hdr: rgba(235, 239, 234, 0.92);
+  --k-status: #a36c36;
+  --k-font-display: "Merriweather", Georgia, system-ui, sans-serif;
+  --k-font-body: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

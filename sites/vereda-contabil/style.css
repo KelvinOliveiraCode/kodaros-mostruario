@@ -1,0 +1,26 @@
+/* Vereda Contábil: tema light, estilo atelier. */
+:root {
+  --k-bg: #f2e5e7;
+  --k-surface: #e8d7da;
+  --k-surface-strong: #dec9cc;
+  --k-fg: #2a1619;
+  --k-muted: #6f4e53;
+  --k-line: #d1b5bd;
+  --k-accent: #7f3461;
+  --k-accent-2: #366463;
+  --k-accent-neutral: #6f4e53;
+  --k-ink: #fcf6f6;
+  --k-hdr: rgba(242, 229, 231, 0.92);
+  --k-status: #366463;
+  --k-font-display: "Syne", Georgia, system-ui, sans-serif;
+  --k-font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

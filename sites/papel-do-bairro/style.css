@@ -1,0 +1,26 @@
+/* Papel do Bairro: tema light, estilo gallery. */
+:root {
+  --k-bg: #f0f1ee;
+  --k-surface: #e5e6e1;
+  --k-surface-strong: #dadbd4;
+  --k-fg: #1c1e21;
+  --k-muted: #585d63;
+  --k-line: #c6cac3;
+  --k-accent: #a23a47;
+  --k-accent-2: #285267;
+  --k-accent-neutral: #585d63;
+  --k-ink: #fafaf8;
+  --k-hdr: rgba(240, 241, 238, 0.92);
+  --k-status: #285267;
+  --k-font-display: "Archivo", Georgia, system-ui, sans-serif;
+  --k-font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

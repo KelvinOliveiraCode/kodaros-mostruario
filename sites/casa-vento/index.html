@@ -1,212 +1,425 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="dark" data-style="modular">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Casa Vento — pousada a quatrocentos metros da praia | Praia do Rosa</title>
-<meta name="description" content="Pousada com seis suítes na Praia do Rosa, Santa Catarina. Café da manhã às sete, praia a 400 metros e reserva por telefone. Diárias a partir de R$ 520.">
+<title>Casa Vento, Pousada</title>
+<meta name="description" content="Casa Vento: Seis suítes a quatro minutos a pé da praia. Pousada em Praia do Rosa, Santa Catarina. Diária a partir de R$ 520.">
+<meta name="theme-color" content="#090d16">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=Figtree:wght@300;400;600&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;700&amp;family=Outfit:wght@400;500;600;700&amp;family=DM+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="masthead masthead--sticky">
-  <div class="wrap masthead__in">
-    <a class="brand" href="index.html">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
-      Casa Vento
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Casa Vento, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Casa Vento</span>
     </a>
-    <nav class="nav nav--responsive" aria-label="Principal">
-      <a href="#suites">Suítes</a>
-      <a href="#cafe">Café</a>
-      <a href="#regiao">Região</a>
-      <a href="#reserva">Reserva</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Roteiros</a>
+      <a href="#agenda">Saídas</a>
+      <a href="#equipe">Anfitriões</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-    <a class="btn btn--sm" href="#reserva">Reservar</a>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Consultar datas</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-casa-vento">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="conteudo">
+<div class="mobile-drawer" id="drawer-casa-vento">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Roteiros</a>
+    <a href="#agenda">Saídas</a>
+    <a href="#equipe">Anfitriões</a>
+    <a href="#depoimentos">Hóspedes</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Consultar datas</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
+  </div>
+</div>
 
-  <section class="hero hero--split">
-    <div class="wrap hero__in">
-      <div>
-        <p class="eyebrow">Praia do Rosa · seis suítes</p>
-        <h1 class="hero__title">Quatrocentos metros<br>de areia até a<br>porta da suíte</h1>
-        <p class="lede">A casa abre às seis e meia. O café é às sete, porque quem está aqui
-          acorda cedo — os donos moram no terreno e sabem disso. Não tem recepção 24 horas
-          nem música no corredor.</p>
-        <div class="cluster">
-          <a class="btn" href="#reserva">Ver disponibilidade</a>
-          <a class="link-arrow" href="#suites">As seis suítes
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-          </a>
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Turismo</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Pousada</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Praia do Rosa, Santa Catarina</span>
+    </div>
+            <h1 class="hero__title">Seis suítes a quatro minutos a pé da praia</h1>
+            <p class="hero__lede">Pousada tocada pelos próprios donos, café da manhã caseiro às sete e silêncio à noite.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Consultar datas</a>
+      <a class="btn btn--outline" href="#catalogo">Roteiros</a>
+    </div>
+          </div>
+          
+      <aside class="specimen" aria-label="Resumo da casa">
+        
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Casa Vento, Pousada" width="960" height="540" referrerpolicy="no-referrer">
+        </div>
+        <div class="specimen__top">
+          <span>Turismo</span>
+          <strong>Diária a partir de R$ 520</strong>
+        </div>
+        <div class="specimen__monogram">
+          <div>
+            <img src="mark.svg" alt="" width="56" height="56" style="margin:0 auto 10px">
+            <div class="specimen__caption">Casa Vento</div>
+          </div>
+        </div>
+        <div class="specimen__list">
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Localização</span><span class="specimen__row-sub">Caminho do Rei, 145</span></div>
+            <span class="specimen__row-val">Praia do Rosa</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Atendimento</span><span class="specimen__row-sub">Recepção das 7h às 22h</span></div>
+            <span class="specimen__row-val">(48) 3355 8810</span>
+          </div>
+        </div>
+      </aside>
+        </div>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Suítes</dt>
+          <dd>6 independentes</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Praia</dt>
+          <dd>400 metros</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Café</dt>
+          <dd>Incluso das 7h às 10h</dd>
+        </div>
+    </dl>
+      </div>
+    </section>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Acomodações e passeios</span>
+            <h2>Experiências disponíveis e diárias</h2>
+          </div>
+          <p class="section__lead">Diária a partir de R$ 520. Filtre por categoria para consultar o que entra em cada opção.</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-casa-vento">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Suítes">Suítes</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Incluso">Incluso</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Dicas">Dicas</button>
+        </div>
+
+        <div class="cards-grid" id="grid-casa-vento">
+          
+            <article class="item-card" data-group="Suítes">
+              <div class="item-card__meta">
+                <span>Suítes</span>
+                <span>Casal</span>
+              </div>
+              <h3>Suíte Jardim</h3>
+              <p>Térrea com rede na varanda, ar condicionado, cama queen e ducha quente.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 520</span>
+                <span class="item-card__detail">Casa Vento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Suítes">
+              <div class="item-card__meta">
+                <span>Suítes</span>
+                <span>Casal</span>
+              </div>
+              <h3>Suíte Varanda Alta</h3>
+              <p>Piso superior com vista para a mata nativa e mesa para café.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 640</span>
+                <span class="item-card__detail">Casa Vento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Suítes">
+              <div class="item-card__meta">
+                <span>Suítes</span>
+                <span>Até 4 pessoas</span>
+              </div>
+              <h3>Casa da Família</h3>
+              <p>Dois ambientes, pequena cozinha equipada e entrada independente.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 890</span>
+                <span class="item-card__detail">Casa Vento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Incluso">
+              <div class="item-card__meta">
+                <span>Incluso</span>
+                <span>7h às 10h</span>
+              </div>
+              <h3>Café da manhã</h3>
+              <p>Pão assado na casa, frutas locais, ovos caipiras e café coado.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">Incluso</span>
+                <span class="item-card__detail">Casa Vento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Incluso">
+              <div class="item-card__meta">
+                <span>Incluso</span>
+                <span>Por suíte</span>
+              </div>
+              <h3>Kit de praia</h3>
+              <p>Cadeiras leves, guarda sol e toalhas grandes trocadas diariamente.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">Incluso</span>
+                <span class="item-card__detail">Casa Vento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Dicas">
+              <div class="item-card__meta">
+                <span>Dicas</span>
+                <span>Hóspedes</span>
+              </div>
+              <h3>Empréstimo de prancha</h3>
+              <p>Duas pranchas para iniciantes e mapa das trilhas menos cheias.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">Gratuito</span>
+                <span class="item-card__detail">Casa Vento</span>
+              </div>
+            </article>
         </div>
       </div>
-      <figure class="hero__art">
-        <img src="assets/hero.svg" alt="Composição em verde e areia da pousada" width="1200" height="900">
-      </figure>
-    </div>
-  </section>
+    </section>
 
-  <section class="sec" id="suites">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2>Três tipos, seis portas</h2>
-        <p class="lede">Todas com ventilador de teto e ar-condicionado, porque fevereiro no Rosa
-          não perdoa. Preço por noite, com café incluso.</p>
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Horários e saídas</span>
+            <h2>Check-in, passeios e temporada</h2>
+          </div>
+          <p class="section__lead">Recepção das 7h às 22h. Atendimento em Praia do Rosa, Santa Catarina.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>Check in</strong></td>
+                  <td class="is-gold">14h00</td>
+                  <td>Malas podem chegar antes</td>
+                </tr>
+                <tr>
+                  <td><strong>Check out</strong></td>
+                  <td class="is-gold">12h00</td>
+                  <td>Ducha externa após praia</td>
+                </tr>
+                <tr>
+                  <td><strong>Café da manhã</strong></td>
+                  <td class="is-gold">7h às 10h</td>
+                  <td>Sem pressa no terraço</td>
+                </tr>
+                <tr>
+                  <td><strong>Baixa temporada</strong></td>
+                  <td class="is-gold">Maio a setembro</td>
+                  <td>Valores reduzidos</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
-      <ul class="suites">
-        <li>
-          <h3>Suíte Jardim</h3>
-          <p>Três unidades no térreo, viradas para o quintal. Cama de casal, varanda com
-            rede e chuveiro externo para tirar a areia.</p>
-          <p class="suites__meta"><span>2 pessoas</span><b>R$ 520 / noite</b></p>
-        </li>
-        <li>
-          <h3>Suíte Mar</h3>
-          <p>Duas unidades no andar de cima, com janela para o leste. É onde se vê o sol
-            nascer sem sair da cama.</p>
-          <p class="suites__meta"><span>2 pessoas</span><b>R$ 680 / noite</b></p>
-        </li>
-        <li>
-          <h3>Casa do Fundo</h3>
-          <p>Uma unidade separada, com dois quartos, cozinha e mesa externa. É a que famílias
-            pegam quando ficam uma semana.</p>
-          <p class="suites__meta"><span>até 4 pessoas</span><b>R$ 890 / noite</b></p>
-        </li>
-      </ul>
-      <p class="suites__note">Temporada de julho a novembro: acréscimo de 20% na diária.
-        Mínimo de duas noites o ano inteiro.</p>
-    </div>
-  </section>
+    </section>
 
-  <section class="sec band" id="cafe">
-    <div class="wrap cafe">
-      <div>
-        <p class="eyebrow">Café da manhã</p>
-        <h2>Sete da manhã, na mesa comprida</h2>
-        <p class="lede">Servido na mesa de madeira da varanda, das sete às nove e meia. Se você
-          acordar mais tarde, deixamos a bandeja na cozinha.</p>
-        <ul class="cafe__list">
-          <li>Pão de fermentação natural assado na casa, todo dia às cinco</li>
-          <li>Queijo e manteiga de produtores de Imbituba e Garopaba</li>
-          <li>Café coado em filtro de pano, feito em cima da hora</li>
-          <li>Frutas da feira de segunda: banana, mamão, melão e o que houver</li>
-          <li>Bolo de fubá ou de laranja, alternado conforme o dia</li>
-        </ul>
+    <section class="section section--alt" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Hóspedes</span>
+            <h2>Histórias de quem viajou conosco</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>Ficamos longe do barulho do centrinho e íamos andando para a praia de chinelo.</blockquote>
+              <figcaption>
+                <strong>Ana e Diego</strong>
+                <span>Curitiba</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>O pão de milho quente no café da manhã vale a viagem inteira.</blockquote>
+              <figcaption>
+                <strong>Mariana Dias</strong>
+                <span>Porto Alegre</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Wi fi funcionou bem para trabalhar dois dias antes do feriado.</blockquote>
+              <figcaption>
+                <strong>Rafael Costa</strong>
+                <span>São Paulo</span>
+              </figcaption>
+            </figure>
+        </div>
       </div>
-      <aside class="cafe__aside">
-        <img src="assets/work-1.svg" alt="Detalhe da mesa do café da manhã" width="900" height="1200">
-        <p>Ovos mexidos saem na hora para quem pedir — não ficam na travessa.</p>
-      </aside>
-    </div>
-  </section>
+    </section>
 
-  <section class="sec" id="regiao">
-    <div class="wrap">
-      <div class="sec__head">
-        <h2>O que tem em volta</h2>
-        <p class="lede">Distâncias medidas a pé, a partir do portão.</p>
+    <section class="section" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Planejamento</span>
+            <h2>Cancelamento, clima e acesso</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Vocês aceitam animais?</summary>
+              <div class="faq-item__body">Sim, recebemos cães de pequeno porte nas suítes térreas mediante aviso prévio.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Tem estacionamento dentro da pousada?</summary>
+              <div class="faq-item__body">Sim, uma vaga coberta por suíte sem custo adicional.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Qual a política de cancelamento?</summary>
+              <div class="faq-item__body">Cancelamento gratuito até quatorze dias antes da data de chegada.</div>
+            </details>
+            <details class="faq-item">
+              <summary>A estrada de acesso é boa?</summary>
+              <div class="faq-item__body">Sim, apenas os últimos 200 metros são em chão batido bem conservado.</div>
+            </details>
+        </div>
       </div>
-      <ul class="dist">
-        <li><b>Praia do Rosa</b><span>400 m · 6 minutos</span></li>
-        <li><b>Lagoa do Rosa</b><span>1,2 km · 15 minutos</span></li>
-        <li><b>Trilha da Praia do Ouvidor</b><span>2,4 km · 35 minutos</span></li>
-        <li><b>Padaria e mercado</b><span>700 m · 9 minutos</span></li>
-        <li><b>Centro de Imbituba</b><span>18 km · de carro</span></li>
-      </ul>
-      <p class="dist__note">Temporada de baleias francas: de julho a novembro, vistas do
-        mirante da Praia do Rosa.</p>
-    </div>
-  </section>
+    </section>
 
-  <section class="sec band" id="reserva">
-    <div class="wrap reserva">
-      <div>
-        <h2>Reserva por telefone</h2>
-        <p class="lede">Não temos sistema de reserva online — é a Dora ou o Nilo que respondem.
-          Sinal de 50% por transferência, o resto na chegada.</p>
-        <dl class="reserva__rows">
-          <div><dt>Mínimo</dt><dd>2 noites</dd></div>
-          <div><dt>Sinal</dt><dd>50% na confirmação</dd></div>
-          <div><dt>Cancelamento</dt><dd>Devolução total até 15 dias antes</dd></div>
-          <div><dt>Check-in / out</dt><dd>14h / 11h</dd></div>
-        </dl>
+    <section class="section section--alt" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Anfitriões</span>
+            <h2>Quem recebe e conduz sua estadia</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Casa Vento.</p>
+        </div>
+        <div class="team-grid cards-grid--2">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">IR</div>
+              <h3>Inês Rocha</h3>
+              <p class="team-card__role">Cozinha e hospedagem</p>
+              <p>Prepara bolos, pães e o roteiro de praias da região.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">MR</div>
+              <h3>Marcos Rocha</h3>
+              <p class="team-card__role">Manutenção e trilhas</p>
+              <p>Acompanha previsões de vento e condições de estrada.</p>
+            </article>
+        </div>
       </div>
-      <div class="reserva__card">
-        <p class="mono">Falar com os donos</p>
-        <p class="reserva__tel"><a href="tel:+5548991784402">(48) 99178-4402</a></p>
-        <p class="reserva__mail"><a href="mailto:reservas@casavento.com.br">reservas@casavento.com.br</a></p>
-        <p class="reserva__addr">Rua do Campo, 210<br>Praia do Rosa — Imbituba, SC</p>
-        <a class="btn btn--block" href="tel:+5548991784402">Ligar agora</a>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Consultar datas</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Caminho do Rei, 145, Praia do Rosa, Santa Catarina</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Recepção das 7h às 22h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(48) 3355 8810</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Inês e Marcos, Proprietários</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-casa-vento">Seu nome</label>
+                <input id="nome-casa-vento" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-casa-vento">Telefone ou email</label>
+                <input id="contato-casa-vento" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-casa-vento">Interesse principal</label>
+              <select id="opcao-casa-vento" name="opcao">
+                <option value="Suíte Jardim">Suíte Jardim (R$ 520)</option><option value="Suíte Varanda Alta">Suíte Varanda Alta (R$ 640)</option><option value="Casa da Família">Casa da Família (R$ 890)</option><option value="Café da manhã">Café da manhã (Incluso)</option><option value="Kit de praia">Kit de praia (Incluso)</option><option value="Empréstimo de prancha">Empréstimo de prancha (Gratuito)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-casa-vento">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-casa-vento" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Consultar datas</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
       </div>
-    </div>
-  </section>
-
-  <section class="sec">
-    <div class="wrap depo">
-      <figure class="depo__item">
-        <blockquote>“Chegamos de madrugada, com bebê. A Dora deixou a chave na porta e o
-          café pronto na geladeira. Nenhum hotel faz isso.”</blockquote>
-        <figcaption>Fernanda e Caio · Porto Alegre</figcaption>
-      </figure>
-      <figure class="depo__item">
-        <blockquote>“Quarta vez que voltamos. A casa não muda — e é exatamente por isso.”</blockquote>
-        <figcaption>Marcelo Bittencourt · Curitiba</figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="sec cta">
-    <div class="wrap cta__in">
-      <h2>Seis suítes. Fora da temporada, quase todas vazias.</h2>
-      <a class="btn" href="tel:+5548991784402">Ver datas</a>
-    </div>
-  </section>
-
+    </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <a class="brand" href="index.html">
-          <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
-          Casa Vento
-        </a>
-        <p class="footer__p">Seis suítes a quatrocentos metros da praia.
-          Praia do Rosa, Santa Catarina.</p>
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Casa Vento</span>
       </div>
-      <div>
-        <h4>Página</h4>
-        <ul>
-          <li><a href="#suites">Suítes</a></li>
-          <li><a href="#cafe">Café</a></li>
-          <li><a href="#regiao">Região</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Contato</h4>
-        <ul>
-          <li><a href="tel:+5548991784402">(48) 99178-4402</a></li>
-          <li><a href="mailto:reservas@casavento.com.br">reservas@casavento.com.br</a></li>
-        </ul>
+      <div class="site-footer__links">
+        <a href="#catalogo">Roteiros</a>
+        <a href="#agenda">Saídas</a>
+        <a href="#equipe">Anfitriões</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
       </div>
     </div>
-    <p class="demo-notice">Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-      depoimentos são fictícios. Não há reserva real disponível.</p>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Casa Vento é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Pousada · Praia do Rosa, Santa Catarina</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+    </div>
   </div>
 </footer>
 
-<a class="demo-chip" href="../../index.html">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H6"/><path d="m11 19-7-7 7-7"/></svg>
-  Voltar ao mostruário
-</a>
-
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

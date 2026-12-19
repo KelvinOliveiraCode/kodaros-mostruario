@@ -1,284 +1,412 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="dark" data-style="editorial">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Forno Lento — pizzaria de massa de 48 horas no Alto de Pinheiros</title>
-  <meta name="description" content="Pizzaria no Alto de Pinheiros com massa de 48 horas e forno a lenha a 430 graus. Duas fornadas por dia, nove mesas, retirada no balcão. Pizza a partir de R$ 62.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Rubik:wght@400;500;600&family=Azeret+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/kit.css">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forno Lento, Pizzaria</title>
+<meta name="description" content="Forno Lento: Massa de 48 horas em forno a lenha. Pizzaria em Alto de Pinheiros, São Paulo. Pizza a partir de R$ 62.">
+<meta name="theme-color" content="#0f1813">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&amp;family=Nunito+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/kit.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="masthead wrap fl-head">
-    <a class="brand fl-brand" href="#conteudo">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64" aria-hidden="true">
-      <span>Forno Lento</span>
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Forno Lento, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Forno Lento</span>
     </a>
-    <nav class="nav nav--responsive" aria-label="Principal">
-      <a href="#cardapio">Pizzas</a>
-      <a href="#horarios">Fornadas</a>
-      <a href="#local">A casa</a>
-      <a href="#contato">Retirada</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Cardápio</a>
+      <a href="#agenda">Horários</a>
+      <a href="#equipe">Cozinha</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-    <a class="btn btn--sm fl-head__cta" href="tel:+551130317742">(11) 3031-7742</a>
-  </header>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Reservar balcão</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-forno-lento">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
-  <main id="conteudo">
+<div class="mobile-drawer" id="drawer-forno-lento">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Cardápio</a>
+    <a href="#agenda">Horários</a>
+    <a href="#equipe">Cozinha</a>
+    <a href="#depoimentos">Clientes</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Reservar balcão</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
+  </div>
+</div>
 
-    <section class="hero fl-hero">
-      <div class="wrap">
-        <div class="fl-hero__card">
-          <img class="fl-hero__bg" src="assets/hero.svg" alt="" width="1200" height="900" aria-hidden="true">
-          <div class="fl-hero__content">
-            <p class="fl-kicker">Alto de Pinheiros · terça a domingo</p>
-            <h1 class="fl-title">Massa de 48 horas, forno a 430 graus</h1>
-            <p class="lede fl-lede">Abrimos às 18h e fechamos quando a bola de massa acaba: 22h30 durante a semana, meia-noite na sexta e no sábado. Nove mesas, sem reserva, e retirada no balcão. Pizza a partir de R$ 62.</p>
-            <div class="cluster fl-ctas">
-              <a class="btn" href="#cardapio">Ver as pizzas e os preços</a>
-              <a class="link-arrow" href="#horarios">
-                Como funciona a fornada
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-              </a>
+<main id="conteudo" tabindex="-1">
+  
+      <section class="hero">
+        <div class="wrap">
+          <div class="hero__grid hero__grid--aside">
+            <div>
+              <p class="eyebrow">Alimentação · Alto de Pinheiros, São Paulo</p>
+              <nav class="aside-index" aria-label="Navegação rápida">
+                <a href="#catalogo"><span>01</span> Cardápio</a>
+                <a href="#agenda"><span>02</span> Horários</a>
+                <a href="#equipe"><span>03</span> Cozinha</a>
+                <a href="#duvidas"><span>04</span> Dúvidas</a>
+                <a href="#contato"><span>05</span> Reservar balcão</a>
+              </nav>
+            </div>
+            <div>
+              
+    <div class="meta-line">
+      <span class="meta-accent">Alimentação</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Pizzaria</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Alto de Pinheiros, São Paulo</span>
+    </div>
+              <h1 class="hero__title">Massa de 48 horas em forno a lenha</h1>
+              <p class="hero__lede">Duas fornadas por noite, balcão para viagem e ingredientes frescos de pequenos produtores.</p>
+              
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Reservar balcão</a>
+      <a class="btn btn--outline" href="#catalogo">Cardápio</a>
+    </div>
+              
+    <figure class="hero__media">
+      <img src="hero.jpg" alt="Forno Lento, Pizzaria" width="960" height="540" referrerpolicy="no-referrer">
+    </figure>
             </div>
           </div>
+          
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Fermentação</dt>
+          <dd>48 horas a frio</dd>
         </div>
-        <p class="mono fl-hero__cap">Sem delivery e sem taxa de serviço. A fila começa na calçada da Pio XI e o nome fica anotado no caderno do balcão.</p>
-      </div>
-    </section>
-
-    <section class="sec" id="cardapio">
+        <div class="fact-item">
+          <dt>Forno</dt>
+          <dd>430 graus</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Retirada</dt>
+          <dd>Sem espera</dd>
+        </div>
+    </dl>
+        </div>
+      </section>
+  
+    <section class="section section--alt" id="catalogo">
       <div class="wrap">
-        <div class="sec__head fl-head-sec">
-          <h2>As redondas da casa</h2>
-          <p class="lede">Todas têm 32 cm e saem da mesma bola de 250 g. Não fazemos meia a meia, e a borda é sem recheio: é a parte que mostra se a fermentação foi bem feita.</p>
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Cardápio</span>
+            <h2>Pratos, bebidas e valores da casa</h2>
+          </div>
+          <p class="section__lead">Pizza a partir de R$ 62. Filtre por categoria para consultar o que entra em cada opção.</p>
         </div>
 
-        <div class="grid fl-grid">
-          <article class="fl-pizza">
-            <p class="mono fl-pizza__tag">Sem queijo</p>
-            <h3>Marinara</h3>
-            <p>Tomate italiano amassado na mão, alho laminado, orégano e azeite. É a pizza que a gente usa para testar a massa nova.</p>
-            <p class="fl-pizza__price">R$ 54</p>
-          </article>
-          <article class="fl-pizza">
-            <p class="mono fl-pizza__tag">A mais pedida</p>
-            <h3>Margherita</h3>
-            <p>Molho de tomate, mussarela de búfala em lascas grossas, manjericão fresco depois do forno e um fio de azeite.</p>
-            <p class="fl-pizza__price">R$ 62</p>
-          </article>
-          <article class="fl-pizza">
-            <p class="mono fl-pizza__tag">Da casa desde 2016</p>
-            <h3>Calabresa fatiada fina</h3>
-            <p>Calabresa artesanal de Porangaba, cebola roxa em pétalas e azeitona preta. Sem queijo extra.</p>
-            <p class="fl-pizza__price">R$ 68</p>
-          </article>
-          <article class="fl-pizza">
-            <p class="mono fl-pizza__tag">Com ovo</p>
-            <h3>Portuguesa</h3>
-            <p>Presunto cru, ovo caipira, cebola, ervilha fresca e azeitona. O ovo entra nos últimos 20 segundos de forno.</p>
-            <p class="fl-pizza__price">R$ 72</p>
-          </article>
-          <article class="fl-pizza">
-            <p class="mono fl-pizza__tag">Sem molho</p>
-            <h3>Quatro queijos</h3>
-            <p>Mussarela, gorgonzola, provolone e parmesão de 24 meses ralado na hora. Base de creme de leite, não de tomate.</p>
-            <p class="fl-pizza__price">R$ 76</p>
-          </article>
-          <article class="fl-pizza">
-            <p class="mono fl-pizza__tag">Do caderno de 2018</p>
-            <h3>Linguiça e cebola</h3>
-            <p>Linguiça de porco esfarelada, cebola caramelizada com açúcar mascavo e uma pimenta calabresa por cima.</p>
-            <p class="fl-pizza__price">R$ 74</p>
-          </article>
-          <article class="fl-pizza fl-pizza--hi">
-            <p class="mono fl-pizza__tag">Só 12 por noite</p>
-            <h3>Burrata e tomate confit</h3>
-            <p>Burrata de 125 g colocada depois do forno, tomate confit em azeite com alho e manjericão. A massa vai só com sal.</p>
-            <p class="fl-pizza__price">R$ 88</p>
-          </article>
-          <article class="fl-pizza">
-            <p class="mono fl-pizza__tag">Doce ou de entrada</p>
-            <h3>Gorgonzola, pera e nozes</h3>
-            <p>Pera em fatias finas, gorgonzola dolce e nozes tostadas na própria pedra antes de montar.</p>
-            <p class="fl-pizza__price">R$ 78</p>
-          </article>
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-forno-lento">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Clássicas">Clássicas</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Autorais">Autorais</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Doce">Doce</button>
         </div>
 
-        <div class="grid fl-extras">
-          <div>
-            <h3 class="fl-mini-title">Entradas e sobremesa</h3>
-            <ul class="price-list">
-              <li><span>Focaccia de alecrim<small>massa da casa, azeite e flor de sal</small></span> <b>R$ 28</b></li>
-              <li><span>Burrata com tomate confit<small>pão de fermentação natural para acompanhar</small></span> <b>R$ 52</b></li>
-              <li><span>Pizza de chocolate 70%<small>com flor de sal e azeite, depois do forno</small></span> <b>R$ 48</b></li>
-            </ul>
-          </div>
-          <div>
-            <h3 class="fl-mini-title">Para beber</h3>
-            <ul class="price-list">
-              <li><span>Chope pilsen, 300 ml<small>tirado na hora, na serpentina de cobre</small></span> <b>R$ 14</b></li>
-              <li><span>Vinho da casa, taça<small>tinto italiano, muda a cada duas semanas</small></span> <b>R$ 32</b></li>
-              <li><span>Água com gás, 500 ml<small>garrafa de vidro</small></span> <b>R$ 8</b></li>
-            </ul>
-          </div>
+        <div class="cards-grid" id="grid-forno-lento">
+          
+            <article class="item-card" data-group="Clássicas">
+              <div class="item-card__meta">
+                <span>Clássicas</span>
+                <span>35 cm</span>
+              </div>
+              <h3>Margherita</h3>
+              <p>Molho de tomate pelado amassado à mão, mozzarella fior di latte e manjericão.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 62</span>
+                <span class="item-card__detail">Forno Lento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Clássicas">
+              <div class="item-card__meta">
+                <span>Clássicas</span>
+                <span>35 cm</span>
+              </div>
+              <h3>Marinara com alho assado</h3>
+              <p>Tomate, orégano fresco, azeite extravirgem e lâminas de alho confit.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 56</span>
+                <span class="item-card__detail">Forno Lento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Autorais">
+              <div class="item-card__meta">
+                <span>Autorais</span>
+                <span>35 cm</span>
+              </div>
+              <h3>Abobrinha e pecorino</h3>
+              <p>Base branca com ricota da casa, abobrinha grelhada, raspas de limão e pecorino.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 74</span>
+                <span class="item-card__detail">Forno Lento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Autorais">
+              <div class="item-card__meta">
+                <span>Autorais</span>
+                <span>35 cm</span>
+              </div>
+              <h3>Calabresa artesanal</h3>
+              <p>Linguiça curada no bairro, cebola roxa fina e pimenta preta moída na hora.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 76</span>
+                <span class="item-card__detail">Forno Lento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Autorais">
+              <div class="item-card__meta">
+                <span>Autorais</span>
+                <span>35 cm</span>
+              </div>
+              <h3>Cogumelos da serra</h3>
+              <p>Mix de shimeji e shiitake salteados na manteiga de tomilho com queijo meia cura.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 79</span>
+                <span class="item-card__detail">Forno Lento</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Doce">
+              <div class="item-card__meta">
+                <span>Doce</span>
+                <span>28 cm</span>
+              </div>
+              <h3>Peras assadas e mel</h3>
+              <p>Lâminas de pera, mascarpone leve e mel cru de florada silvestre.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 54</span>
+                <span class="item-card__detail">Forno Lento</span>
+              </div>
+            </article>
         </div>
       </div>
     </section>
 
-    <section class="sec fl-forno" id="horarios">
+    <section class="section" id="agenda">
       <div class="wrap">
-        <div class="sec__head fl-head-sec">
-          <h2>Duas fornadas, uma pedra</h2>
-          <p class="lede">A pedra fica a 430 graus e cada pizza assa em 90 segundos, girando uma vez na metade do tempo. Acabou a bola da noite, acabou o serviço.</p>
-        </div>
-
-        <div class="fl-timeline">
-          <div class="fl-step">
-            <p class="mono fl-step__time">24 h</p>
-            <h3>Bloco</h3>
-            <p>Farinha tipo 00, 62% de água, 2,8% de sal e 0,4 g de fermento fresco por litro. Descansa em caixa fechada, na bancada fria a 18 graus.</p>
-          </div>
-          <div class="fl-step">
-            <p class="mono fl-step__time">24 h</p>
-            <h3>Bolas de 250 g</h3>
-            <p>Dividida à mão, sem cilindro. Cada bola descansa mais um dia na caixa, e é aí que a borda cresce.</p>
-          </div>
-          <div class="fl-step">
-            <p class="mono fl-step__time">90 s</p>
-            <h3>Forno a lenha</h3>
-            <p>Pedra a 430 graus, lenha de eucalipto seca por oito meses. Uma volta na metade do tempo e a pizza sai com a borda leopardo.</p>
-          </div>
-        </div>
-
-        <div class="grid fl-hora-grid">
+        <div class="section__head">
           <div>
-            <h3 class="fl-mini-title">Horário da casa</h3>
-            <table class="schedule fl-schedule">
-              <caption class="visually-hidden">Dias de funcionamento e horário de fechamento</caption>
-              <thead>
-                <tr><th scope="col">Dia</th><th scope="col">Abre</th><th scope="col">Última fornada</th></tr>
-              </thead>
-              <tbody>
-                <tr><th scope="row">Terça a quinta</th><td>18h</td><td>22h30</td></tr>
-                <tr><th scope="row">Sexta e sábado</th><td>18h</td><td>meia-noite</td></tr>
-                <tr><th scope="row">Domingo</th><td>18h</td><td>22h</td></tr>
-                <tr><th scope="row">Segunda</th><td class="is-off">fechado</td><td class="is-off">fechado</td></tr>
-              </tbody>
-            </table>
+            <span class="eyebrow">Abertura</span>
+            <h2>Horários de salão e retirada</h2>
           </div>
-          <div class="fl-board">
-            <h3 class="fl-mini-title">Quadro do balcão</h3>
-            <ul class="fl-board__list">
-              <li><span class="mono">18h00</span> primeira fornada, 22 pizzas</li>
-              <li><span class="mono">20h30</span> segunda fornada, 18 pizzas</li>
-              <li><span class="mono">21h00</span> a gente avisa quantas bolas ainda restam</li>
-              <li><span class="mono">22h00</span> a cozinha para de montar e só assa o que já está na bancada</li>
-            </ul>
-            <p class="mono fl-board__note">Massa que sobra vai para a focaccia do dia seguinte. Nunca congela.</p>
-          </div>
+          <p class="section__lead">Quarta a domingo, 18h às 23h. Atendimento em Alto de Pinheiros, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>18h00</strong></td>
+                  <td class="is-gold">Abertura</td>
+                  <td>Primeira fornada do dia</td>
+                </tr>
+                <tr>
+                  <td><strong>20h00</strong></td>
+                  <td class="is-gold">Pico de salão</td>
+                  <td>Retirada em 20 minutos</td>
+                </tr>
+                <tr>
+                  <td><strong>22h30</strong></td>
+                  <td class="is-gold">Últimos pedidos</td>
+                  <td>Enquanto durar a massa</td>
+                </tr>
+                <tr>
+                  <td><strong>Segunda e terça</strong></td>
+                  <td class="is-gold">Fechado</td>
+                  <td>Preparo da fermentação</td>
+                </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <section class="sec" id="local">
-      <div class="wrap grid fl-local">
-        <div>
-          <h2>Nove mesas e um balcão</h2>
-          <div class="prose fl-prose">
-            <p>A casa fica na Rua Pio XI, 1.180, no Alto de Pinheiros, num sobrado de esquina com a fachada pintada de vermelho-tijolo. O forno foi construído em 2016 pelo mesmo pedreiro que fez o da casa antiga, em Perdizes.</p>
-            <p>São nove mesas de dois e quatro lugares, mais quatro bancos no balcão de mármore. Não aceitamos reserva: quem chega anota o nome e espera na calçada, com um copo de chope se quiser.</p>
-            <p>A retirada acontece no balcão da porta lateral. A pizza vai em caixa de papelão com furo de respiro, e a gente explica como reassar em casa antes de você sair.</p>
-          </div>
-          <figure class="fl-figure">
-            <img src="assets/work-2.svg" alt="Desenho da boca do forno a lenha com a pá de pizza apoiada" width="1200" height="900">
-            <figcaption>A pá tem cabo de 1,80 m. Foi feita por um ferreiro de Cotia em 2016 e só cabe na boca do forno na horizontal.</figcaption>
-          </figure>
-        </div>
-        <aside class="fl-data">
-          <h3>Ficha da casa</h3>
-          <ul class="fl-data__list">
-            <li><span>Endereço</span><strong>Rua Pio XI, 1.180</strong></li>
-            <li><span>Bairro</span><strong>Alto de Pinheiros, São Paulo</strong></li>
-            <li><span>Mesas</span><strong>9, sem reserva</strong></li>
-            <li><span>Forno</span><strong>lenha, pedra a 430 graus</strong></li>
-            <li><span>Massa</span><strong>48 horas, tipo 00</strong></li>
-            <li><span>Delivery</span><strong>não fazemos</strong></li>
-            <li><span>Retirada</span><strong>balcão lateral, 12 min</strong></li>
-            <li><span>Cartões</span><strong>débito, crédito e Pix</strong></li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section class="sec fl-vozes" id="vozes">
+    <section class="section section--alt" id="depoimentos">
       <div class="wrap">
-        <div class="sec__head">
-          <h2>Quem já esperou na calçada</h2>
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Clientes</span>
+            <h2>Quem já sentou à mesa</h2>
+          </div>
         </div>
-        <div class="grid fl-voice-grid">
-          <blockquote class="fl-voice">
-            <p>“Cheguei 18h10 numa quarta e a marinara já tinha acabado. Voltei na quinta às 18h em ponto: a borda inflada, o fundo sem queimar embaixo. Passou a ser a minha terça-feira.”</p>
-            <cite>Bruno Salla, 34 anos, designer. Cliente desde 2020.</cite>
-          </blockquote>
-          <blockquote class="fl-voice">
-            <p>“Levo para casa e reasso na frigideira por dois minutos, como o pessoal do balcão ensinou. A borda volta a ficar crocante, e é isso que eu conto para todo mundo.”</p>
-            <cite>Marina Ok, 29 anos, jornalista. Cliente desde 2022.</cite>
-          </blockquote>
-          <blockquote class="fl-voice">
-            <p>“Perguntei da fermentação e o dono me mostrou o caderno com a contagem de bolas por dia. Fiquei fã antes de provar a primeira fatia.”</p>
-            <cite>Henrique Prado, 41 anos, padeiro. Cliente desde 2019.</cite>
-          </blockquote>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>Massa leve que não pesa depois de comer uma inteira. A borda sai tostada sem queimar.</blockquote>
+              <figcaption>
+                <strong>Daniel Rocha</strong>
+                <span>Alto de Pinheiros</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>A retirada no balcão é pontual: pedi às 19h10 e retirei saindo fumaça às 19h30.</blockquote>
+              <figcaption>
+                <strong>Tatiana Melo</strong>
+                <span>Vila Madalena</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>O menu curto é um alívio. Cada sabor está realmente equilibrado.</blockquote>
+              <figcaption>
+                <strong>André Pires</strong>
+                <span>Butantã</span>
+              </figcaption>
+            </figure>
         </div>
       </div>
     </section>
 
-    <section class="sec fl-contato" id="contato">
-      <div class="wrap grid fl-contato__in">
-        <div>
-          <h2>Retirada no balcão</h2>
-          <p class="lede">O telefone abre às 17h30. A pizza fica pronta em 12 minutos e espera até 20 minutos depois do horário combinado.</p>
-          <ol class="steps fl-steps">
-            <li>
-              <h3>Ligue e escolha</h3>
-              <p>Diga a pizza e o nome. A gente confirma quantas bolas ainda restam antes de fechar o pedido.</p>
-            </li>
-            <li>
-              <h3>Pague por Pix ou cartão</h3>
-              <p>No balcão lateral, na Rua Pio XI. Não tem estacionamento próprio: a vaga é na rua, em zona azul até as 22h.</p>
-            </li>
-            <li>
-              <h3>Reasse em casa</h3>
-              <p>Frigideira seca, fogo alto, dois minutos com a tampa. Ou forno doméstico a 250 graus por quatro minutos, na grade.</p>
-            </li>
-          </ol>
+    <section class="section" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Cozinha</span>
+            <h2>Quem assina o preparo diário</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Forno Lento.</p>
         </div>
-        <aside class="fl-tel">
-          <h3>Telefone do balcão</h3>
-          <p class="fl-tel__num"><a href="tel:+551130317742">(11) 3031-7742</a></p>
-          <p class="mono fl-tel__when">a partir das 17h30, terça a domingo</p>
-          <p>Recado fora do horário não é aceito. Se a linha estiver ocupada, é porque alguém está escolhendo a pizza na frente da gente.</p>
-          <p class="mono fl-tel__note">Rua Pio XI, 1.180 — Alto de Pinheiros, São Paulo. A 900 m da estação Fradique Coutinho.</p>
-        </aside>
+        <div class="team-grid cards-grid--2">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">VB</div>
+              <h3>Vitor Bellini</h3>
+              <p class="team-card__role">Mestre pizzaiolo</p>
+              <p>Trabalha com farinha moída em pedra e hidratação de 70 por cento.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">GC</div>
+              <h3>Gabriel Costa</h3>
+              <p class="team-card__role">Forneiro</p>
+              <p>Controla lenha seca de eucalipto e temperatura de lastro a noite toda.</p>
+            </article>
+        </div>
       </div>
     </section>
 
-  </main>
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Informações</span>
+            <h2>Reservas, alergênicos e entrega</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Vocês aceitam meio a meio?</summary>
+              <div class="faq-item__body">Como as pizzas são individuais de 35 cm assadas rapidamente, trabalhamos com sabor inteiro.</div>
+            </details>
+            <details class="faq-item">
+              <summary>A massa contém leite ou ovo?</summary>
+              <div class="faq-item__body">Não. Apenas farinha italiana, água, sal marinho e levain natural.</div>
+            </details>
+            <details class="faq-item">
+              <summary>É possível reservar mesa?</summary>
+              <div class="faq-item__body">Atendemos por ordem de chegada no salão com lista de espera digital na porta.</div>
+            </details>
+            <details class="faq-item">
+              <summary>As pizzas esgotam antes das 23h?</summary>
+              <div class="faq-item__body">Em sábados cheios a última massa costuma sair perto das 22h15.</div>
+            </details>
+        </div>
+      </div>
+    </section>
 
-  <footer class="site-footer">
-    <div class="wrap fl-footer">
-      <p class="fl-footer__brand">Forno Lento</p>
-      <p>Rua Pio XI, 1.180 · Alto de Pinheiros, São Paulo<br>(11) 3031-7742 · terça a domingo, a partir das 18h</p>
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Reservar balcão</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Rua Pedroso de Morais, 1980, Alto de Pinheiros, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Quarta a domingo, 18h às 23h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 3034 1120</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Vitor Bellini, Pizzaiolo e padeiro</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-forno-lento">Seu nome</label>
+                <input id="nome-forno-lento" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-forno-lento">Telefone ou email</label>
+                <input id="contato-forno-lento" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-forno-lento">Interesse principal</label>
+              <select id="opcao-forno-lento" name="opcao">
+                <option value="Margherita">Margherita (R$ 62)</option><option value="Marinara com alho assado">Marinara com alho assado (R$ 56)</option><option value="Abobrinha e pecorino">Abobrinha e pecorino (R$ 74)</option><option value="Calabresa artesanal">Calabresa artesanal (R$ 76)</option><option value="Cogumelos da serra">Cogumelos da serra (R$ 79)</option><option value="Peras assadas e mel">Peras assadas e mel (R$ 54)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-forno-lento">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-forno-lento" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Reservar balcão</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Forno Lento</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Cardápio</a>
+        <a href="#agenda">Horários</a>
+        <a href="#equipe">Cozinha</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </div>
     </div>
-    <div class="wrap">
-      <p class="demo-notice">Página de demonstração criada pela Kodaros. Nome, endereço, preços e depoimentos são fictícios.</p>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Forno Lento é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Pizzaria · Alto de Pinheiros, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
     </div>
-  </footer>
+  </div>
+</footer>
 
-  <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

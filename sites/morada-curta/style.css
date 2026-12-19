@@ -1,0 +1,26 @@
+/* Morada Curta: tema light, estilo editorial. */
+:root {
+  --k-bg: #fbf7ee;
+  --k-surface: #f2ead9;
+  --k-surface-strong: #e9dfc6;
+  --k-fg: #282014;
+  --k-muted: #6a5a42;
+  --k-line: #d9cbab;
+  --k-accent: #a4461a;
+  --k-accent-2: #2e5570;
+  --k-accent-neutral: #6a5a42;
+  --k-ink: #fcf8f1;
+  --k-hdr: rgba(251, 247, 238, 0.92);
+  --k-status: #2e5570;
+  --k-font-display: "Bricolage Grotesque", Georgia, system-ui, sans-serif;
+  --k-font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Azeret Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

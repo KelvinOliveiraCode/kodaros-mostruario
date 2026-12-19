@@ -1,0 +1,26 @@
+/* Ouvir Bem: tema light, estilo capsule. */
+:root {
+  --k-bg: #efefec;
+  --k-surface: #e4e3df;
+  --k-surface-strong: #d9d8d2;
+  --k-fg: #1c1e21;
+  --k-muted: #585d63;
+  --k-line: #c7c8c1;
+  --k-accent: #9e603d;
+  --k-accent-2: #296466;
+  --k-accent-neutral: #585d63;
+  --k-ink: #fafaf8;
+  --k-hdr: rgba(239, 239, 236, 0.92);
+  --k-status: #296466;
+  --k-font-display: "Fraunces", Georgia, system-ui, sans-serif;
+  --k-font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

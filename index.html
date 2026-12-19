@@ -4,176 +4,166 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kodaros, Mostruário de landing pages</title>
-<meta name="description" content="Mostruário da Kodaros: 50 landing pages de demonstração, uma para cada nicho , de salão de beleza a marcenaria. Filtre por área e abra cada página por dentro.">
-<meta name="theme-color" content="#070709">
+<meta name="description" content="Mostruário de exemplos genéricos da kodaros. Sites feitos sob demanda são bem mais completos, personalizados e específicos para cada negócio.">
+<meta name="theme-color" content="#15161A">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kodaros, Mostruário de landing pages">
-<meta property="og:description" content="Cinquenta landing pages, uma para cada nicho. Cada uma escrita para um negócio específico.">
+<meta property="og:description" content="Exemplos genéricos de landing pages para diferentes negócios. Projetos sob demanda são mais completos e específicos.">
 <meta property="og:image" content="assets/img/og.jpg">
-<link rel="icon" href="assets/img/favicon-192.png" sizes="192x192">
-<link rel="apple-touch-icon" href="assets/img/favicon-192.png">
+<link rel="icon" href="assets/img/kodaros-logo.png" sizes="48x48">
+<link rel="apple-touch-icon" href="assets/img/kodaros-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/hub.css">
 </head>
 <body>
+<a class="visually-hidden" href="#content">Pular para o conteúdo</a>
 
-<!-- ------------------------------------------------------------- splash · padrão boot da landing -->
-<div class="boot" id="boot">
-  <div class="boot-inner">
-    <img class="boot-mark" src="assets/img/bust.webp" alt="" width="121" height="120">
-    <div class="boot-name">KODAROS</div>
-    <div class="boot-bar" role="progressbar" aria-label="Carregando o mostruário" aria-valuemin="0" aria-valuemax="100">
-      <span id="bootFill"></span>
-    </div>
-    <div class="boot-readout">
-      <span id="bootStatus">iniciando runtime</span>
-      <span class="num" id="bootPct">00%</span>
-    </div>
-  </div>
-</div>
-
-<!-- ------------------------------------------------------------- header · alinhado com a landing -->
 <header class="topnav" id="topnav">
-  <div class="wrap topnav-inner">
-    <a class="logo" href="index.html" aria-label="KODAROS, início">
-      <img class="logo-mark" src="assets/img/bust.webp" alt="" width="121" height="120">
-      <span>KODAROS</span>
+  <div class="topnav-bar">
+    <a class="logo" href="index.html" aria-label="kodaros, início">
+      <img class="logo-mark" src="assets/img/kodaros-logo.png" alt="" width="24" height="24">
+      <span>kodaros</span>
     </a>
-    <nav aria-label="Seções do site">
-      <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#modulos">Ecossistema</a>
-      <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#biblioteca">Biblioteca</a>
-      <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#mostruario">Mostruário</a>
-      <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#diagnostico">Diagnóstico</a>
-      <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#duvidas">Dúvidas</a>
+    <nav aria-label="Navegação principal">
+      <a href="#catalogo">Catálogo</a>
+      <a href="#chips">Nichos</a>
+      <a href="https://kodaroslanding.vercel.app/servicos" target="_blank" rel="noopener">Serviços</a>
+      <a href="https://kodaroslanding.vercel.app/sobre" target="_blank" rel="noopener">Sobre</a>
     </nav>
     <div class="topnav-actions">
-      <a class="btn-ghost" href="https://kelvinoliveiracode.github.io/kodaros-landing/#diagnostico">Diagnóstico gratuito</a>
-      <button class="nav-burger" id="navBurger" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
+      <a class="nav-link-teal" href="https://kodaroslanding.vercel.app" target="_blank" rel="noopener">kodaros.app</a>
+      <a class="nav-cta" href="https://kodaroslanding.vercel.app/contato" target="_blank" rel="noopener">Contato</a>
+      <button class="nav-burger" id="navBurger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer">
         <span></span><span></span><span></span>
       </button>
     </div>
   </div>
 </header>
 
-<!-- Drawer mobile, igual ao da landing -->
 <div class="drawer" id="drawer">
-  <nav aria-label="Menu principal">
-    <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#modulos">Ecossistema</a>
-    <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#biblioteca">Biblioteca</a>
-    <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#mostruario">Mostruário</a>
-    <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#diagnostico">Diagnóstico</a>
-    <a href="https://kelvinoliveiracode.github.io/kodaros-landing/#duvidas">Dúvidas</a>
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#chips">Filtrar por nicho</a>
+    <a href="https://kodaroslanding.vercel.app/servicos" target="_blank" rel="noopener">Serviços</a>
+    <a href="https://kodaroslanding.vercel.app/sobre" target="_blank" rel="noopener">Sobre</a>
+    <a href="https://kodaroslanding.vercel.app" target="_blank" rel="noopener">Site principal</a>
   </nav>
   <div class="drawer-actions">
-    <a class="btn-primary" href="https://kelvinoliveiracode.github.io/kodaros-landing/#diagnostico">Começar meu diagnóstico</a>
-    <a class="btn-wa" href="https://wa.me/559192094504?text=Oi!%20Vi%20o%20mostru%C3%A1rio%20da%20KODAROS%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+    <a class="btn-primary" href="https://kodaroslanding.vercel.app/contato" target="_blank" rel="noopener">Falar com a kodaros</a>
   </div>
 </div>
 
 <main id="content" tabindex="-1">
-  <!-- --------------------------------------------------------------- hero -->
   <section class="wrap hub-hero">
-    <p class="eyebrow">Mostruário · 50 páginas · 12 nichos</p>
     <div class="hub-hero__grid">
       <div>
-        <h1>Cinquenta landing pages.<br>Nenhuma parece a outra.</h1>
+        <h1>Exemplos de sites para diferentes negócios.</h1>
         <p class="hub-hero__lede">
-          Cada página aqui foi escrita para um negócio específico: o preço de um corte,
-          a fornada de uma padaria, o prazo de uma obra. Escolha um nicho, abra e repare
-          no que muda quando a página entende o assunto.
+          Cada página deste mostruário apresenta identidade visual, cores, tipografia e imagens próprias para ilustrar diferentes estilos e segmentos.
         </p>
       </div>
+      <aside class="hub-notice" aria-label="Aviso sobre os exemplos">
+        <p class="hub-notice__title">Aviso importante</p>
+        <p class="hub-notice__text">
+          Os sites presentes aqui são genéricos e servem apenas como demonstração. Sites feitos sob demanda são bem mais completos, personalizados e específicos para o seu negócio.
+        </p>
+      </aside>
     </div>
+    <figure class="hub-hero__visual">
+      <img src="assets/img/editorial/hub-hero.jpg" alt="Painéis arquitetônicos em grafite e vidro com reflexo prismático sutil da kodaros" width="1280" height="720" referrerpolicy="no-referrer">
+    </figure>
+    <div class="spectrum-line" aria-hidden="true"></div>
   </section>
 
-  <!-- ------------------------------------------------------------ catálogo -->
   <section class="catalog" id="catalogo" aria-labelledby="catalogo-titulo">
     <h2 class="visually-hidden" id="catalogo-titulo">Catálogo de páginas</h2>
 
-    <div class="controls">
-      <div class="wrap">
+    <div class="wrap">
+      <div class="controls">
         <div class="controls__row">
           <div class="search">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
               <circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>
             </svg>
             <label class="visually-hidden" for="search">Buscar por negócio, nicho ou cidade</label>
-            <input id="search" type="search" placeholder="Buscar: pizza, dentista, casamento, Moema…" autocomplete="off">
+            <input id="search" type="search" placeholder="Buscar: pizza, dentista, Curitiba, oficina" autocomplete="off">
           </div>
           <label class="visually-hidden" for="sort">Ordenar</label>
           <select id="sort" aria-label="Ordenar páginas">
             <option value="default">Ordem do mostruário</option>
-            <option value="az">A–Z por nome</option>
+            <option value="az">Ordem alfabética (A a Z)</option>
             <option value="cat">Agrupar por nicho</option>
           </select>
         </div>
-        <div class="chips" id="chips" role="group" aria-label="Filtrar por área" style="margin-top:.85rem"></div>
+        <div class="chips" id="chips" role="group" aria-label="Filtrar por nicho"></div>
       </div>
-    </div>
 
-    <div class="wrap">
-      <div class="result-line">
-        <span><b id="count">50</b> páginas no mostruário</span>
+      <div class="result-line" id="result-line" hidden>
+        <span>Resultados filtrados</span>
         <button class="reset" type="button" id="reset" hidden>Limpar filtros</button>
       </div>
 
       <div class="grid" id="grid"></div>
 
       <div class="empty" id="empty" hidden>
-        <h3>Nenhuma página com esse filtro</h3>
-        <p>Tente outro termo, ou limpe os filtros para ver as cinquenta.</p>
+        <h3>Nenhuma página encontrada</h3>
+        <p>Tente outro termo de busca ou limpe os filtros para ver todo o catálogo.</p>
       </div>
     </div>
   </section>
 </main>
 
-<!-- ------------------------------------------------------------- footer · alinhado com a landing -->
-<footer class="pagefoot">
+<footer class="pagefoot" id="sobre">
   <div class="wrap">
     <div class="foot-top">
       <div class="foot-brand">
-        <img class="logo-mark" src="assets/img/bust.webp" alt="" width="121" height="120" style="width:52px;height:52px">
-        <p style="max-width:42ch;margin-top:1rem">Landing pages para negócios que têm algo concreto para dizer. Página feita, texto escrito, imagem resolvida.</p>
+        <div class="logo" style="padding-left:0">
+          <img class="logo-mark" src="assets/img/kodaros-logo.png" alt="" width="24" height="24">
+          <span>kodaros</span>
+        </div>
+        <p>Agentes, sistemas e páginas que fazem trabalho real. Construímos, publicamos e operamos.</p>
+        <a class="btn-primary" href="https://kodaroslanding.vercel.app/contato" target="_blank" rel="noopener">Falar com a kodaros</a>
+        <br>
+        <a class="foot-email" href="mailto:kodaros01@gmail.com">kodaros01@gmail.com</a>
       </div>
-      <div class="foot-col">
-        <h3>Plataforma</h3>
+      <div class="foot-col foot-col--yellow">
+        <h3>Mostruário</h3>
         <ul>
-          <li><a href="https://kelvinoliveiracode.github.io/kodaros-landing/#modulos">Ecossistema</a></li>
-          <li><a href="https://kelvinoliveiracode.github.io/kodaros-landing/#biblioteca">Biblioteca</a></li>
-          <li><a href="https://kelvinoliveiracode.github.io/kodaros-landing/#mostruario">Mostruário</a></li>
-          <li><a href="https://kelvinoliveiracode.github.io/kodaros-landing/#diagnostico">Diagnóstico</a></li>
-          <li><a href="https://kelvinoliveiracode.github.io/kodaros-landing/#duvidas">Dúvidas</a></li>
+          <li><a href="#catalogo">Catálogo completo</a></li>
+          <li><a href="#chips">Filtrar por nicho</a></li>
         </ul>
       </div>
-      <div class="foot-col">
-        <h3>Contato e legal</h3>
+      <div class="foot-col foot-col--green">
+        <h3>Produto</h3>
         <ul>
-          <li><a href="https://kelvinoliveiracode.github.io/kodaros-landing/#contato">Falar com a gente</a></li>
-          <li><a href="https://kelvinoliveiracode.github.io/kodaros-landing/#diagnostico">Diagnóstico gratuito</a></li>
-          <li><a href="https://www.instagram.com/kodaros01" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="mailto:kodaros01@gmail.com">kodaros01@gmail.com</a></li>
+          <li><a href="https://kodaroslanding.vercel.app" target="_blank" rel="noopener">Início</a></li>
+          <li><a href="https://kodaroslanding.vercel.app/skills" target="_blank" rel="noopener">Skills</a></li>
+          <li><a href="https://kodaroslanding.vercel.app/agentes" target="_blank" rel="noopener">Agentes</a></li>
+          <li><a href="https://kodaroslanding.vercel.app/newsletter" target="_blank" rel="noopener">Newsletter</a></li>
+        </ul>
+      </div>
+      <div class="foot-col foot-col--orange">
+        <h3>Empresa</h3>
+        <ul>
+          <li><a href="https://kodaroslanding.vercel.app/servicos" target="_blank" rel="noopener">Serviços</a></li>
+          <li><a href="https://kodaroslanding.vercel.app/sobre" target="_blank" rel="noopener">Sobre</a></li>
+          <li><a href="https://kodaroslanding.vercel.app/contato" target="_blank" rel="noopener">Contato</a></li>
+          <li><a href="https://github.com/KelvinOliveiraCode" target="_blank" rel="noopener">GitHub</a></li>
         </ul>
       </div>
     </div>
     <p class="hub-foot__note">
-      Tudo aqui é demonstração. Os 50 negócios são fictícios: nomes, endereços, preços,
-      telefones e depoimentos foram inventados para mostrar o trabalho. Nenhuma página
-      oferece serviço real e nenhuma delas vende nada. Este mostruário existe para
-      mostrar desenho e redação, não para captar cliente.
+      Aviso: os sites presentes neste catálogo são genéricos e fictícios, feitos apenas para demonstração. Nomes, endereços, preços, telefones e relatos são ilustrativos, e nenhum formulário envia dados externos. Sites feitos sob demanda pela kodaros são bem mais completos, personalizados e específicos para cada projeto.
     </p>
     <div class="foot-bottom">
-      <span>© <span id="year">2026</span> KODAROS · Todos os direitos reservados.</span>
-      <a class="foot-credit" href="https://github.com/kelvinoliveiracode" target="_blank" rel="noopener" aria-label="Feito por Kelvin Oliveira. Abrir o GitHub de kelvinoliveiracode em nova aba">
-        <svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"></path></svg>
-        <span>Feito por <b>Kelvin Oliveira</b></span>
-      </a>
+      <span>© <span id="year">2026</span> kodaros. Todos os direitos reservados.</span>
+      <span class="foot-credit">Feito pela <b>kodaros</b></span>
     </div>
   </div>
 </footer>
 
-<!-- ------------------------------------------------------------- viewer -->
 <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewer__name" hidden>
   <div class="viewer__bar">
     <button class="viewer__btn" type="button" id="closeviewer" aria-label="Fechar e voltar ao catálogo">
@@ -181,18 +171,21 @@
       <span>Catálogo</span>
     </button>
     <div class="viewer__title">
-      <strong id="viewer__name">—</strong>
-      <span id="viewer__meta">—</span>
+      <strong id="viewer__name">Página</strong>
+      <span id="viewer__meta">Mostruário</span>
     </div>
     <div class="viewer__spacer"></div>
-    <span class="viewer__note">Demonstração · dados fictícios</span>
+    <div class="viewer__modes" role="group" aria-label="Tamanho da prévia">
+      <button class="mode-btn" type="button" data-mode="desktop" aria-pressed="true">Desktop</button>
+      <button class="mode-btn" type="button" data-mode="mobile" aria-pressed="false">Mobile</button>
+    </div>
     <a class="viewer__btn viewer__btn--primary" id="opennew" href="#" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
-      <span>Abrir em nova aba</span>
+      <span>Nova aba</span>
     </a>
   </div>
-  <div class="viewer__frame">
-    <div class="viewer__loading" id="viewer-loading">Carregando a página</div>
+  <div class="viewer__frame" id="viewer-stage">
+    <div class="viewer__loading" id="viewer-loading">Carregando página</div>
     <iframe id="viewer-frame" title="Prévia da landing page selecionada" loading="lazy"></iframe>
   </div>
 </div>

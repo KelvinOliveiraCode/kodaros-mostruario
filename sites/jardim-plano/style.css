@@ -1,0 +1,26 @@
+/* Jardim Plano: tema dark, estilo gallery. */
+:root {
+  --k-bg: #100e17;
+  --k-surface: #1a1724;
+  --k-surface-strong: #252033;
+  --k-fg: #f1edf6;
+  --k-muted: #aca2bd;
+  --k-line: #342d46;
+  --k-accent: #d09bde;
+  --k-accent-2: #84c0a0;
+  --k-accent-neutral: #aca2bd;
+  --k-ink: #17121f;
+  --k-hdr: rgba(16, 14, 23, 0.88);
+  --k-status: #84c0a0;
+  --k-font-display: "Newsreader", Georgia, system-ui, sans-serif;
+  --k-font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

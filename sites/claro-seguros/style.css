@@ -1,0 +1,26 @@
+/* Claro Seguros: tema light, estilo swiss. */
+:root {
+  --k-bg: #eef3f8;
+  --k-surface: #e3ecf4;
+  --k-surface-strong: #d7e4ef;
+  --k-fg: #142033;
+  --k-muted: #52627a;
+  --k-line: #c3d3e3;
+  --k-accent: #353fa3;
+  --k-accent-2: #ac5230;
+  --k-accent-neutral: #52627a;
+  --k-ink: #f5f8fc;
+  --k-hdr: rgba(238, 243, 248, 0.92);
+  --k-status: #ac5230;
+  --k-font-display: "Playfair Display", Georgia, system-ui, sans-serif;
+  --k-font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

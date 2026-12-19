@@ -1,0 +1,26 @@
+/* Corpo Ativo: tema light, estilo gallery. */
+:root {
+  --k-bg: #eaf2f3;
+  --k-surface: #dce9eb;
+  --k-surface-strong: #cfdee2;
+  --k-fg: #122428;
+  --k-muted: #496369;
+  --k-line: #b6cbd1;
+  --k-accent: #0f807a;
+  --k-accent-2: #a96333;
+  --k-accent-neutral: #496369;
+  --k-ink: #f2f8f9;
+  --k-hdr: rgba(234, 242, 243, 0.92);
+  --k-status: #a96333;
+  --k-font-display: "Schibsted Grotesk", Georgia, system-ui, sans-serif;
+  --k-font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

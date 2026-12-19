@@ -1,0 +1,26 @@
+/* Clara Mendes: tema dark, estilo organic. */
+:root {
+  --k-bg: #0d151f;
+  --k-surface: #14202e;
+  --k-surface-strong: #1c2c3d;
+  --k-fg: #ecf0f6;
+  --k-muted: #96a6be;
+  --k-line: #283d52;
+  --k-accent: #f05767;
+  --k-accent-2: #659ceb;
+  --k-accent-neutral: #96a6be;
+  --k-ink: #101724;
+  --k-hdr: rgba(13, 21, 31, 0.88);
+  --k-status: #659ceb;
+  --k-font-display: "Epilogue", Georgia, system-ui, sans-serif;
+  --k-font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

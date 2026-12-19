@@ -1,0 +1,26 @@
+/* Norte RH: tema dark, estilo organic. */
+:root {
+  --k-bg: #180f12;
+  --k-surface: #24161b;
+  --k-surface-strong: #311e25;
+  --k-fg: #f4ebee;
+  --k-muted: #b89aa4;
+  --k-line: #432a33;
+  --k-accent: #e68293;
+  --k-accent-2: #dad67b;
+  --k-accent-neutral: #b89aa4;
+  --k-ink: #1b1014;
+  --k-hdr: rgba(24, 15, 18, 0.88);
+  --k-status: #dad67b;
+  --k-font-display: "Epilogue", Georgia, system-ui, sans-serif;
+  --k-font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

@@ -1,0 +1,26 @@
+/* Vidro Fino: tema dark, estilo swiss. */
+:root {
+  --k-bg: #0c0e11;
+  --k-surface: #15191e;
+  --k-surface-strong: #1e252b;
+  --k-fg: #edf1f4;
+  --k-muted: #99a6b2;
+  --k-line: #2c3640;
+  --k-accent: #bcc176;
+  --k-accent-2: #75a1c2;
+  --k-accent-neutral: #99a6b2;
+  --k-ink: #121712;
+  --k-hdr: rgba(12, 14, 17, 0.88);
+  --k-status: #75a1c2;
+  --k-font-display: "Newsreader", Georgia, system-ui, sans-serif;
+  --k-font-body: "Figtree", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

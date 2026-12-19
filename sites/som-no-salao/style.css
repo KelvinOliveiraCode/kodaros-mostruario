@@ -1,0 +1,26 @@
+/* Som no Salão: tema dark, estilo capsule. */
+:root {
+  --k-bg: #0d100c;
+  --k-surface: #171b14;
+  --k-surface-strong: #21271d;
+  --k-fg: #eef2e8;
+  --k-muted: #a2ad95;
+  --k-line: #323a2c;
+  --k-accent: #c8a26c;
+  --k-accent-2: #8db794;
+  --k-accent-neutral: #a2ad95;
+  --k-ink: #161a12;
+  --k-hdr: rgba(13, 16, 12, 0.88);
+  --k-status: #8db794;
+  --k-font-display: "Lora", Georgia, system-ui, sans-serif;
+  --k-font-body: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

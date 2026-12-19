@@ -1,6 +1,6 @@
-/* Kodaros, hub do mostruário.
-   Carrega o manifesto, pré-carrega as miniaturas, filtra, busca e abre o site
-   dentro de um iframe (com barra de contexto e link para abrir em nova aba). */
+/* Kodaros, hub do mostruario com 100 paginas.
+   Carrega o manifesto, filtra por nicho/busca, renderiza previas editoriais
+   e abre cada pagina em modal com alternancia Desktop / Mobile. */
 
 (function () {
   "use strict";
@@ -23,38 +23,27 @@
   var bySlug = {};
   SITES.forEach(function (s) { bySlug[s.slug] = s; });
 
-  /* ------------------------------------------------------------- ícones */
-
-  var ICON = {
-    search:
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
-    arrow:
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>',
-    external:
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
-    close:
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>'
-  };
-
-  /* -------------------------------------------------------- normalização */
+  function esc(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
 
   function norm(s) {
     return String(s)
       .toLowerCase()
       .normalize("NFD")
-      .replace(/[̀-ͯ]/g, "");
-  }
-
-  function haystack(site) {
-    return norm(
-      [site.brand, site.niche, site.cat, site.city, site.tagline, site.blurb, site.price, site.slug].join(" ")
-    );
+      .replace(/[\u0300-\u036f]/g, "");
   }
 
   var SEARCH_INDEX = {};
-  SITES.forEach(function (s) { SEARCH_INDEX[s.slug] = haystack(s); });
-
-  /* ------------------------------------------------------------- filtros */
+  SITES.forEach(function (s) {
+    SEARCH_INDEX[s.slug] = norm(
+      [s.brand, s.niche, s.cat, s.city, s.tagline, s.blurb, s.price, s.slug].join(" ")
+    );
+  });
 
   function matches(site) {
     if (state.cats.size && !state.cats.has(site.cat)) return false;
@@ -80,23 +69,23 @@
     return list;
   }
 
-  /* --------------------------------------------------------------- cards */
-
-  function cardMarkup(site, index) {
-    var wide = index % 7 === 3;
+  function cardMarkup(site) {
+    var accent = (site.pal && site.pal.acc) || "#38A3B8";
+    var cover = site.cover || ("assets/covers/" + site.slug + ".jpg");
     return (
-      '<button class="card' + (wide ? " card--wide" : "") + '" type="button" data-slug="' + site.slug + '">' +
-        '<div class="card__thumb">' +
-          '<img src="assets/covers/' + site.slug + '.webp" alt="Print do topo da página ' + site.brand + '" loading="lazy" decoding="async" width="1440" height="1080">' +
-          '<span class="card__cat">' + site.cat + '</span>' +
-          '<span class="card__go" aria-hidden="true">' + ICON.arrow + '</span>' +
+      '<button class="card" type="button" data-slug="' + esc(site.slug) + '" style="--card-accent:' + esc(accent) + '">' +
+        '<div class="card__preview">' +
+          '<img class="card__photo" src="' + esc(cover) + '" alt="Prévia de ' + esc(site.brand) + '" width="768" height="480" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
         '</div>' +
         '<div class="card__body">' +
-          '<span class="card__brand">' + site.brand + '</span>' +
-          '<span class="card__niche">' + site.niche + '</span>' +
+          '<div class="card__preview-top">' +
+            '<span class="card__cat">' + esc(site.cat) + '</span>' +
+          '</div>' +
+          '<span class="card__brand">' + esc(site.brand) + '</span>' +
+          '<span class="card__niche">' + esc(site.niche) + '</span>' +
           '<span class="card__meta">' +
-            '<span>' + site.city + '</span>' +
-            '<span>' + site.price + '</span>' +
+            '<span>' + esc(site.city) + '</span>' +
+            '<span class="card__action">Abrir</span>' +
           '</span>' +
         '</div>' +
       '</button>'
@@ -108,10 +97,6 @@
     var grid = $("#grid");
     grid.innerHTML = list.map(cardMarkup).join("");
 
-    $("#count").textContent = list.length === SITES.length
-      ? String(list.length)
-      : list.length + " de " + SITES.length;
-
     var empty = $("#empty");
     if (!list.length) {
       empty.hidden = false;
@@ -120,10 +105,10 @@
       empty.hidden = true;
     }
 
-    $("#reset").hidden = !(state.query || state.cats.size);
+    var filtered = Boolean(state.query || state.cats.size);
+    if ($("#result-line")) $("#result-line").hidden = !filtered;
+    $("#reset").hidden = !filtered;
   }
-
-  /* --------------------------------------------------------------- chips */
 
   function buildChips() {
     var counts = {};
@@ -135,8 +120,8 @@
     $("#chips").innerHTML = cats
       .map(function (c) {
         return (
-          '<button class="chip" type="button" data-cat="' + c + '" aria-pressed="false">' +
-          c + '<span class="chip__n">' + counts[c] + "</span></button>"
+          '<button class="chip" type="button" data-cat="' + esc(c) + '" aria-pressed="false">' +
+          esc(c) + "</button>"
         );
       })
       .join("");
@@ -156,14 +141,26 @@
     });
   }
 
-  /* -------------------------------------------------------------- viewer */
-
-  var viewer, frame, loading, lastFocus = null;
+  var viewer, stage, frame, loading, lastFocus = null;
   var locks = 0;
-  function lock() { locks++; document.body.style.overflow = "hidden"; }
+
+  function lock() {
+    locks++;
+    document.body.style.overflow = "hidden";
+  }
+
   function unlock() {
     locks = Math.max(0, locks - 1);
     if (!locks) document.body.style.overflow = "";
+  }
+
+  function setPreviewMode(mode) {
+    if (!stage) return;
+    var isMobile = mode === "mobile";
+    stage.classList.toggle("is-mobile", isMobile);
+    $$(".mode-btn").forEach(function (btn) {
+      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-mode") === mode));
+    });
   }
 
   function openSite(slug, push) {
@@ -171,12 +168,12 @@
     if (!site) return;
 
     lastFocus = document.activeElement;
-
     $("#viewer__name").textContent = site.brand;
     $("#viewer__meta").textContent = site.niche + " · " + site.city;
     $("#viewer__link").href = "sites/" + site.slug + "/index.html";
     $("#opennew").href = "sites/" + site.slug + "/index.html";
 
+    setPreviewMode("desktop");
     loading.hidden = false;
     frame.src = "sites/" + site.slug + "/index.html";
 
@@ -198,95 +195,16 @@
     setTimeout(function () {
       viewer.hidden = true;
       frame.src = "about:blank";
-    }, 220);
+    }, 180);
     if (pop !== false) {
       try { history.pushState({}, "", location.pathname + location.search); } catch (e) {}
     }
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
 
-  /* ---------------------------------------------------------------- boot */
-
-  function runBoot(done) {
-    var el = $("#boot");
-    var fill = $("#bootFill");
-    var pct = $("#bootPct");
-    var status = $("#bootStatus");
-    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (!el || !fill || !pct || !status) {
-      done();
-      return;
-    }
-    if (reduce) {
-      done();
-      return;
-    }
-
-    lock();
-    el.classList.add("is-on");
-
-    var steps = ["iniciando runtime", "carregando ativos", "montando interface", "carregando capas", "pronto"];
-    var CRIT = ["assets/img/bust.webp"];
-    var total = SITES.length + CRIT.length;
-    var loaded = 0;
-    var fontsReady = false;
-    var finished = false;
-
-    function paint(p, label) {
-      var v = Math.max(0, Math.min(100, Math.round(p)));
-      fill.style.width = v + "%";
-      pct.textContent = (v < 10 ? "0" : "") + v + "%";
-      if (label) status.textContent = label;
-    }
-
-    function tick() {
-      var p = Math.min(100, Math.round(((loaded / total) * 0.75 + (fontsReady ? 0.25 : 0)) * 100));
-      paint(p, steps[Math.min(3, Math.floor((loaded / total) * 4))]);
-      if (loaded >= total && fontsReady && !finished) {
-        finished = true;
-        paint(100, "pronto");
-        setTimeout(function () {
-          el.classList.remove("is-on");
-          unlock();
-          done();
-        }, 420);
-      }
-    }
-
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(function () {
-        fontsReady = true;
-        tick();
-      });
-    } else {
-      fontsReady = true;
-    }
-
-    // pré-carrega a marca e as capas para a grade abrir sem atraso
-    var queue = CRIT.slice();
-    SITES.forEach(function (site) { queue.push("assets/covers/" + site.slug + ".webp"); });
-    queue.forEach(function (src) {
-      var img = new Image();
-      img.onload = img.onerror = function () {
-        loaded++;
-        tick();
-      };
-      img.src = src;
-    });
-    paint(6, steps[0]);
-
-    // rede de segurança: nunca deixa o boot preso
-    setTimeout(function () {
-      fontsReady = true;
-      loaded = Math.max(loaded, total);
-      tick();
-    }, 4000);
-  }
-
-  /* --------------------------------------------------------------- init */
-
   function init() {
     viewer = $("#viewer");
+    stage = $("#viewer-stage");
     frame = $("#viewer-frame");
     loading = $("#viewer-loading");
 
@@ -318,8 +236,12 @@
 
     $("#closeviewer").addEventListener("click", function () { closeSite(); });
 
-    // O chip "Voltar ao mostruário" dentro da página, quando ela roda no iframe,
-    // deve fechar o visualizador em vez de carregar o hub dentro do próprio iframe.
+    $$(".mode-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setPreviewMode(btn.getAttribute("data-mode"));
+      });
+    });
+
     frame.addEventListener("load", function () {
       loading.hidden = true;
       try {
@@ -332,48 +254,33 @@
             closeSite();
           }
         });
-      } catch (err) {
-        /* origem diferente (file://): o link funciona como fallback */
-      }
+      } catch (err) {}
     });
 
-    /* -------------------------------------------------------- topnav + drawer */
-    (function nav() {
-      var top = $("#topnav");
-      var burger = $("#navBurger");
-      var drawer = $("#drawer");
-      var ticking = false;
+    var burger = $("#navBurger");
+    var drawer = $("#drawer");
 
-      function onScroll() {
-        var y = window.pageYOffset || document.documentElement.scrollTop;
-        if (top) top.classList.toggle("is-scrolled", y > 12);
-        ticking = false;
-      }
-      window.addEventListener("scroll", function () {
-        if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
-      }, { passive: true });
-      onScroll();
+    function setDrawer(open) {
+      if (!burger || !drawer) return;
+      drawer.classList.toggle("is-open", open);
+      burger.setAttribute("aria-expanded", String(open));
+      burger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
+      if (open) lock(); else unlock();
+    }
 
-      function setDrawer(open) {
-        if (!burger || !drawer) return;
-        drawer.classList.toggle("is-open", open);
-        burger.setAttribute("aria-expanded", String(open));
-        burger.setAttribute("aria-label", open ? "Fechar menu" : "Abrir menu");
-        if (open) lock(); else unlock();
-      }
-
-      if (burger && drawer) {
-        burger.addEventListener("click", function () {
-          setDrawer(!drawer.classList.contains("is-open"));
-        });
-        drawer.addEventListener("click", function (e) {
-          if (e.target.closest("a")) setDrawer(false);
-        });
-        document.addEventListener("keydown", function (e) {
-          if (e.key === "Escape" && drawer.classList.contains("is-open")) setDrawer(false);
-        });
-      }
-    })();
+    if (burger && drawer) {
+      burger.addEventListener("click", function () {
+        setDrawer(!drawer.classList.contains("is-open"));
+      });
+      drawer.addEventListener("click", function (e) {
+        if (e.target.closest("a")) setDrawer(false);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && drawer.classList.contains("is-open")) {
+          setDrawer(false);
+        }
+      });
+    }
 
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape" && !viewer.hidden) closeSite();
@@ -385,10 +292,17 @@
       else if (!viewer.hidden) closeSite(false);
     });
 
-    runBoot(function () {
-      var slug = location.hash.replace("#", "");
-      if (slug && bySlug[slug]) openSite(slug, false);
-    });
+    var topnav = $("#topnav");
+    if (topnav) {
+      var onScroll = function () {
+        topnav.classList.toggle("is-scrolled", window.scrollY > 12);
+      };
+      onScroll();
+      window.addEventListener("scroll", onScroll, { passive: true });
+    }
+
+    var initialSlug = location.hash.replace("#", "");
+    if (initialSlug && bySlug[initialSlug]) openSite(initialSlug, false);
   }
 
   if (document.readyState === "loading") {

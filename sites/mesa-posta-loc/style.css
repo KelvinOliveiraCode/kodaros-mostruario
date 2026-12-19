@@ -1,0 +1,26 @@
+/* Mesa Posta: tema light, estilo modular. */
+:root {
+  --k-bg: #f2ebe1;
+  --k-surface: #e7dccd;
+  --k-surface-strong: #dbcdb9;
+  --k-fg: #1c2230;
+  --k-muted: #5b5d63;
+  --k-line: #c9bba8;
+  --k-accent: #354364;
+  --k-accent-2: #9e4934;
+  --k-accent-neutral: #5b5d63;
+  --k-ink: #f8f6f0;
+  --k-hdr: rgba(242, 235, 225, 0.92);
+  --k-status: #9e4934;
+  --k-font-display: "Lora", Georgia, system-ui, sans-serif;
+  --k-font-body: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

@@ -1,0 +1,26 @@
+/* Passo Firme: tema dark, estilo organic. */
+:root {
+  --k-bg: #150d10;
+  --k-surface: #21141a;
+  --k-surface-strong: #2e1c24;
+  --k-fg: #f4ebee;
+  --k-muted: #b89aa4;
+  --k-line: #402832;
+  --k-accent: #dbac8d;
+  --k-accent-2: #d4b181;
+  --k-accent-neutral: #b89aa4;
+  --k-ink: #1b1014;
+  --k-hdr: rgba(21, 13, 16, 0.88);
+  --k-status: #d4b181;
+  --k-font-display: "Crimson Pro", Georgia, system-ui, sans-serif;
+  --k-font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

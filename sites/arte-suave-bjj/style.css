@@ -1,0 +1,26 @@
+/* Arte Suave: tema light, estilo organic. */
+:root {
+  --k-bg: #edeaf3;
+  --k-surface: #e1dceb;
+  --k-surface-strong: #d5cfe3;
+  --k-fg: #1c192e;
+  --k-muted: #565170;
+  --k-line: #c4bad7;
+  --k-accent: #5f4894;
+  --k-accent-2: #9e4e30;
+  --k-accent-neutral: #565170;
+  --k-ink: #f7f6fb;
+  --k-hdr: rgba(237, 234, 243, 0.92);
+  --k-status: #9e4e30;
+  --k-font-display: "Fraunces", Georgia, system-ui, sans-serif;
+  --k-font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

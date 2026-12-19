@@ -1,0 +1,26 @@
+/* Oficina Texto: tema light, estilo atelier. */
+:root {
+  --k-bg: #f8f3ed;
+  --k-surface: #efe7dc;
+  --k-surface-strong: #e6dacc;
+  --k-fg: #231c16;
+  --k-muted: #635548;
+  --k-line: #d8c8b7;
+  --k-accent: #ab5e30;
+  --k-accent-2: #31694f;
+  --k-accent-neutral: #635548;
+  --k-ink: #faf6f0;
+  --k-hdr: rgba(248, 243, 237, 0.92);
+  --k-status: #31694f;
+  --k-font-display: "DM Serif Display", Georgia, system-ui, sans-serif;
+  --k-font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

@@ -1,0 +1,26 @@
+/* Fluxo PDV: tema dark, estilo atelier. */
+:root {
+  --k-bg: #0d0b12;
+  --k-surface: #17141f;
+  --k-surface-strong: #231d2e;
+  --k-fg: #f1edf6;
+  --k-muted: #aca2bd;
+  --k-line: #322a41;
+  --k-accent: #cf96e3;
+  --k-accent-2: #81c3a1;
+  --k-accent-neutral: #aca2bd;
+  --k-ink: #17121f;
+  --k-hdr: rgba(13, 11, 18, 0.88);
+  --k-status: #81c3a1;
+  --k-font-display: "Epilogue", Georgia, system-ui, sans-serif;
+  --k-font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

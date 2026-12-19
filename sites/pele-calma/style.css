@@ -1,0 +1,26 @@
+/* Pele Calma: tema light, estilo modular. */
+:root {
+  --k-bg: #f4efe3;
+  --k-surface: #ebe4d2;
+  --k-surface-strong: #e2d8c2;
+  --k-fg: #231c16;
+  --k-muted: #635548;
+  --k-line: #d2c7ad;
+  --k-accent: #ac5a2f;
+  --k-accent-2: #316950;
+  --k-accent-neutral: #635548;
+  --k-ink: #faf6f0;
+  --k-hdr: rgba(244, 239, 227, 0.92);
+  --k-status: #316950;
+  --k-font-display: "Space Grotesk", Georgia, system-ui, sans-serif;
+  --k-font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

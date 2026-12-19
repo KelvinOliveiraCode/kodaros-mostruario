@@ -1,0 +1,26 @@
+/* Gelato Rua: tema light, estilo brutalist. */
+:root {
+  --k-bg: #f4f7f5;
+  --k-surface: #e6eee7;
+  --k-surface-strong: #d8e3d9;
+  --k-fg: #19261b;
+  --k-muted: #4e6150;
+  --k-line: #c2d3c4;
+  --k-accent: #27725b;
+  --k-accent-2: #aa522f;
+  --k-accent-neutral: #4e6150;
+  --k-ink: #f4f8f4;
+  --k-hdr: rgba(244, 247, 245, 0.92);
+  --k-status: #aa522f;
+  --k-font-display: "Red Hat Display", Georgia, system-ui, sans-serif;
+  --k-font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

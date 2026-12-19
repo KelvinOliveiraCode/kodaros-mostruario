@@ -1,342 +1,431 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="light" data-style="gallery">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spa Betel — massagem em Moema, com hora marcada | São Paulo</title>
-<meta name="description" content="Day spa em Moema, São Paulo. Quatro salas, sessões de 60 e 90 minutos, stone therapy e drenagem. Massagem a partir de R$ 180, sem espera na recepção.">
+<title>Spa Betel, Massagem e day spa</title>
+<meta name="description" content="Spa Betel: Massagem em quatro salas silenciosas. Massagem e day spa em Moema, São Paulo. Massagem a partir de R$ 180.">
+<meta name="theme-color" content="#f4f7f9">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Jost:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="top">
-  <div class="wrap top__in">
-    <nav class="top__nav" aria-label="Principal">
-      <a href="#tratamentos">Tratamentos</a>
-      <a href="#precos">Preços</a>
-      <a href="#equipe">Equipe</a>
-      <a href="#agenda">Agenda</a>
-      <a href="#perguntas">Perguntas</a>
-    </nav>
-    <a class="brand" href="index.html">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Spa Betel, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
       <span class="brand__name">Spa Betel</span>
     </a>
-    <p class="top__meta mono"><a href="tel:+551150512288">(11) 5051-2288</a></p>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Serviços</a>
+      <a href="#agenda">Horários</a>
+      <a href="#equipe">Equipe</a>
+      <a href="#duvidas">Cuidados</a>
+    </nav>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Reservar sessão</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-spa-betel">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="conteudo">
+<div class="mobile-drawer" id="drawer-spa-betel">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Serviços</a>
+    <a href="#agenda">Horários</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#depoimentos">Avaliações</a>
+    <a href="#duvidas">Cuidados</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Reservar sessão</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
+  </div>
+</div>
 
-  <section class="hero hero--full">
-    <img class="hero__bg" src="assets/hero.svg" alt="" width="1200" height="900" aria-hidden="true">
-    <div class="hero__scrim" aria-hidden="true"></div>
-    <div class="wrap hero__in">
-      <p class="eyebrow">Moema · São Paulo · quatro salas</p>
-      <h1 class="hero__title">Massagem em quatro salas e agenda por hora</h1>
-      <p class="lede hero__lede">Sessenta ou noventa minutos, uma pessoa por sala, sem recepção
-        cheia e sem fila de espera. A Betel é a massagem da casa: óleo morno, pressão média e
-        ritmo lento do começo ao fim.</p>
-      <div class="cluster hero__acts">
-        <a class="btn" href="#agenda">Marcar horário</a>
-        <a class="link-arrow" href="#tratamentos">Ver os quatro tratamentos
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="band">
-    <div class="wrap">
-      <ul class="band__list mono">
-        <li>Sessões de 60 e 90 min</li>
-        <li>Quatro salas individuais</li>
-        <li>Sem taxa de serviço</li>
-        <li>Estacionamento no prédio</li>
-        <li>Metrô Eucaliptos a 600 m</li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="sec" id="tratamentos">
-    <div class="wrap narrow">
-      <div class="sec__head">
-        <h2>Quatro tratamentos, sem menu infinito</h2>
-        <p class="lede">A casa tem quatro protocolos fixos. Cada terapeuta faz os quatro, então a
-          sua hora não depende de quem está de plantão no dia.</p>
-      </div>
-
-      <ol class="trat">
-        <li class="trat__row">
-          <p class="trat__num mono">01</p>
-          <div class="trat__body">
-            <h3>Massagem Betel</h3>
-            <p>Corpo inteiro, de bruços e depois de barriga para cima. Óleo de semente de uva
-              aquecido a 38 °C, pressão média, sem manobra de dor. Termina com dez minutos de pés e
-              cabeça, ainda na maca.</p>
-            <p class="trat__meta mono">60 min · R$ 210 &nbsp;/&nbsp; 90 min · R$ 290</p>
-          </div>
-        </li>
-        <li class="trat__row">
-          <p class="trat__num mono">02</p>
-          <div class="trat__body">
-            <h3>Stone therapy</h3>
-            <p>Pedras de basalto a 52 °C na coluna e na lombar, alternando com pedras frias de
-              quartzo nos pontos de tensão. Indicada para quem passa o dia sentada; não é feita em
-              pele com queimadura de sol recente.</p>
-            <p class="trat__meta mono">75 min · R$ 260</p>
-          </div>
-        </li>
-        <li class="trat__row">
-          <p class="trat__num mono">03</p>
-          <div class="trat__body">
-            <h3>Drenagem linfática</h3>
-            <p>Manobras suaves no sentido do fluxo linfático, das extremidades para o centro. Feita
-              com a perna elevada e ligadura elástica no fim, para inchaço de quem fica muito tempo
-              em pé.</p>
-            <p class="trat__meta mono">60 min · R$ 180</p>
-          </div>
-        </li>
-        <li class="trat__row">
-          <p class="trat__num mono">04</p>
-          <div class="trat__body">
-            <h3>Gestante</h3>
-            <p>A partir da 13ª semana, com a cliente de lado e apoio de almofada entre os joelhos.
-              Sem pressão no abdômen e sem óleo com cânfora. Autorização do obstetra na primeira
-              sessão.</p>
-            <p class="trat__meta mono">60 min · R$ 200</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="sec quote-band">
-    <div class="wrap narrow">
-      <blockquote class="quote">
-        “Marquei às 20h de uma quinta e entrei na sala 20h05. Não tem música alta, não tem
-        vendedora oferecendo pacote na saída.”
-        <cite>Lívia Menezes, cliente desde 2022</cite>
-      </blockquote>
-    </div>
-  </section>
-
-  <section class="sec" id="precos">
-    <div class="wrap narrow">
-      <div class="sec__head">
-        <h2>Preço por sessão e por pacote</h2>
-        <p class="lede">O pacote é nominal e vale por doze meses. Sessão remarcada com 4 horas de
-          antecedência não consome crédito.</p>
-      </div>
-
-      <div class="prices">
-        <article class="price">
-          <h3>Avulso</h3>
-          <p class="price__amount">R$ 210</p>
-          <p class="price__period">massagem Betel de 60 min</p>
-          <ul class="price__list">
-            <li>Uma sessão, um horário</li>
-            <li>Pagamento no Pix ou no cartão</li>
-            <li>Cancelamento até 4 h antes</li>
-          </ul>
-        </article>
-
-        <article class="price price--featured">
-          <h3>Pacote de 4</h3>
-          <p class="price__amount">R$ 756</p>
-          <p class="price__period">R$ 189 por sessão · economia de R$ 84</p>
-          <ul class="price__list">
-            <li>Quatro sessões de 60 min</li>
-            <li>Vale por 12 meses</li>
-            <li>Pode trocar por drenagem ou gestante</li>
-          </ul>
-        </article>
-
-        <article class="price">
-          <h3>Pacote de 8</h3>
-          <p class="price__amount">R$ 1.428</p>
-          <p class="price__period">R$ 178,50 por sessão · economia de R$ 252</p>
-          <ul class="price__list">
-            <li>Oito sessões de 60 min</li>
-            <li>Duas podem ser stone therapy com acréscimo de R$ 50</li>
-            <li>Transferível para outra pessoa uma vez</li>
-          </ul>
-        </article>
-      </div>
-
-      <p class="note mono">Sessão de 90 min: R$ 290 avulsa, R$ 261 no pacote de quatro.
-        Não trabalhamos com convênio nem com cobrança de gorjeta.</p>
-    </div>
-  </section>
-
-  <section class="sec" id="equipe">
-    <div class="wrap narrow">
-      <div class="sec__head">
-        <h2>Quem atende</h2>
-        <p class="lede">Três terapeutas fixos, cada um com um dia de folga diferente. Quem marca
-          escolhe a pessoa, não só o horário.</p>
-      </div>
-
-      <ul class="team">
-        <li class="team__row">
-          <span class="avatar" aria-hidden="true">TN</span>
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
           <div>
-            <h3>Tereza Nakagawa</h3>
-            <p>Fundadora. Formada em 2009, faz as quatro massagens e acompanha o caso de cada
-              cliente com hérnia ou pós-cirúrgico.</p>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Beleza</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Massagem e day spa</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Moema, São Paulo</span>
+    </div>
+            <h1 class="hero__title">Massagem em quatro salas silenciosas</h1>
+            <p class="hero__lede">Terapias corporais com hora marcada, sem espera na recepção e com pressão ajustada.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Reservar sessão</a>
+      <a class="btn btn--outline" href="#catalogo">Serviços</a>
+    </div>
           </div>
-          <p class="team__days mono">Ter a sáb</p>
-        </li>
-        <li class="team__row">
-          <span class="avatar" aria-hidden="true">DF</span>
+          
+      <aside class="specimen" aria-label="Resumo da casa">
+        
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Spa Betel, Massagem e day spa" width="960" height="540" referrerpolicy="no-referrer">
+        </div>
+        <div class="specimen__top">
+          <span>Beleza</span>
+          <strong>Massagem a partir de R$ 180</strong>
+        </div>
+        <div class="specimen__monogram">
           <div>
-            <h3>Diego Furtado</h3>
-            <p>Especialista em stone therapy e massagem desportiva. Atende corredor de rua na
-              semana da prova, com sessão de 60 min sem alongamento passivo.</p>
+            <img src="mark.svg" alt="" width="56" height="56" style="margin:0 auto 10px">
+            <div class="specimen__caption">Spa Betel</div>
           </div>
-          <p class="team__days mono">Qua a dom</p>
-        </li>
-        <li class="team__row">
-          <span class="avatar" aria-hidden="true">AB</span>
+        </div>
+        <div class="specimen__list">
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Localização</span><span class="specimen__row-sub">Alameda Jauaperi, 628</span></div>
+            <span class="specimen__row-val">Moema</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Atendimento</span><span class="specimen__row-sub">Segunda a domingo, 10h às 21h</span></div>
+            <span class="specimen__row-val">(11) 3845 9210</span>
+          </div>
+        </div>
+      </aside>
+        </div>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Salas</dt>
+          <dd>4 individuais</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Duração</dt>
+          <dd>60 ou 90 min</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Recepção</dt>
+          <dd>Chá e descanso</dd>
+        </div>
+    </dl>
+      </div>
+    </section>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
           <div>
-            <h3>Aline Bastos</h3>
-            <p>Drenagem linfática e gestante. Pede a autorização do obstetra na primeira sessão e
-              anota a pressão arterial no início de cada atendimento.</p>
+            <span class="eyebrow">Procedimentos</span>
+            <h2>Serviços, tempo e tabela clara</h2>
           </div>
-          <p class="team__days mono">Ter, qui e sex</p>
-        </li>
-      </ul>
-    </div>
-  </section>
+          <p class="section__lead">Massagem a partir de R$ 180. Filtre por categoria para consultar o que entra em cada opção.</p>
+        </div>
 
-  <section class="sec" id="agenda">
-    <div class="wrap narrow agenda">
-      <div>
-        <h2>Agenda e endereço</h2>
-        <p class="lede">Atendimento só com hora marcada, das 10h às 21h. A última sessão de 90 min
-          começa às 19h30.</p>
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-spa-betel">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Massagens">Massagens</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Rituais">Rituais</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Express">Express</button>
+        </div>
 
-        <dl class="hours">
-          <div><dt>Terça a sexta</dt><dd>10h às 21h</dd></div>
-          <div><dt>Sábado</dt><dd>9h às 20h</dd></div>
-          <div><dt>Domingo</dt><dd>10h às 16h</dd></div>
-          <div><dt>Segunda</dt><dd>Fechado</dd></div>
-        </dl>
-
-        <p class="addr">Rua Gaivota, 1.038 — conjunto 42, Moema, São Paulo.<br>
-          Térreo do edifício, com elevador. Metrô Eucaliptos a 600 m, saída pela Avenida
-          Ibirapuera.</p>
-
-        <ul class="contact">
-          <li><span class="mono">Telefone</span><a href="tel:+551150512288">(11) 5051-2288</a></li>
-          <li><span class="mono">WhatsApp</span><a href="tel:+5511994127730">(11) 99412-7730</a></li>
-          <li><span class="mono">E-mail</span><a href="mailto:agenda@spabetel.com.br">agenda@spabetel.com.br</a></li>
-        </ul>
+        <div class="cards-grid" id="grid-spa-betel">
+          
+            <article class="item-card" data-group="Massagens">
+              <div class="item-card__meta">
+                <span>Massagens</span>
+                <span>75 min</span>
+              </div>
+              <h3>Massagem Betel</h3>
+              <p>Técnica autoral de manobras lentas com óleo vegetal aquecido de lavanda e vetiver.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 220</span>
+                <span class="item-card__detail">Spa Betel</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Massagens">
+              <div class="item-card__meta">
+                <span>Massagens</span>
+                <span>60 min</span>
+              </div>
+              <h3>Liberação miofascial</h3>
+              <p>Foco em trapézio, lombar e posteriores para quem passa muitas horas sentado.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 190</span>
+                <span class="item-card__detail">Spa Betel</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Massagens">
+              <div class="item-card__meta">
+                <span>Massagens</span>
+                <span>90 min</span>
+              </div>
+              <h3>Pedras quentes</h3>
+              <p>Basalto aquecido em temperatura controlada para soltar tensões profundas.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 260</span>
+                <span class="item-card__detail">Spa Betel</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Rituais">
+              <div class="item-card__meta">
+                <span>Rituais</span>
+                <span>90 min</span>
+              </div>
+              <h3>Esfoliação e imersão</h3>
+              <p>Esfoliação com sal fino, banho de ofurô e hidratação corporal completa.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 310</span>
+                <span class="item-card__detail">Spa Betel</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Rituais">
+              <div class="item-card__meta">
+                <span>Rituais</span>
+                <span>3 horas</span>
+              </div>
+              <h3>Meio dia de descanso</h3>
+              <p>Sequência de esfoliação, massagem de 90 minutos, máscara facial e lanche leve.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 540</span>
+                <span class="item-card__detail">Spa Betel</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Express">
+              <div class="item-card__meta">
+                <span>Express</span>
+                <span>50 min</span>
+              </div>
+              <h3>Reflexologia plantar</h3>
+              <p>Trabalho focado em pontos de pressão dos pés e panturrilhas.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 180</span>
+                <span class="item-card__detail">Spa Betel</span>
+              </div>
+            </article>
+        </div>
       </div>
+    </section>
 
-      <form class="card booking" action="#agenda" method="get">
-        <h3>Pedir um horário</h3>
-        <p class="booking__hint">Retornamos no WhatsApp em até duas horas, dentro do horário de
-          funcionamento.</p>
-        <div class="field">
-          <label for="nome">Nome</label>
-          <input id="nome" name="nome" type="text" placeholder="Como podemos chamar você" autocomplete="name">
+    <section class="section" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Avaliações</span>
+            <h2>Resultados percebidos na rotina</h2>
+          </div>
         </div>
-        <div class="field">
-          <label for="fone">WhatsApp</label>
-          <input id="fone" name="fone" type="tel" placeholder="(11) 90000-0000" autocomplete="tel">
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>A sala é silenciosa de verdade, sem música alta nem barulho de rua. Voltei a dormir melhor depois da segunda sessão.</blockquote>
+              <figcaption>
+                <strong>Fernando Lopes</strong>
+                <span>Moema</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Pedi pressão moderada na lombar e o atendimento respeitou exatamente o que combinei na ficha.</blockquote>
+              <figcaption>
+                <strong>Mariana Teixeira</strong>
+                <span>Vila Olímpia</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>O ritual de três horas foi o melhor presente que já dei para minha mãe.</blockquote>
+              <figcaption>
+                <strong>Sofia Ribeiro</strong>
+                <span>Brooklin</span>
+              </figcaption>
+            </figure>
         </div>
-        <div class="field">
-          <label for="tratamento">Tratamento</label>
-          <select id="tratamento" name="tratamento">
-            <option>Massagem Betel · 60 min</option>
-            <option>Massagem Betel · 90 min</option>
-            <option>Stone therapy · 75 min</option>
-            <option>Drenagem linfática · 60 min</option>
-            <option>Gestante · 60 min</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="dia">Dia e período</label>
-          <input id="dia" name="dia" type="text" placeholder="Ex.: quinta à noite">
-        </div>
-        <button class="btn btn--block" type="submit">Enviar pedido</button>
-        <p class="booking__note mono">Formulário de demonstração: nada é enviado.</p>
-      </form>
-    </div>
-  </section>
-
-  <section class="sec" id="perguntas">
-    <div class="wrap narrow">
-      <h2>Perguntas que aparecem toda semana</h2>
-      <div class="faq faq--betel">
-        <details>
-          <summary>Preciso chegar antes do horário?</summary>
-          <p>Dez minutos, para trocar de roupa e preencher a ficha com a terapeuta. Se chegar em
-            cima da hora, a sessão termina no horário marcado do mesmo jeito.</p>
-        </details>
-        <details>
-          <summary>Tem vestiário e chuveiro?</summary>
-          <p>Duas cabines com chuveiro quente, toalha e roupão limpos, secador e armário com
-            chave. Traga só o que for usar depois da sessão.</p>
-        </details>
-        <details>
-          <summary>Como funciona o cancelamento?</summary>
-          <p>Até 4 horas antes, sem custo, pelo WhatsApp. Depois disso, a sessão avulsa é cobrada
-            pela metade e o crédito do pacote é consumido.</p>
-        </details>
-        <details>
-          <summary>Posso fazer massagem com hérnia de disco?</summary>
-          <p>Sim, com adaptação: nada de pressão direta na lombar e trabalho de glúteo e
-            posterior de coxa. Traga o laudo da ressonância na primeira visita.</p>
-        </details>
-        <details>
-          <summary>Atendem homens?</summary>
-          <p>Atendem, nas mesmas salas e com o mesmo preço. A sala é individual e a porta tem
-            fechadura, não cortina.</p>
-        </details>
       </div>
-    </div>
-  </section>
+    </section>
 
+    <section class="section section--alt" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Especialistas</span>
+            <h2>Quem atende na cadeira</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Spa Betel.</p>
+        </div>
+        <div class="team-grid ">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">HP</div>
+              <h3>Helena Prado</h3>
+              <p class="team-card__role">Coordenação clínica</p>
+              <p>Fisioterapeuta com atuação em terapia manual e manejo de dor muscular.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">MS</div>
+              <h3>Marcelo Siqueira</h3>
+              <p class="team-card__role">Massoterapeuta</p>
+              <p>Especialista em liberação miofascial para corredores e ciclistas.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">LG</div>
+              <h3>Lívia Gomes</h3>
+              <p class="team-card__role">Esteticista corporal</p>
+              <p>Conduz os rituais de imersão, esfoliação e cuidados faciais.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Atendimento</span>
+            <h2>Dias, encaixes e duração</h2>
+          </div>
+          <p class="section__lead">Segunda a domingo, 10h às 21h. Atendimento em Moema, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>Segunda a sexta</strong></td>
+                  <td class="is-gold">10h às 21h</td>
+                  <td>Último agendamento às 19h45</td>
+                </tr>
+                <tr>
+                  <td><strong>Sábado</strong></td>
+                  <td class="is-gold">9h às 20h</td>
+                  <td>Salas para casal disponíveis</td>
+                </tr>
+                <tr>
+                  <td><strong>Domingo</strong></td>
+                  <td class="is-gold">10h às 18h</td>
+                  <td>Somente com reserva prévia</td>
+                </tr>
+                <tr>
+                  <td><strong>Estacionamento</strong></td>
+                  <td class="is-gold">Valet no local</td>
+                  <td>Cortesia nas duas primeiras horas</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Cuidados</span>
+            <h2>Manutenção, reagendamento e produtos</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Preciso levar roupa específica?</summary>
+              <div class="faq-item__body">Não. Fornecemos roupão, chinelos e peças descartáveis higienizadas na própria sala.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Existe sala para duas pessoas juntas?</summary>
+              <div class="faq-item__body">Sim, temos uma sala dupla para atendimentos em casal ou dupla de amigas.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Posso fazer massagem gestante?</summary>
+              <div class="faq-item__body">Sim, a partir do segundo trimestre com liberação médica e almofadas adequadas.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Vocês vendem vale presente?</summary>
+              <div class="faq-item__body">Sim, em versão digital ou cartão impresso retirado na recepção com validade de seis meses.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Reservar sessão</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Alameda Jauaperi, 628, Moema, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Segunda a domingo, 10h às 21h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 3845 9210</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Helena Prado, Fisioterapeuta responsável</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-spa-betel">Seu nome</label>
+                <input id="nome-spa-betel" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-spa-betel">Telefone ou email</label>
+                <input id="contato-spa-betel" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-spa-betel">Interesse principal</label>
+              <select id="opcao-spa-betel" name="opcao">
+                <option value="Massagem Betel">Massagem Betel (R$ 220)</option><option value="Liberação miofascial">Liberação miofascial (R$ 190)</option><option value="Pedras quentes">Pedras quentes (R$ 260)</option><option value="Esfoliação e imersão">Esfoliação e imersão (R$ 310)</option><option value="Meio dia de descanso">Meio dia de descanso (R$ 540)</option><option value="Reflexologia plantar">Reflexologia plantar (R$ 180)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-spa-betel">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-spa-betel" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Reservar sessão</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap foot">
-    <div>
-      <a class="brand" href="index.html">
-        <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
         <span class="brand__name">Spa Betel</span>
-      </a>
-      <p class="foot__line">Day spa em Moema desde 2014. Rua Gaivota, 1.038 — conjunto 42,
-        São Paulo, SP.</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Serviços</a>
+        <a href="#agenda">Horários</a>
+        <a href="#equipe">Equipe</a>
+        <a href="#duvidas">Cuidados</a>
+        <a href="#contato">Contato</a>
+      </div>
     </div>
-    <div>
-      <p class="foot__label mono">Horário</p>
-      <p class="foot__line">Ter a sex, 10h às 21h</p>
-      <p class="foot__line">Sáb, 9h às 20h · Dom, 10h às 16h</p>
-      <p class="foot__line">Segunda fechado</p>
-    </div>
-    <div>
-      <p class="foot__label mono">Contato</p>
-      <p class="foot__line"><a href="tel:+551150512288">(11) 5051-2288</a></p>
-      <p class="foot__line"><a href="mailto:agenda@spabetel.com.br">agenda@spabetel.com.br</a></p>
-      <p class="foot__line">WhatsApp (11) 99412-7730</p>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Spa Betel é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Massagem e day spa · Moema, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
     </div>
   </div>
-  <p class="demo-notice">Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-    depoimentos são fictícios.</p>
 </footer>
 
-<a class="demo-chip" href="../../index.html">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H6"/><path d="m11 19-7-7 7-7"/></svg>
-  Voltar ao mostruário
-</a>
-
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

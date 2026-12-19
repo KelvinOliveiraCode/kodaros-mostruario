@@ -1,0 +1,26 @@
+/* Vela Solta: tema light, estilo organic. */
+:root {
+  --k-bg: #f1e5db;
+  --k-surface: #e7d8cb;
+  --k-surface-strong: #decabb;
+  --k-fg: #231c16;
+  --k-muted: #635548;
+  --k-line: #cfb7a6;
+  --k-accent: #a57436;
+  --k-accent-2: #336749;
+  --k-accent-neutral: #635548;
+  --k-ink: #faf6f0;
+  --k-hdr: rgba(241, 229, 219, 0.92);
+  --k-status: #336749;
+  --k-font-display: "Syne", Georgia, system-ui, sans-serif;
+  --k-font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

@@ -1,0 +1,26 @@
+/* Garagem Oitenta: tema dark, estilo organic. */
+:root {
+  --k-bg: #080f12;
+  --k-surface: #0e1a20;
+  --k-surface-strong: #16272f;
+  --k-fg: #e9f2f4;
+  --k-muted: #91adb5;
+  --k-line: #233943;
+  --k-accent: #66b7ac;
+  --k-accent-2: #e2b96e;
+  --k-accent-neutral: #91adb5;
+  --k-ink: #0d1a1f;
+  --k-hdr: rgba(8, 15, 18, 0.88);
+  --k-status: #e2b96e;
+  --k-font-display: "Space Grotesk", Georgia, system-ui, sans-serif;
+  --k-font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

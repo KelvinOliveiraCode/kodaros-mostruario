@@ -1,0 +1,26 @@
+/* Rota do Vinho: tema dark, estilo atelier. */
+:root {
+  --k-bg: #0e1921;
+  --k-surface: #152430;
+  --k-surface-strong: #1d313f;
+  --k-fg: #ecf0f6;
+  --k-muted: #96a6be;
+  --k-line: #2a4354;
+  --k-accent: #f07c57;
+  --k-accent-2: #65baeb;
+  --k-accent-neutral: #96a6be;
+  --k-ink: #101724;
+  --k-hdr: rgba(14, 25, 33, 0.88);
+  --k-status: #65baeb;
+  --k-font-display: "Crimson Pro", Georgia, system-ui, sans-serif;
+  --k-font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

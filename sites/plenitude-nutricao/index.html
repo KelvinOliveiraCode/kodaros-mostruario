@@ -1,286 +1,424 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="light" data-style="atelier">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Plenitude — Nutrição clínica nos Jardins, São Paulo</title>
-<meta name="description" content="Consulta de nutrição clínica nos Jardins: 70 minutos com bioimpedância, plano alimentar escrito em três dias úteis e retorno em 30 dias por R$ 280.">
+<title>Plenitude, Nutrição clínica</title>
+<meta name="description" content="Plenitude: Nutrição com comida de verdade e plano viável. Nutrição clínica em Jardins, São Paulo. Consulta R$ 280.">
+<meta name="theme-color" content="#eff6f6">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Figtree:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Work+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="masthead masthead--sticky pl-head">
-  <a class="brand" href="#conteudo">
-    <img class="brand__mark" src="assets/mark.svg" alt="" width="24" height="24">
-    Plenitude
-  </a>
-  <nav class="nav pl-nav" aria-label="Principal">
-    <a href="#consulta">A consulta</a>
-    <a href="#plano">O plano</a>
-    <a href="#salas">O consultório</a>
-    <a href="#depoimentos">Pacientes</a>
-    <a href="#precos">Valores</a>
-    <a class="pl-nav__cta" href="#contato">Marcar</a>
-  </nav>
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Plenitude, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Plenitude</span>
+    </a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Especialidades</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#equipe">Corpo clínico</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Agendar consulta</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-plenitude-nutricao">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
 </header>
 
-<main id="conteudo">
+<div class="mobile-drawer" id="drawer-plenitude-nutricao">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Especialidades</a>
+    <a href="#agenda">Agenda</a>
+    <a href="#equipe">Corpo clínico</a>
+    <a href="#depoimentos">Pacientes</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Agendar consulta</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
+  </div>
+</div>
 
-  <!-- hero full-bleed de cor solida -->
-  <section class="hero pl-hero">
-    <div class="wrap">
-      <p class="pl-hero__tag mono">Nutrição clínica · Rua Oscar Freire, 1.232 — Jardins</p>
-      <h1>Primeira consulta com bioimpedância e plano escrito</h1>
-      <p class="lede pl-hero__lede">
-        Setenta minutos para entender o que você come numa semana de verdade, uma bioimpedância
-        feita na hora e um plano alimentar entregue em três dias úteis — com lista de compras e
-        substituições, não com uma folha de dieta pronta.
-      </p>
-      <div class="cluster pl-hero__acts">
-        <a class="btn" href="#contato">Marcar consulta · R$ 280</a>
-        <a class="link-arrow" href="#consulta">
-          Como são os 70 minutos
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
-        </a>
-      </div>
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Saúde</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Nutrição clínica</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Jardins, São Paulo</span>
     </div>
-    <div class="wrap pl-hero__facts">
-      <div><span class="mono">70 min</span><span>de consulta, sentada, sem pressa de balcão</span></div>
-      <div><span class="mono">R$ 280</span><span>com bioimpedância e retorno em 30 dias</span></div>
-      <div><span class="mono">3 dias</span><span>úteis para o plano chegar em PDF</span></div>
+            <h1 class="hero__title">Nutrição com comida de verdade e plano viável</h1>
+            <p class="hero__lede">Anamnese alimentar, revisão de exames e cardápio adaptado à sua rotina de mercado e cozinha.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Agendar consulta</a>
+      <a class="btn btn--outline" href="#catalogo">Especialidades</a>
     </div>
-  </section>
-
-  <!-- a consulta -->
-  <section class="sec" id="consulta">
-    <div class="wrap">
-      <div class="split pl-consulta">
-        <div>
-          <h2>A consulta, minuto por minuto</h2>
-          <p class="lede pl-lede">
-            A primeira consulta é dividida em quatro blocos. Nenhum deles é exame de sangue: os
-            exames só são pedidos quando a história clínica justifica, e você recebe a solicitação
-            com a justificativa escrita.
-          </p>
-          <ol class="index-list pl-min">
-            <li>
-              <h3>Anamnese alimentar · 20 min</h3>
-              <p>Recordatório de 24 horas e frequência alimentar da última semana, incluindo o que você come fora de casa e o horário em que consegue comer.</p>
-            </li>
-            <li>
-              <h3>Bioimpedância e medidas · 20 min</h3>
-              <p>Aparelho InBody 570, em jejum de 4 horas, sem treino nas 12 horas anteriores. Saem massa magra por segmento, ângulo de fase e água corporal.</p>
-            </li>
-            <li>
-              <h3>Rotina, remédios e exames · 20 min</h3>
-              <p>Medicamentos em uso, suplementos que você já toma, histórico familiar e leitura dos exames que você trouxer — mesmo de dois anos atrás.</p>
-            </li>
-            <li>
-              <h3>Combinados · 10 min</h3>
-              <p>Quantas refeições cabem no seu dia, o que dá para cozinhar e em quanto tempo o retorno acontece. Você sai sabendo o que será entregue e quando.</p>
-            </li>
-          </ol>
+          </div>
+          
+    <aside class="specimen" aria-label="Destaques principais">
+      
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Plenitude, Nutrição clínica" width="960" height="540" referrerpolicy="no-referrer">
         </div>
-        <figure class="pl-figure">
-          <img src="assets/hero.svg" alt="Composição geométrica em creme, oliva e âmbar que representa o consultório" width="1200" height="900">
-          <figcaption>Sala de 18 m² na Rua Oscar Freire, com bioimpedância, estadiômetro e uma mesa onde cabem os exames que você trouxer.</figcaption>
-        </figure>
+      <div class="specimen__top">
+        <span>Seleção</span>
+        <strong>Consulta R$ 280</strong>
       </div>
-
-      <div class="pl-traz">
-        <p class="mono pl-traz__tag">Traga na primeira consulta</p>
-        <ul class="list-cols">
-          <li>Exames de sangue dos últimos 12 meses, se tiver</li>
-          <li>Lista dos remédios e suplementos em uso</li>
-          <li>Uma foto do prato que você come num dia comum</li>
-          <li>Roupa leve para a bioimpedância (ou avental aqui)</li>
-        </ul>
+      <div class="specimen__list">
+        
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Primeira consulta</span><span class="specimen__row-sub">60 min</span></div>
+            <span class="specimen__row-val">R$ 280</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Nutrição esportiva</span><span class="specimen__row-sub">60 min</span></div>
+            <span class="specimen__row-val">R$ 320</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Consulta de casal</span><span class="specimen__row-sub">75 min</span></div>
+            <span class="specimen__row-val">R$ 440</span>
+          </div>
       </div>
-    </div>
-  </section>
-
-  <!-- citacao grande -->
-  <section class="pl-quote">
-    <div class="wrap">
-      <blockquote>
-        Dieta que a pessoa não consegue manter por três semanas não é plano alimentar: é roteiro
-        de culpa. O plano sai do que já está na sua cozinha.
-      </blockquote>
-      <p class="mono">Camila Ferraz, nutricionista — CRN-3 42.118</p>
-    </div>
-  </section>
-
-  <!-- o plano -->
-  <section class="sec pl-band" id="plano">
-    <div class="wrap">
-      <div class="grid-sidebar pl-plano">
-        <div>
-          <h2>O que vem no plano alimentar</h2>
-          <p class="lede pl-lede">
-            O documento tem entre 8 e 14 páginas e é escrito depois da consulta, à mão, com o seu
-            nome no rodapé. Nada de cardápio genérico de 1.200 kcal.
-          </p>
-          <p class="pl-note">
-            Não trabalho com dieta da moda, jejum obrigatório nem exclusão de grupo alimentar sem
-            indicação clínica. Se o seu caso pede acompanhamento com outro profissional — gastro,
-            endócrino, psicólogo —, o encaminhamento é dito na consulta.
-          </p>
+    </aside>
         </div>
-        <ul class="list-check pl-list">
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
-            <span><strong>Duas semanas de cardápio</strong> com horários que existem na sua rotina, e não na minha.</span>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
-            <span><strong>Substituições por grupo</strong> — se não tem abóbora, o que serve no lugar e em que quantidade.</span>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
-            <span><strong>Lista de compras por semana</strong>, separada por seção do mercado, com quantidade em gramas.</span>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
-            <span><strong>Dez receitas de até 25 minutos</strong>, testadas na cozinha do consultório.</span>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
-            <span><strong>Orientação para comer fora</strong>: o que pedir em restaurante por quilo, padaria e comida japonesa.</span>
-          </li>
-          <li>
-            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"/></svg>
-            <span><strong>Metas de adesão</strong>, não de peso: quantas refeições por semana você quer acertar e como vamos medir isso.</span>
-          </li>
-        </ul>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Consulta</dt>
+          <dd>60 minutos</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Retorno</dt>
+          <dd>Incluso em 30 dias</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Plano</dt>
+          <dd>Entrega em 48h</dd>
+        </div>
+    </dl>
       </div>
-    </div>
-  </section>
-
-  <!-- mosaico de galeria -->
-  <section class="sec" id="salas">
-    <div class="wrap">
-      <div class="pl-head-sec">
-        <h2>O consultório em seis quadros</h2>
-        <p class="mono">Rua Oscar Freire, 1.232 · conjunto 84 · 8º andar</p>
+    </section>
+  
+    <section class="section section--alt" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Corpo clínico</span>
+            <h2>Profissionais responsáveis pelo cuidado</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Plenitude.</p>
+        </div>
+        <div class="team-grid cards-grid--2">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">SM</div>
+              <h3>Sofia Mendes</h3>
+              <p class="team-card__role">Nutricionista clínica</p>
+              <p>Atuação em saúde metabólica, colesterol, glicemia e rotina familiar.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">HR</div>
+              <h3>Helena Rocha</h3>
+              <p class="team-card__role">Nutricionista esportiva</p>
+              <p>Especialista em provas de longa distância e recomposição corporal.</p>
+            </article>
+        </div>
       </div>
-      <div class="mosaic pl-mosaic">
-        <figure><img src="assets/work-1.svg" alt="Quadro abstrato em tons de creme e oliva" width="1200" height="900" loading="lazy"><figcaption>01 · Sala de consulta, cadeiras frente a frente</figcaption></figure>
-        <figure><img src="assets/work-2.svg" alt="Quadro abstrato em tons de creme e âmbar" width="1200" height="900" loading="lazy"><figcaption>02 · Bioimpedância InBody 570, calibrada em janeiro</figcaption></figure>
-        <figure><img src="assets/work-3.svg" alt="Quadro abstrato com faixas em verde-oliva" width="1200" height="900" loading="lazy"><figcaption>03 · Balança, estadiômetro e fita de quadril</figcaption></figure>
-        <figure><img src="assets/work-4.svg" alt="Quadro abstrato com blocos em tons claros" width="1200" height="900" loading="lazy"><figcaption>04 · Bancada onde as receitas são testadas</figcaption></figure>
-        <figure><img src="assets/work-5.svg" alt="Quadro abstrato horizontal em creme e verde" width="1200" height="900" loading="lazy"><figcaption>05 · Estante de materiais: rótulos, embalagens e medidas caseiras</figcaption></figure>
-        <figure><img src="assets/work-6.svg" alt="Quadro abstrato com linhas diagonais" width="1200" height="900" loading="lazy"><figcaption>06 · Sala de espera com duas poltronas e água</figcaption></figure>
+    </section>
+
+    <section class="section" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Especialidades</span>
+            <h2>Consultas, exames e valores</h2>
+          </div>
+          <p class="section__lead">Consulta R$ 280. Filtre por categoria para consultar o que entra em cada opção.</p>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-plenitude-nutricao">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Consultas">Consultas</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Acompanhamento">Acompanhamento</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Material">Material</button>
+        </div>
+
+        <div class="cards-grid" id="grid-plenitude-nutricao">
+          
+            <article class="item-card" data-group="Consultas">
+              <div class="item-card__meta">
+                <span>Consultas</span>
+                <span>60 min</span>
+              </div>
+              <h3>Primeira consulta</h3>
+              <p>Histórico clínico, preferências, rotina de trabalho e metas possíveis.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 280</span>
+                <span class="item-card__detail">Plenitude</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Consultas">
+              <div class="item-card__meta">
+                <span>Consultas</span>
+                <span>60 min</span>
+              </div>
+              <h3>Nutrição esportiva</h3>
+              <p>Ajuste de energia e recuperação para corrida, ciclismo ou musculação.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 320</span>
+                <span class="item-card__detail">Plenitude</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Consultas">
+              <div class="item-card__meta">
+                <span>Consultas</span>
+                <span>75 min</span>
+              </div>
+              <h3>Consulta de casal</h3>
+              <p>Cardápio alinhado para quem divide geladeira, compras e refeições.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 440</span>
+                <span class="item-card__detail">Plenitude</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Acompanhamento">
+              <div class="item-card__meta">
+                <span>Acompanhamento</span>
+                <span>40 min</span>
+              </div>
+              <h3>Retorno avulso</h3>
+              <p>Revisão de aderência, medidas e trocas para a estação seguinte.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 190</span>
+                <span class="item-card__detail">Plenitude</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Acompanhamento">
+              <div class="item-card__meta">
+                <span>Acompanhamento</span>
+                <span>3 encontros</span>
+              </div>
+              <h3>Trimestral</h3>
+              <p>Acompanhamento contínuo com suporte para dúvidas rápidas de mercado.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 690</span>
+                <span class="item-card__detail">Plenitude</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Material">
+              <div class="item-card__meta">
+                <span>Material</span>
+                <span>PDF prático</span>
+              </div>
+              <h3>Lista de substituições</h3>
+              <p>Alternativas reais para viagem, almoço fora e dias sem tempo de cozinhar.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">Incluso</span>
+                <span class="item-card__detail">Plenitude</span>
+              </div>
+            </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- depoimentos -->
-  <section class="sec pl-band" id="depoimentos">
-    <div class="wrap">
-      <h2>Quem já passou por aqui</h2>
-      <div class="pl-depo">
-        <figure>
-          <blockquote>
-            Eu cheguei querendo perder 8 quilos em dois meses. Saí com um plano de quatro refeições
-            que incluía pão de queijo no café. Em cinco meses mudei 6 quilos e a circunferência do
-            abdômen caiu 7 centímetros — sem cortar o que eu gosto.
-          </blockquote>
-          <figcaption><strong>Renata Kubo, 44 anos</strong> — analista de sistemas, paciente desde agosto de 2023</figcaption>
-        </figure>
-        <figure>
-          <blockquote>
-            Sou diabético tipo 2 e a Camila foi a primeira pessoa que olhou minha glicemia junto com
-            o horário do meu trabalho. Ajustou o café da manhã e a HbA1c saiu de 8,1 para 6,7 em
-            sete meses, junto com o endócrino.
-          </blockquote>
-          <figcaption><strong>Antônio Vieira, 58 anos</strong> — motorista de aplicativo, paciente desde fevereiro de 2023</figcaption>
-        </figure>
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Antes da consulta</span>
+            <h2>Convênios, preparo e reembolso</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Preciso levar exames na primeira consulta?</summary>
+              <div class="faq-item__body">Se tiver exames dos últimos seis meses, traga. Caso contrário, orientamos quais pedir.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Você passa dieta restritiva de carboidrato?</summary>
+              <div class="faq-item__body">Não. Trabalhamos com equilíbrio e constância compatíveis com sua rotina.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Atende vegetarianos e veganos?</summary>
+              <div class="faq-item__body">Sim, montamos combinações proteicas completas usando ingredientes fáceis de achar.</div>
+            </details>
+            <details class="faq-item">
+              <summary>O retorno está incluído?</summary>
+              <div class="faq-item__body">Sim, a primeira consulta dá direito a uma revisão em até trinta dias.</div>
+            </details>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- citacao grande 2 -->
-  <section class="pl-quote pl-quote--alt">
-    <div class="wrap">
-      <blockquote>
-        Acompanhamento é o que separa orientação de dieta. Por isso o retorno de 30 dias está no
-        preço, e não numa lista de serviços opcionais.
-      </blockquote>
-      <p class="mono">Política do consultório desde 2019</p>
-    </div>
-  </section>
-
-  <!-- precos -->
-  <section class="sec" id="precos">
-    <div class="wrap">
-      <h2>Valores e o que cada um inclui</h2>
-      <ul class="price-list pl-prices">
-        <li><span>Primeira consulta — 70 min<small>Bioimpedância, anamnese e plano em PDF em até 3 dias úteis</small></span><b>R$ 280</b></li>
-        <li><span>Retorno — 40 min<small>Incluído na primeira consulta, entre 30 e 45 dias depois</small></span><b>R$ 0</b></li>
-        <li><span>Acompanhamento mensal<small>Uma consulta de 40 min por mês, com ajuste do plano</small></span><b>R$ 180</b></li>
-        <li><span>Trimestre de acompanhamento<small>Três consultas pagas à vista, com bioimpedância em cada uma</small></span><b>R$ 480</b></li>
-        <li><span>Bioimpedância avulsa<small>Para quem já é paciente; laudo impresso na hora</small></span><b>R$ 70</b></li>
-      </ul>
-      <p class="pl-note pl-note--foot">
-        Aceitamos reembolso de plano de saúde com cobertura em nutrição: nota fiscal e relatório com
-        CRN são emitidos no mesmo dia. Nenhuma consulta é cobrada sem horário confirmado por escrito.
-      </p>
-    </div>
-  </section>
-
-  <!-- contato -->
-  <section class="sec pl-cta" id="contato">
-    <div class="wrap pl-cta__in">
-      <div>
-        <h2>Marque a primeira consulta</h2>
-        <p class="lede pl-lede">
-          Rua Oscar Freire, 1.232 — conjunto 84, Jardins. Metrô Oscar Freire a 300 metros, com
-          estacionamento no prédio a R$ 18 a hora. Atendimento de segunda a sexta, das 8h às 19h.
-        </p>
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Agenda clínica</span>
+            <h2>Dias de atendimento e retorno</h2>
+          </div>
+          <p class="section__lead">Segunda a sexta, 8h às 19h. Atendimento em Jardins, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>Segunda e quarta</strong></td>
+                  <td class="is-gold">8h às 19h</td>
+                  <td>Presencial nos Jardins</td>
+                </tr>
+                <tr>
+                  <td><strong>Terça e quinta</strong></td>
+                  <td class="is-gold">9h às 18h</td>
+                  <td>Atendimento online</td>
+                </tr>
+                <tr>
+                  <td><strong>Sexta</strong></td>
+                  <td class="is-gold">8h às 16h</td>
+                  <td>Retornos e ajustes</td>
+                </tr>
+                <tr>
+                  <td><strong>Entrega</strong></td>
+                  <td class="is-gold">Até 48 horas</td>
+                  <td>Plano no aplicativo e PDF</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
-      <div class="pl-cta__acts">
-        <a class="btn" href="https://wa.me/5511977778080">WhatsApp · (11) 97777-8080</a>
-        <a class="link-arrow" href="tel:+551130664848">
-          Ligar para a secretaria
-          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A18 18 0 014 5.5a2 2 0 012-2z"/></svg>
-        </a>
-        <p class="mono pl-cta__mini">Resposta em até 4 horas no horário comercial.</p>
-      </div>
-    </div>
-  </section>
+    </section>
 
+    <section class="section section--alt" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Pacientes</span>
+            <h2>Relatos de acompanhamento</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>Não precisei comprar nada exótico nem parar de jantar com minha família na sexta.</blockquote>
+              <figcaption>
+                <strong>Daniela Cruz</strong>
+                <span>Jardins</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Meu exame de colesterol caiu no retorno de três meses só com ajustes simples de lanche.</blockquote>
+              <figcaption>
+                <strong>Ricardo Nogueira</strong>
+                <span>Bela Vista</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>O material de almoço em restaurante por quilo foi o que mais me ajudou no dia a dia.</blockquote>
+              <figcaption>
+                <strong>Thiago Alves</strong>
+                <span>Paulista</span>
+              </figcaption>
+            </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Agendar consulta</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Rua Pamplona, 1140, Jardins, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Segunda a sexta, 8h às 19h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 3262 1980</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Dra. Sofia Mendes, Nutricionista CRN 3</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-plenitude-nutricao">Seu nome</label>
+                <input id="nome-plenitude-nutricao" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-plenitude-nutricao">Telefone ou email</label>
+                <input id="contato-plenitude-nutricao" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-plenitude-nutricao">Interesse principal</label>
+              <select id="opcao-plenitude-nutricao" name="opcao">
+                <option value="Primeira consulta">Primeira consulta (R$ 280)</option><option value="Nutrição esportiva">Nutrição esportiva (R$ 320)</option><option value="Consulta de casal">Consulta de casal (R$ 440)</option><option value="Retorno avulso">Retorno avulso (R$ 190)</option><option value="Trimestral">Trimestral (R$ 690)</option><option value="Lista de substituições">Lista de substituições (Incluso)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-plenitude-nutricao">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-plenitude-nutricao" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Agendar consulta</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap pl-foot">
-    <div>
-      <p class="pl-foot__brand">Plenitude</p>
-      <p>Nutrição clínica<br>Rua Oscar Freire, 1.232 — cj. 84<br>Jardins, São Paulo · CEP 01426-001</p>
-    </div>
-    <div>
-      <p class="mono">Responsável técnica</p>
-      <p>Camila Ferraz — CRN-3 42.118<br>Especialista em nutrição clínica pela USP</p>
-    </div>
-    <div>
-      <p class="mono">Horários</p>
-      <p>Segunda a sexta, 8h às 19h<br>Sábado, só retorno de paciente</p>
-    </div>
-  </div>
   <div class="wrap">
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Plenitude</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Especialidades</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#equipe">Corpo clínico</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
     <p class="demo-notice">
-      Página de demonstração criada pela Kodaros. Nome, endereço, preços e depoimentos são fictícios.
+      Página de demonstração do mostruário Kodaros. Plenitude é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
     </p>
+    <div class="site-footer__bottom">
+      <span>Nutrição clínica · Jardins, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+    </div>
   </div>
 </footer>
 
-<a class="demo-chip" href="../../index.html">
-  <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 6l-6 6 6 6"/></svg>
-  Voltar ao mostruário
-</a>
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

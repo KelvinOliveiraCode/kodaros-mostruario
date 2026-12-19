@@ -1,0 +1,26 @@
+/* Rota Log: tema light, estilo swiss. */
+:root {
+  --k-bg: #eff6f2;
+  --k-surface: #e0eee7;
+  --k-surface-strong: #d2e4db;
+  --k-fg: #142420;
+  --k-muted: #4b635d;
+  --k-line: #b9d0c5;
+  --k-accent: #197664;
+  --k-accent-2: #a44238;
+  --k-accent-neutral: #4b635d;
+  --k-ink: #f5faf8;
+  --k-hdr: rgba(239, 246, 242, 0.92);
+  --k-status: #a44238;
+  --k-font-display: "Epilogue", Georgia, system-ui, sans-serif;
+  --k-font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

@@ -1,0 +1,26 @@
+/* Studio Cacho: tema light, estilo editorial. */
+:root {
+  --k-bg: #eaeae6;
+  --k-surface: #dedfd9;
+  --k-surface-strong: #d3d4cc;
+  --k-fg: #1c1e21;
+  --k-muted: #585d63;
+  --k-line: #bfc3bc;
+  --k-accent: #996342;
+  --k-accent-2: #2b6364;
+  --k-accent-neutral: #585d63;
+  --k-ink: #fafaf8;
+  --k-hdr: rgba(234, 234, 230, 0.92);
+  --k-status: #2b6364;
+  --k-font-display: "Outfit", Georgia, system-ui, sans-serif;
+  --k-font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

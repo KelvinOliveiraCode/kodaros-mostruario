@@ -1,0 +1,26 @@
+/* Lote Norte: tema dark, estilo brutalist. */
+:root {
+  --k-bg: #0d131f;
+  --k-surface: #141d2e;
+  --k-surface-strong: #1c283d;
+  --k-fg: #ecf0f6;
+  --k-muted: #96a6be;
+  --k-line: #283852;
+  --k-accent: #ee8d59;
+  --k-accent-2: #67c2e9;
+  --k-accent-neutral: #96a6be;
+  --k-ink: #101724;
+  --k-hdr: rgba(13, 19, 31, 0.88);
+  --k-status: #67c2e9;
+  --k-font-display: "Bodoni Moda", Georgia, system-ui, sans-serif;
+  --k-font-body: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

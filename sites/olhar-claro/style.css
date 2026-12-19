@@ -1,0 +1,26 @@
+/* Olhar Claro: tema light, estilo brutalist. */
+:root {
+  --k-bg: #eff2ee;
+  --k-surface: #e2eae0;
+  --k-surface-strong: #d5dfd2;
+  --k-fg: #19261b;
+  --k-muted: #4e6150;
+  --k-line: #bfcfbc;
+  --k-accent: #2f6a38;
+  --k-accent-2: #a57c34;
+  --k-accent-neutral: #4e6150;
+  --k-ink: #f4f8f4;
+  --k-hdr: rgba(239, 242, 238, 0.92);
+  --k-status: #a57c34;
+  --k-font-display: "Lora", Georgia, system-ui, sans-serif;
+  --k-font-body: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

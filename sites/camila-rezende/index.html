@@ -1,355 +1,422 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="dark" data-style="atelier">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Camila Rezende — front-end e design systems | remoto</title>
-  <meta name="description" content="Front-end em React, TypeScript e Astro. Design system com 38 componentes, tabelas de 12 mil linhas e bundle de 41 kB gzip, com nota de acessibilidade no CI.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Public+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../../assets/css/kit.css">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camila Rezende, Desenvolvedora front end</title>
+<meta name="description" content="Camila Rezende: Front end, design systems e performance web. Desenvolvedora front end em Remoto. Projetos sob consulta.">
+<meta name="theme-color" content="#0f0e0d">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/kit.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="masthead wrap masthead--bar">
-    <a class="brand" href="#conteudo">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="22" height="22">
-      camila rezende
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Camila Rezende, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Camila Rezende</span>
     </a>
-    <nav class="nav nav--mono" aria-label="Principal">
-      <a href="#projetos">projetos</a>
-      <a href="#stack">stack</a>
-      <a href="#sobre">sobre</a>
-      <a href="#contato">contato</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Projetos</a>
+      <a href="#agenda">Processo</a>
+      <a href="#equipe">Estúdio</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-  </header>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Solicitar escopo</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-camila-rezende">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
 
-  <main id="conteudo">
-    <div class="wrap layout">
+<div class="mobile-drawer" id="drawer-camila-rezende">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Projetos</a>
+    <a href="#agenda">Processo</a>
+    <a href="#equipe">Estúdio</a>
+    <a href="#depoimentos">Clientes</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Solicitar escopo</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
+  </div>
+</div>
 
-      <aside class="side" aria-label="Índice da página">
-        <p class="side__label">índice</p>
-        <nav class="side__nav">
-          <a href="#hero"><span>01</span> apresentação</a>
-          <a href="#projetos"><span>02</span> projetos</a>
-          <a href="#stack"><span>03</span> stack</a>
-          <a href="#sobre"><span>04</span> sobre</a>
-          <a href="#depoimentos"><span>05</span> quem trabalhou</a>
-          <a href="#contato"><span>06</span> contato</a>
-        </nav>
-        <div class="side__meta">
-          <p>remoto · UTC-3</p>
-          <p>Recife, Brasil</p>
-          <p class="side__status"><span class="dot" aria-hidden="true"></span>agenda aberta em fev/2025</p>
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid">
+          <div>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Portfólio</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Desenvolvedora front end</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Remoto</span>
+    </div>
+            <h1 class="hero__title">Front end, design systems e performance web</h1>
+            <p class="hero__lede">Bibliotecas de componentes acessíveis, HTML semântico e carregamento enxuto.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Solicitar escopo</a>
+      <a class="btn btn--outline" href="#catalogo">Projetos</a>
+    </div>
+          </div>
+          
+      <aside class="specimen" aria-label="Resumo técnico">
+        
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Camila Rezende, Desenvolvedora front end" width="960" height="540" referrerpolicy="no-referrer">
+        </div>
+        <div class="specimen__top">
+          <span>Visão direta</span>
+          <strong>Projetos sob consulta</strong>
+        </div>
+        <div class="specimen__list">
+          
+            <div class="specimen__row">
+              <div><span class="specimen__row-title">Foco</span></div>
+              <span class="specimen__row-val">Web e sistemas</span>
+            </div>
+            <div class="specimen__row">
+              <div><span class="specimen__row-title">Qualidade</span></div>
+              <span class="specimen__row-val">Acessibilidade AA</span>
+            </div>
+            <div class="specimen__row">
+              <div><span class="specimen__row-title">Entrega</span></div>
+              <span class="specimen__row-val">Código documentado</span>
+            </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Atendimento</span><span class="specimen__row-sub">Segunda a sexta, 9h às 18h</span></div>
+            <span class="specimen__row-val">Remoto</span>
+          </div>
         </div>
       </aside>
-
-      <div class="main">
-
-        <section class="hero" id="hero" aria-labelledby="titulo-hero">
-          <p class="eyebrow">front-end · design systems</p>
-          <h1 id="titulo-hero">Componentes, acessibilidade e bundle pequeno</h1>
-          <p class="lede hero__lede">
-            Oito anos escrevendo interface em React e TypeScript. Passei os
-            últimos dois mantendo o design system da Vitta: 38 componentes,
-            dois temas e 41 kB gzip de CSS no pacote final.
-          </p>
-
-          <ul class="hero__spec">
-            <li><span class="spec__k">atuação</span><span class="spec__v">bibliotecas de componente, a11y, performance</span></li>
-            <li><span class="spec__k">stack</span><span class="spec__v">React 18 · TypeScript · Astro · Vite</span></li>
-            <li><span class="spec__k">forma</span><span class="spec__v">20 h por semana, contrato de 3 meses</span></li>
-            <li><span class="spec__k">idioma</span><span class="spec__v">pt-BR e inglês (times em Berlim)</span></li>
-          </ul>
-
-          <figure class="hero__art">
-            <img src="assets/hero.svg" alt="Composição técnica em verde e azul sobre fundo escuro, com blocos e linhas de grade" width="1200" height="900">
-            <figcaption>capa do pacote v2.4.0 do DS da Vitta · 38 componentes, 190 stories</figcaption>
-          </figure>
-        </section>
-
-        <section class="sec" id="projetos" aria-labelledby="titulo-projetos">
-          <header class="sec__head">
-            <p class="sec__num">02 / projetos</p>
-            <h2 id="titulo-projetos">Três projetos, com o que quebrou no meio</h2>
-            <p class="lede">
-              Cada bloco traz o papel que eu tive, a stack e o número que o time
-              usou para decidir se valia continuar. Os repositórios abertos
-              estão no fim da lista.
-            </p>
-          </header>
-
-          <article class="proj">
-            <div class="proj__top">
-              <h3>Vitta DS</h3>
-              <p class="proj__period">2023 – 2024 · pacote privado</p>
-            </div>
-            <p class="proj__desc">
-              O time tinha quatro botões diferentes e três tons de cinza para o
-              mesmo fundo. Comecei pelo inventário: 120 capturas de tela, uma
-              planilha e a decisão de cortar tudo que não era usado em duas
-              telas ou mais.
-            </p>
-            <p class="proj__desc">
-              O primeiro componente foi o campo de formulário, porque era o que
-              mais aparecia. O guia de contribuição veio antes do segundo.
-              No fim, 9 telas migradas sem reescrever regra de negócio.
-            </p>
-            <ul class="tag-row">
-              <li><span>React</span></li>
-              <li><span>TypeScript</span></li>
-              <li><span>Radix</span></li>
-              <li><span>Storybook 7</span></li>
-              <li><span>Vitest</span></li>
-            </ul>
-            <dl class="ficha">
-              <div><dt>papel</dt><dd>design system e implementação</dd></div>
-              <div><dt>artefato</dt><dd>38 componentes, 2 temas</dd></div>
-              <div><dt>bundle</dt><dd>41 kB gzip de CSS</dd></div>
-              <div><dt>testes</dt><dd>190 stories, 64 testes de unidade</dd></div>
-            </dl>
-            <figure class="proj__img">
-              <img src="assets/work-1.svg" alt="Estudo vertical da grade de componentes com blocos verdes" width="900" height="1200" loading="lazy">
-            </figure>
-          </article>
-
-          <article class="proj">
-            <div class="proj__top">
-              <h3>Painel do produtor</h3>
-              <p class="proj__period">2023 · Nexo Agro · 4 meses</p>
-            </div>
-            <p class="proj__desc">
-              O produtor rural abria o painel no 3G do campo e esperava dois
-              segundos por uma tabela de doze mil linhas. Troquei a listagem por
-              virtualização e movi o filtro para o servidor, com debounce de
-              300 ms na busca.
-            </p>
-            <p class="proj__desc">
-              A primeira renderização caiu de 2,1 s para 0,8 s no 3G simulado do
-              Chrome — medido no mesmo aparelho, com o mesmo arquivo de dados.
-              Depois disso é que escrevi os 48 cenários de teste com Playwright.
-            </p>
-            <ul class="tag-row">
-              <li><span>React 18</span></li>
-              <li><span>TanStack Table</span></li>
-              <li><span>Zod</span></li>
-              <li><span>Playwright</span></li>
-            </ul>
-            <dl class="ficha">
-              <div><dt>papel</dt><dd>front-end e revisão de acessibilidade</dd></div>
-              <div><dt>tabela</dt><dd>12 mil linhas virtualizadas</dd></div>
-              <div><dt>a11y</dt><dd>navegação por teclado em 100% das ações</dd></div>
-              <div><dt>testes</dt><dd>48 cenários end-to-end</dd></div>
-            </dl>
-            <figure class="proj__img">
-              <img src="assets/work-2.svg" alt="Estudo horizontal de tabela de dados com colunas e realces" width="1200" height="900" loading="lazy">
-            </figure>
-          </article>
-
-          <article class="proj">
-            <div class="proj__top">
-              <h3>Portal do Instituto Canaã</h3>
-              <p class="proj__period">2022 · projeto fechado</p>
-            </div>
-            <p class="proj__desc">
-              Noventa e seis páginas de conteúdo, feitas por três pessoas que não
-              programam. Escolhi Astro porque o site é texto: as páginas saem em
-              HTML puro, sem JavaScript no conteúdo, e o build inteiro leva 40
-              segundos na máquina da equipe.
-            </p>
-            <p class="proj__desc">
-              A parte chata foi o editor de texto do CMS devolvendo marcação
-              suja. Escrevi um sanitizador de 120 linhas no build e um teste de
-              contrato que quebra quando chega tag fora da lista.
-            </p>
-            <ul class="tag-row">
-              <li><span>Astro</span></li>
-              <li><span>Markdown</span></li>
-              <li><span>Sanitize-HTML</span></li>
-              <li><span>Lighthouse CI</span></li>
-            </ul>
-            <dl class="ficha">
-              <div><dt>papel</dt><dd>arquitetura e implementação</dd></div>
-              <div><dt>páginas</dt><dd>96, geradas em HTML estático</dd></div>
-              <div><dt>javascript</dt><dd>0 kB nas páginas de conteúdo</dd></div>
-              <div><dt>nota</dt><dd>Lighthouse 98 em performance no mobile</dd></div>
-            </dl>
-            <figure class="proj__img">
-              <img src="assets/work-3.svg" alt="Estudo vertical de página com coluna de texto e diagrama" width="900" height="1200" loading="lazy">
-            </figure>
-          </article>
-
-          <div class="repos">
-            <p class="repos__label">repositórios abertos</p>
-            <ul class="repos__list">
-              <li>
-                <span class="mono">cadernos-de-campo</span>
-                <span>app de anotação offline, PWA com IndexedDB</span>
-                <span class="mono repos__meta">2021 · TypeScript</span>
-              </li>
-              <li>
-                <span class="mono">focus-ring</span>
-                <span>hook de foco visível para teclado, 1,4 kB</span>
-                <span class="mono repos__meta">2022 · React</span>
-              </li>
-              <li>
-                <span class="mono">tabela-a11y</span>
-                <span>exemplos do que falei na BrazilJS 2023</span>
-                <span class="mono repos__meta">2023 · HTML</span>
-              </li>
-            </ul>
+        </div>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Foco</dt>
+          <dd>Web e sistemas</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Qualidade</dt>
+          <dd>Acessibilidade AA</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Entrega</dt>
+          <dd>Código documentado</dd>
+        </div>
+    </dl>
+      </div>
+    </section>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Trabalhos e formatos</span>
+            <h2>Escopos recorrentes e entregas</h2>
           </div>
-        </section>
+          <p class="section__lead">Projetos sob consulta. Filtre por categoria para consultar o que entra em cada opção.</p>
+        </div>
 
-        <section class="sec sec--panel" id="stack" aria-labelledby="titulo-stack">
-          <header class="sec__head">
-            <p class="sec__num">03 / stack</p>
-            <h2 id="titulo-stack">O que eu uso e desde quando</h2>
-            <p class="lede">
-              Só entra na lista o que já sustentou um projeto em produção por mais
-              de seis meses. O resto fica no rascunho.
-            </p>
-          </header>
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-camila-rezende">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Engenharia">Engenharia</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Sites">Sites</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Apoio">Apoio</button>
+        </div>
 
-          <table class="stack-table">
-            <caption class="visually-hidden">Ferramentas, para que servem e desde quando uso</caption>
+        <div class="cards-grid" id="grid-camila-rezende">
+          
+            <article class="item-card" data-group="Engenharia">
+              <div class="item-card__meta">
+                <span>Engenharia</span>
+                <span>6 a 8 semanas</span>
+              </div>
+              <h3>Design system em código</h3>
+              <p>Componentes tipados, tokens de cor e documentação pronta para times de produto.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">A partir de R$ 14.000</span>
+                <span class="item-card__detail">Camila Rezende</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Engenharia">
+              <div class="item-card__meta">
+                <span>Engenharia</span>
+                <span>3 semanas</span>
+              </div>
+              <h3>Refatoração de performance</h3>
+              <p>Redução de bundle, carregamento de imagens e correção de travamentos.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">A partir de R$ 6.500</span>
+                <span class="item-card__detail">Camila Rezende</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Sites">
+              <div class="item-card__meta">
+                <span>Sites</span>
+                <span>4 semanas</span>
+              </div>
+              <h3>Site institucional</h3>
+              <p>Páginas leves, responsivas e fáceis de manter sem dependências pesadas.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">A partir de R$ 8.000</span>
+                <span class="item-card__detail">Camila Rezende</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Sites">
+              <div class="item-card__meta">
+                <span>Sites</span>
+                <span>Relatório</span>
+              </div>
+              <h3>Auditoria de acessibilidade</h3>
+              <p>Revisão de teclado, contraste, semântica e leitores de tela.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 3.800</span>
+                <span class="item-card__detail">Camila Rezende</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Apoio">
+              <div class="item-card__meta">
+                <span>Apoio</span>
+                <span>Mensal</span>
+              </div>
+              <h3>Mentoria para times</h3>
+              <p>Revisão de código semanal e padronização de CSS moderno.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 2.600</span>
+                <span class="item-card__detail">Camila Rezende</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Apoio">
+              <div class="item-card__meta">
+                <span>Apoio</span>
+                <span>Sprint</span>
+              </div>
+              <h3>Prototipagem rápida</h3>
+              <p>Validação de fluxos complexos diretamente no navegador.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">Sob consulta</span>
+                <span class="item-card__detail">Camila Rezende</span>
+              </div>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Estúdio</span>
+            <h2>Quem lidera criação e entrega</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Camila Rezende.</p>
+        </div>
+        <div class="team-grid ">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">CR</div>
+              <h3>Camila Rezende</h3>
+              <p class="team-card__role">Desenvolvedora</p>
+              <p>Oito anos construindo interfaces para produtos B2B e publicações digitais.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Clientes</span>
+            <h2>Avaliação de projetos concluídos</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>Reduzimos o carregamento da página principal pela metade sem perder nenhum recurso.</blockquote>
+              <figcaption>
+                <strong>CTO Nuvem</strong>
+                <span>Cliente</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Os componentes entregues seguem funcionando dois anos depois com pouca manutenção.</blockquote>
+              <figcaption>
+                <strong>Equipe Prisma</strong>
+                <span>São Paulo</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Código limpo, legível e revisado em navegadores móveis reais.</blockquote>
+              <figcaption>
+                <strong>Bruno Lima</strong>
+                <span>Parceiro</span>
+              </figcaption>
+            </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Fluxo de projeto</span>
+            <h2>Etapas, revisão e prazo médio</h2>
+          </div>
+          <p class="section__lead">Segunda a sexta, 9h às 18h. Atendimento em Remoto.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
             <thead>
               <tr>
-                <th scope="col">ferramenta</th>
-                <th scope="col">uso</th>
-                <th scope="col">desde</th>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
               </tr>
             </thead>
             <tbody>
-              <tr><th scope="row">TypeScript</th><td>todos os projetos, modo estrito</td><td>2019</td></tr>
-              <tr><th scope="row">React 18</th><td>interface de produto</td><td>2018</td></tr>
-              <tr><th scope="row">Astro</th><td>site de conteúdo e blog</td><td>2022</td></tr>
-              <tr><th scope="row">Vite</th><td>build e servidor de dev</td><td>2021</td></tr>
-              <tr><th scope="row">Vitest</th><td>teste de unidade e de componente</td><td>2022</td></tr>
-              <tr><th scope="row">Playwright</th><td>teste end-to-end e de teclado</td><td>2022</td></tr>
-              <tr><th scope="row">Storybook</th><td>catálogo e revisão de estado</td><td>2020</td></tr>
-              <tr><th scope="row">axe-core</th><td>checagem de acessibilidade no CI</td><td>2021</td></tr>
-              <tr><th scope="row">CSS puro</th><td>camada de token, sem framework</td><td>2016</td></tr>
+              
+                <tr>
+                  <td><strong>Diagnóstico</strong></td>
+                  <td class="is-gold">48 horas</td>
+                  <td>Leitura do repositório atual</td>
+                </tr>
+                <tr>
+                  <td><strong>Execução</strong></td>
+                  <td class="is-gold">Sprints semanais</td>
+                  <td>Entregas testáveis no ar</td>
+                </tr>
+                <tr>
+                  <td><strong>Documentação</strong></td>
+                  <td class="is-gold">Inclusa</td>
+                  <td>Guia de uso e manutenção</td>
+                </tr>
+                <tr>
+                  <td><strong>Comunicação</strong></td>
+                  <td class="is-gold">Assíncrona</td>
+                  <td>Sem reuniões desnecessárias</td>
+                </tr>
             </tbody>
           </table>
+        </div>
+      </div>
+    </section>
 
-          <div class="releases">
-            <p class="releases__label">notas de versão do DS</p>
-            <ul>
-              <li><span class="mono">v2.4.0</span><span>2024-03 · tema escuro estável, 38 componentes</span></li>
-              <li><span class="mono">v2.1.0</span><span>2023-11 · campo de seleção com busca, 3,2 kB</span></li>
-              <li><span class="mono">v1.8.2</span><span>2023-06 · correção de foco no modal e no menu</span></li>
-              <li><span class="mono">v1.0.0</span><span>2023-02 · primeiro pacote publicado no registro interno</span></li>
-            </ul>
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Contratação</span>
+            <h2>Direitos de uso, prazo e pagamento</h2>
           </div>
-        </section>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Você trabalha com React, Vue ou HTML puro?</summary>
+              <div class="faq-item__body">Sim, escolho a pilha mais enxuta para o problema em vez de forçar a mesma receita.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Atende empresas de fora do Brasil?</summary>
+              <div class="faq-item__body">Sim, trabalho em português e inglês com faturamento internacional.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Faz manutenção mensal?</summary>
+              <div class="faq-item__body">Ofereço pacotes pequenos de horas para ajustes e evolução após a entrega.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Qual o prazo típico de resposta?</summary>
+              <div class="faq-item__body">Retorno mensagens em até um dia útil com próximos passos claros.</div>
+            </details>
+        </div>
+      </div>
+    </section>
 
-        <section class="sec" id="sobre" aria-labelledby="titulo-sobre">
-          <header class="sec__head">
-            <p class="sec__num">04 / sobre</p>
-            <h2 id="titulo-sobre">De Recife, com fuso de três horas a menos</h2>
-          </header>
-
-          <div class="sobre prose">
-            <p>
-              Formei em ciência da computação na UFPE em 2016 e comecei
-              escrevendo front-end de sistema de saúde, onde o formulário tinha
-              80 campos e o usuário era uma enfermeira em pé, com pressa. Aprendi
-              ali que acessibilidade não é item de checklist: é a diferença entre
-              alguém conseguir registrar um plantão ou não.
-            </p>
-            <p>
-              Desde 2019 trabalho remoto, com sobreposição de quatro horas com
-              times na Europa. Prefiro entrar em projeto que já tem produto no ar,
-              porque dá para medir antes e depois — e prefiro trabalhar junto de
-              quem desenha, na mesma sala virtual, em vez de receber tela pronta.
-            </p>
-            <p>
-              Fora do trabalho, mantenho o <span class="mono">tabela-a11y</span> e
-              dou uma oficina de duas tardes sobre teclado, foco e leitor de tela
-              em escolas técnicas de Recife.
-            </p>
-          </div>
-        </section>
-
-        <section class="sec sec--panel" id="depoimentos" aria-labelledby="titulo-depoimentos">
-          <header class="sec__head">
-            <p class="sec__num">05 / quem trabalhou comigo</p>
-            <h2 id="titulo-depoimentos">Duas pessoas que revisaram meu código</h2>
-          </header>
-
-          <div class="grid grid-2">
-            <figure class="quote">
-              <blockquote>
-                <p>
-                  A Camila escreveu o guia de contribuição antes do segundo
-                  componente. Foi o que fez o design system sobreviver à troca de
-                  metade do time no ano seguinte.
-                </p>
-              </blockquote>
-              <cite>Renata Coelho — gerente de produto na Vitta</cite>
-            </figure>
-
-            <figure class="quote">
-              <blockquote>
-                <p>
-                  Ela entrou no painel com doze mil linhas na tela e entregou uma
-                  tabela que abre em menos de um segundo no 3G do produtor. E
-                  deixou os testes que provam isso.
-                </p>
-              </blockquote>
-              <cite>Diego Matos — tech lead na Nexo Agro</cite>
-            </figure>
-          </div>
-        </section>
-
-        <section class="sec" id="contato" aria-labelledby="titulo-contato">
-          <header class="sec__head">
-            <p class="sec__num">06 / contato</p>
-            <h2 id="titulo-contato">Como começa um projeto comigo</h2>
-            <p class="lede">
-              Primeira conversa de 30 minutos, sem proposta comercial. Se fizer
-              sentido, mando um documento de duas páginas com escopo, prazo e
-              valor fechado.
-            </p>
-          </header>
-
-          <div class="contato">
-            <div>
-              <a class="contato__mail" href="mailto:oi@camilarezende.example">oi@camilarezende.example</a>
-              <p class="contato__note">
-                Respondo em até dois dias úteis. Se o assunto for acessibilidade
-                de tabela, responde mais rápido.
-              </p>
-            </div>
-
-            <dl class="ficha ficha--wide">
-              <div><dt>disponibilidade</dt><dd>fevereiro de 2025, uma vaga</dd></div>
-              <div><dt>contrato</dt><dd>20 h por semana, mínimo de 3 meses</dd></div>
-              <div><dt>modelo</dt><dd>remoto, com sobreposição até 16h de Berlim</dd></div>
-              <div><dt>nota fiscal</dt><dd>MEI, emissão em Recife</dd></div>
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Solicitar escopo</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Atendimento em todo o Brasil, Remoto</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Segunda a sexta, 9h às 18h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">camila@rezende.demo</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Camila Rezende, Engenheira front end</dd></div>
             </dl>
           </div>
-        </section>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-camila-rezende">Seu nome</label>
+                <input id="nome-camila-rezende" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-camila-rezende">Telefone ou email</label>
+                <input id="contato-camila-rezende" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-camila-rezende">Interesse principal</label>
+              <select id="opcao-camila-rezende" name="opcao">
+                <option value="Design system em código">Design system em código (A partir de R$ 14.000)</option><option value="Refatoração de performance">Refatoração de performance (A partir de R$ 6.500)</option><option value="Site institucional">Site institucional (A partir de R$ 8.000)</option><option value="Auditoria de acessibilidade">Auditoria de acessibilidade (R$ 3.800)</option><option value="Mentoria para times">Mentoria para times (R$ 2.600)</option><option value="Prototipagem rápida">Prototipagem rápida (Sob consulta)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-camila-rezende">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-camila-rezende" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Solicitar escopo</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+</main>
 
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Camila Rezende</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Projetos</a>
+        <a href="#agenda">Processo</a>
+        <a href="#equipe">Estúdio</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
       </div>
     </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap footer__in">
-      <p class="footer__brand">camila rezende · front-end</p>
-      <p class="mono">Recife, Brasil · UTC-3</p>
-      <p class="demo-notice">
-        Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-        depoimentos são fictícios.
-      </p>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Camila Rezende é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Desenvolvedora front end · Remoto</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
     </div>
-  </footer>
+  </div>
+</footer>
 
-  <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

@@ -1,0 +1,26 @@
+/* Eixo Certo: tema light, estilo swiss. */
+:root {
+  --k-bg: #f9f3f4;
+  --k-surface: #f0e5e7;
+  --k-surface-strong: #e6d6d8;
+  --k-fg: #2a1619;
+  --k-muted: #6f4e53;
+  --k-line: #d9c2c8;
+  --k-accent: #922158;
+  --k-accent-2: #2e6c67;
+  --k-accent-neutral: #6f4e53;
+  --k-ink: #fcf6f6;
+  --k-hdr: rgba(249, 243, 244, 0.92);
+  --k-status: #2e6c67;
+  --k-font-display: "Merriweather", Georgia, system-ui, sans-serif;
+  --k-font-body: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

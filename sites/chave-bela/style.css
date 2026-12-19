@@ -1,0 +1,26 @@
+/* Chave Bela: tema light, estilo brutalist. */
+:root {
+  --k-bg: #f4f7f4;
+  --k-surface: #e8eee6;
+  --k-surface-strong: #dae3d8;
+  --k-fg: #19261b;
+  --k-muted: #4e6150;
+  --k-line: #c5d3c2;
+  --k-accent: #26732d;
+  --k-accent-2: #ab832e;
+  --k-accent-neutral: #4e6150;
+  --k-ink: #f4f8f4;
+  --k-hdr: rgba(244, 247, 244, 0.92);
+  --k-status: #ab832e;
+  --k-font-display: "Space Grotesk", Georgia, system-ui, sans-serif;
+  --k-font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

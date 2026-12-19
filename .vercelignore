@@ -1,0 +1,13 @@
+.aistudio/
+docs/
+tools/
+server.js
+package.json
+package-lock.json
+bun.lock
+metadata.json
+.env.example
+.probe.mjs
+.shot.mjs
+README.md
+README.en.md

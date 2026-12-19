@@ -1,0 +1,26 @@
+/* Fio de Seda: tema light, estilo brutalist. */
+:root {
+  --k-bg: #f3e7e8;
+  --k-surface: #e9dada;
+  --k-surface-strong: #dfcbcc;
+  --k-fg: #2a1619;
+  --k-muted: #6f4e53;
+  --k-line: #d2b7bc;
+  --k-accent: #7e354b;
+  --k-accent-2: #36645a;
+  --k-accent-neutral: #6f4e53;
+  --k-ink: #fcf6f6;
+  --k-hdr: rgba(243, 231, 232, 0.92);
+  --k-status: #36645a;
+  --k-font-display: "Outfit", Georgia, system-ui, sans-serif;
+  --k-font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

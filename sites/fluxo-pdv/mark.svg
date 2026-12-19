@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" role="img" aria-label="Fluxo PDV">
+  <title>Fluxo PDV (fluxo-pdv)</title>
+  <rect width="36" height="36" rx="18" fill="#cf96e3"/>
+  <path d="M18 8a10 10 0 1 1-10 10h10z" fill="#17121f"/><circle cx="11" cy="8" r="2.6" fill="#17121f" opacity="0.65"/>
+</svg>

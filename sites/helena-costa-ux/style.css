@@ -1,0 +1,26 @@
+/* Helena Costa: tema dark, estilo capsule. */
+:root {
+  --k-bg: #0c101c;
+  --k-surface: #13192b;
+  --k-surface-strong: #1a233a;
+  --k-fg: #ecf0f6;
+  --k-muted: #96a6be;
+  --k-line: #27324f;
+  --k-accent: #da8f6d;
+  --k-accent-2: #70bce0;
+  --k-accent-neutral: #96a6be;
+  --k-ink: #101724;
+  --k-hdr: rgba(12, 16, 28, 0.88);
+  --k-status: #70bce0;
+  --k-font-display: "Bricolage Grotesque", Georgia, system-ui, sans-serif;
+  --k-font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "Azeret Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

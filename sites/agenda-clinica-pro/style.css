@@ -1,0 +1,26 @@
+/* Agenda Clínica: tema dark, estilo atelier. */
+:root {
+  --k-bg: #0a0b0f;
+  --k-surface: #13141b;
+  --k-surface-strong: #1b1d27;
+  --k-fg: #eef0f5;
+  --k-muted: #99a1b3;
+  --k-line: #2a2c3c;
+  --k-accent: #60e0e1;
+  --k-accent-2: #e5ae6e;
+  --k-accent-neutral: #99a1b3;
+  --k-ink: #10141c;
+  --k-hdr: rgba(10, 11, 15, 0.88);
+  --k-status: #e5ae6e;
+  --k-font-display: "Libre Baskerville", Georgia, system-ui, sans-serif;
+  --k-font-body: "Public Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "DM Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

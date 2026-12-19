@@ -1,0 +1,26 @@
+/* Som de Vinil: tema dark, estilo brutalist. */
+:root {
+  --k-bg: #15111c;
+  --k-surface: #1f1a29;
+  --k-surface-strong: #2b2338;
+  --k-fg: #f1edf6;
+  --k-muted: #aca2bd;
+  --k-line: #3a304b;
+  --k-accent: #db8dec;
+  --k-accent-2: #7aca9d;
+  --k-accent-neutral: #aca2bd;
+  --k-ink: #17121f;
+  --k-hdr: rgba(21, 17, 28, 0.88);
+  --k-status: #7aca9d;
+  --k-font-display: "Cormorant Garamond", Georgia, system-ui, sans-serif;
+  --k-font-body: "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

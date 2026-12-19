@@ -1,341 +1,424 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="dark" data-style="atelier">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Notas — banco de erros e revisão espaçada | Vila Mariana</title>
-<meta name="description" content="Método de estudo para ensino médio e vestibular: banco de erros classificado, quatro revisões por conceito (1, 7, 30 e 90 dias), blocos de 25 minutos e sala de estudo na Vila Mariana. R$ 240 por mês.">
+<title>Notas, Escola de música</title>
+<meta name="description" content="Notas: Instrumento, prática de banda e produção. Escola de música em Vila Mariana, São Paulo. R$ 240 por mês.">
+<meta name="theme-color" content="#080b14">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Karla:wght@300;400;500;700&family=Azeret+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&amp;family=DM+Sans:wght@400;500;600;700&amp;family=Azeret+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="masthead masthead--notas">
-  <div class="wrap masthead__in">
-    <a class="brand" href="index.html">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
-      Notas
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Notas, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Notas</span>
     </a>
-    <nav class="nav nav--responsive" aria-label="Principal">
-      <a href="#metodo">O método</a>
-      <a href="#banco">Banco de erros</a>
-      <a href="#rotina">Rotina</a>
-      <a href="#planos">Planos</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Cursos</a>
+      <a href="#agenda">Calendário</a>
+      <a href="#equipe">Docentes</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-    <a class="btn btn--sm" href="#contato">Começar o diagnóstico</a>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Agendar aula teste</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-notas-escola">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="conteudo">
-
-  <section class="hero hero--notas">
-    <div class="wrap">
-      <p class="eyebrow">Vila Mariana, São Paulo · desde 2021</p>
-      <h1>O erro de hoje volta em sete dias</h1>
-      <p class="lede">Toda questão que você erra entra num banco com o motivo do erro e a data do
-        próximo contato. São quatro contatos com o mesmo conceito antes da prova — 1, 7, 30 e 90
-        dias. R$ 240 por mês, sem contrato de um ano.</p>
-      <div class="cluster hero__cta">
-        <a class="btn" href="#metodo">Como o método funciona</a>
-        <a class="link-arrow" href="#planos">Planos e sala de estudo
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M5 12h13"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-      </div>
-    </div>
-    <figure class="hero__art">
-      <img src="assets/hero.svg" alt="Composição escura com linhas douradas em camadas, referência às revisões escalonadas." width="1200" height="900">
-    </figure>
-  </section>
-
-  <div class="faixa">
-    <div class="wrap faixa__in">
-      <p class="faixa__label">Contatos com o mesmo conceito</p>
-      <ol class="faixa__dias">
-        <li><b>1</b><span>dia</span></li>
-        <li><b>7</b><span>dias</span></li>
-        <li><b>30</b><span>dias</span></li>
-        <li><b>90</b><span>dias</span></li>
-      </ol>
-      <p class="faixa__note">Se você acertar de primeira, a questão não entra. Método para o que
-        ficou faltando, não para o que já está resolvido.</p>
-    </div>
+<div class="mobile-drawer" id="drawer-notas-escola">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Cursos</a>
+    <a href="#agenda">Calendário</a>
+    <a href="#equipe">Docentes</a>
+    <a href="#depoimentos">Ex-alunos</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Agendar aula teste</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
   </div>
+</div>
 
-  <div class="coluna">
-
-    <section class="sec" id="metodo">
-      <h2>Quatro passos, e o segundo é o que quase todo mundo pula</h2>
-      <p class="lede coluna__lede">Estudar mais horas não resolve erro repetido. O método começa
-        em descobrir o que exatamente faltou em cada questão — conta, conceito, leitura do
-        enunciado ou tempo.</p>
-
-      <ol class="steps steps--notas">
-        <li>
+<main id="conteudo" tabindex="-1">
+  
+    <section class="hero">
+      <div class="wrap">
+        <div class="hero__grid hero__grid--wide">
           <div>
-            <h3>Diagnóstico de 30 questões</h3>
-            <p>Uma prova curta por matéria, corrigida na hora, que gera o mapa de erros por
-              tópico. Serve para montar a fila de estudo da primeira quinzena, não para dar nota.</p>
+            
+    <div class="meta-line">
+      <span class="meta-accent">Educação</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Escola de música</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Vila Mariana, São Paulo</span>
+    </div>
+            <h1 class="hero__title">Instrumento, prática de banda e produção</h1>
+            <p class="hero__lede">Aulas de violão, guitarra, teclado e bateria com ensaio mensal no estúdio da casa.</p>
+            
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Agendar aula teste</a>
+      <a class="btn btn--outline" href="#catalogo">Cursos</a>
+    </div>
           </div>
-        </li>
-        <li>
-          <div>
-            <h3>Classificar o erro, não só marcar o X</h3>
-            <p>Cada erro recebe um tipo: conceito, conta, leitura de enunciado, desatenção ou
-              tempo. Cinco tipos, escolhidos numa lista de cinco opções. É o passo que separa
-              “errei de novo” de “errei porque inverti a fórmula da diluição”.</p>
-          </div>
-        </li>
-        <li>
-          <div>
-            <h3>Revisão em 1, 7, 30 e 90 dias</h3>
-            <p>A questão volta no app na data marcada, sem você decidir nada. Errar de novo
-              reinicia a contagem daquele conceito; acertar duas vezes seguidas tira a questão da
-              fila.</p>
-          </div>
-        </li>
-        <li>
-          <div>
-            <h3>Blocos de 25 minutos, três por dia</h3>
-            <p>O app conta o bloco, não a hora. Três blocos por dia, seis dias por semana, com o
-              conteúdo já escolhido pela fila de revisão — a decisão do que estudar não fica com
-              você às 21h de uma terça.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
-
-    <section class="sec band band--notas" id="banco">
-      <h2>Como é um registro no banco de erros</h2>
-      <p class="lede coluna__lede">A ficha tem cinco campos. Ela é preenchida em menos de um
-        minuto, no celular, com a questão ainda na frente.</p>
-
-      <div class="ficha">
-        <p class="ficha__top mono">Registro 0148 · Física · Cinemática</p>
-        <dl class="ficha__campos">
-          <div>
-            <dt>O que a questão pedia</dt>
-            <dd>Velocidade média em trajeto com dois trechos e parada intermediária.</dd>
-          </div>
-          <div>
-            <dt>Tipo de erro</dt>
-            <dd>Conceito — somei distância e dividi pelo tempo total sem descontar a parada.</dd>
-          </div>
-          <div>
-            <dt>O que eu confundi</dt>
-            <dd>Velocidade média com média das velocidades.</dd>
-          </div>
-          <div>
-            <dt>Questão de apoio</dt>
-            <dd>Lista 3, exercício 12, resolvido no plantão de quinta.</dd>
-          </div>
-          <div>
-            <dt>Próximos contatos</dt>
-            <dd class="mono">12/03 · 18/03 · 10/04 · 09/06</dd>
-          </div>
-        </dl>
+          
+    <aside class="specimen" aria-label="Destaques principais">
+      
+        <div class="specimen__media">
+          <img src="hero.jpg" alt="Notas, Escola de música" width="960" height="540" referrerpolicy="no-referrer">
+        </div>
+      <div class="specimen__top">
+        <span>Seleção</span>
+        <strong>R$ 240 por mês</strong>
       </div>
-
-      <p class="nota">O banco é individual e não vira ranking. Ninguém na sala vê os erros de
-        ninguém, e o monitor só abre a ficha com o aluno do lado.</p>
-    </section>
-
-    <section class="sec" id="rotina">
-      <h2>A semana de quem estuda aqui</h2>
-      <p class="lede coluna__lede">A sala da Vila Mariana abre de segunda a sexta das 9h às 21h e
-        sábado das 9h às 13h. Monitoria é presencial, com hora marcada no app, e está incluída no
-        plano.</p>
-
-      <div class="table-scroll">
-        <table class="schedule tabela-notas">
-          <caption class="visually-hidden">Rotina semanal da sala de estudo</caption>
-          <thead>
-            <tr>
-              <th scope="col">Período</th>
-              <th scope="col">Seg</th>
-              <th scope="col">Ter</th>
-              <th scope="col">Qua</th>
-              <th scope="col">Qui</th>
-              <th scope="col">Sex</th>
-              <th scope="col">Sáb</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">9h – 13h</th>
-              <td>Sala aberta</td>
-              <td>Sala aberta</td>
-              <td>Sala aberta</td>
-              <td>Sala aberta</td>
-              <td>Sala aberta</td>
-              <td rowspan="3">Sala aberta<br>9h – 13h</td>
-            </tr>
-            <tr>
-              <th scope="row">14h – 18h</th>
-              <td>Monitoria<br>matemática</td>
-              <td>Sala aberta</td>
-              <td>Monitoria<br>física</td>
-              <td>Sala aberta</td>
-              <td>Monitoria<br>redação</td>
-            </tr>
-            <tr>
-              <th scope="row">18h – 21h</th>
-              <td>Sala aberta</td>
-              <td>Grupo de<br>revisão</td>
-              <td>Sala aberta</td>
-              <td>Grupo de<br>revisão</td>
-              <td class="is-off">fechado</td>
-            </tr>
-          </tbody>
-        </table>
+      <div class="specimen__list">
+        
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Violão e guitarra</span><span class="specimen__row-sub">1x semana</span></div>
+            <span class="specimen__row-val">R$ 240</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Teclado e piano</span><span class="specimen__row-sub">1x semana</span></div>
+            <span class="specimen__row-val">R$ 240</span>
+          </div>
+          <div class="specimen__row">
+            <div><span class="specimen__row-title">Bateria</span><span class="specimen__row-sub">1x semana</span></div>
+            <span class="specimen__row-val">R$ 270</span>
+          </div>
       </div>
-
-      <figure class="sala">
-        <img src="assets/work-6.svg" alt="Prancha escura com a grade de horários da sala de estudo." width="1200" height="900">
-        <figcaption>A grade da sala fica na parede em frente à porta. Monitoria é a única atividade
-          que exige horário marcado.</figcaption>
-      </figure>
-
-      <ul class="team-row monitores">
-        <li>
-          <span class="avatar" aria-hidden="true">BS</span>
-          <span class="team-row__name">Bruna Sathler</span>
-          <span class="team-row__meta">matemática · Unesp</span>
-          <span class="team-row__role">Monitoria de segunda à tarde. Trabalha com função afim e
-            progressão, os dois tópicos que mais aparecem no banco de erros de quem vem do 1º ano.</span>
-        </li>
-        <li>
-          <span class="avatar" aria-hidden="true">IN</span>
-          <span class="team-row__name">Igor Nakamura</span>
-          <span class="team-row__meta">física · Unicamp</span>
-          <span class="team-row__role">Quarta à tarde. Insiste em resolver a mesma questão por dois
-            caminhos antes de fechar o registro no banco.</span>
-        </li>
-        <li>
-          <span class="avatar" aria-hidden="true">TR</span>
-          <span class="team-row__name">Tainá Ribeiro</span>
-          <span class="team-row__meta">redação · corretora</span>
-          <span class="team-row__role">Sexta à tarde. Corrige na frente do aluno e usa a mesma
-            classificação de erro do banco: conceito, leitura, tempo.</span>
-        </li>
-      </ul>
+    </aside>
+        </div>
+        
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Estúdio</dt>
+          <dd>Sala tratada</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Ensaio</dt>
+          <dd>Terceiro sábado</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Repertório</dt>
+          <dd>MPB, rock e samba</dd>
+        </div>
+    </dl>
+      </div>
     </section>
-
-    <section class="sec" id="planos">
-      <h2>R$ 240 por mês, com monitoria dentro</h2>
-      <p class="lede coluna__lede">Não tem taxa de adesão nem fidelidade. O diagnóstico é
-        cobrado uma vez, R$ 90, e é abatido da primeira mensalidade se você continuar.</p>
-
-      <div class="planos">
-        <div class="price price--notas">
-          <p class="tag">Plano mensal</p>
-          <p class="price__amount">R$ 240</p>
-          <p class="price__period">por mês · app, banco de erros e monitoria</p>
-          <ul class="list-check">
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-              <span>Banco de erros e fila de revisão no app</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-              <span>Quatro monitorias de 50 minutos por mês</span>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg>
-              <span>Sala de estudo na Vila Mariana, horário livre</span>
-            </li>
-          </ul>
-          <a class="btn btn--block" href="#contato">Fazer o diagnóstico</a>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Programas</span>
+            <h2>Turmas, conteúdo e investimento</h2>
+          </div>
+          <p class="section__lead">R$ 240 por mês. Filtre por categoria para consultar o que entra em cada opção.</p>
         </div>
 
-        <ul class="price-list price-list--notas">
-          <li><span>Diagnóstico inicial<small>30 questões por matéria</small></span><b>R$ 90</b></li>
-          <li><span>Plano semestral<small>seis meses pagos de uma vez</small></span><b>R$ 1.260</b></li>
-          <li><span>Sala avulsa<small>um dia, para quem não é aluno</small></span><b>R$ 35</b></li>
-          <li><span>Monitoria extra<small>além das quatro do mês</small></span><b>R$ 60</b></li>
-          <li><span>Cancelamento<small>aviso de 30 dias, sem multa</small></span><b>R$ 0</b></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="sec band band--notas" id="contato">
-      <h2>Rua Domingos de Morais, 1180 — Vila Mariana</h2>
-      <div class="contato">
-        <div>
-          <p class="lede">A uma quadra do metrô Ana Rosa. O diagnóstico é presencial, dura 90
-            minutos e sai com o mapa de erros impresso. Se a sala estiver cheia no horário que você
-            quer, a secretaria avisa em dois dias.</p>
-          <dl class="contato__dados">
-            <div><dt>Telefone</dt><dd><a href="tel:+551150824170">(11) 5082-4170</a></dd></div>
-            <div><dt>E-mail</dt><dd><a href="mailto:sala@notasestudo.com.br">sala@notasestudo.com.br</a></dd></div>
-            <div><dt>Aberto</dt><dd>seg a sex, 9h às 21h · sáb, 9h às 13h</dd></div>
-          </dl>
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-notas-escola">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Instrumento">Instrumento</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Prática">Prática</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Produção">Produção</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Crianças">Crianças</button>
         </div>
 
-        <form class="contato__form" action="#contato" method="get">
-          <div class="field">
-            <label for="nome">Nome</label>
-            <input id="nome" name="nome" type="text" autocomplete="name" placeholder="Como quer ser chamado">
-          </div>
-          <div class="field">
-            <label for="email">E-mail</label>
-            <input id="email" name="email" type="email" autocomplete="email" placeholder="voce@email.com">
-          </div>
-          <div class="field">
-            <label for="serie">Série em 2026</label>
-            <select id="serie" name="serie">
-              <option>2º ano do ensino médio</option>
-              <option>3º ano do ensino médio</option>
-              <option>Curso extensivo</option>
-              <option>Já terminei o médio</option>
-            </select>
-          </div>
-          <button class="btn btn--block" type="submit">Pedir horário do diagnóstico</button>
-        </form>
+        <div class="cards-grid" id="grid-notas-escola">
+          
+            <article class="item-card" data-group="Instrumento">
+              <div class="item-card__meta">
+                <span>Instrumento</span>
+                <span>1x semana</span>
+              </div>
+              <h3>Violão e guitarra</h3>
+              <p>Aula individual ou dupla com foco em ritmo, acordes e repertório escolhido.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 240</span>
+                <span class="item-card__detail">Notas</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Instrumento">
+              <div class="item-card__meta">
+                <span>Instrumento</span>
+                <span>1x semana</span>
+              </div>
+              <h3>Teclado e piano</h3>
+              <p>Leitura prática, harmonia popular e acompanhamento.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 240</span>
+                <span class="item-card__detail">Notas</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Instrumento">
+              <div class="item-card__meta">
+                <span>Instrumento</span>
+                <span>1x semana</span>
+              </div>
+              <h3>Bateria</h3>
+              <p>Sala com duas baterias acústicas para tocar junto do professor.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 270</span>
+                <span class="item-card__detail">Notas</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Prática">
+              <div class="item-card__meta">
+                <span>Prática</span>
+                <span>Mensal</span>
+              </div>
+              <h3>Banda de alunos</h3>
+              <p>Encontros semanais para montar quatro músicas com apresentação no sábado.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 160</span>
+                <span class="item-card__detail">Notas</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Produção">
+              <div class="item-card__meta">
+                <span>Produção</span>
+                <span>Mensal</span>
+              </div>
+              <h3>Gravação em casa</h3>
+              <p>Fundamentos de interface, microfone, edição e mixagem limpa.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 310</span>
+                <span class="item-card__detail">Notas</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Crianças">
+              <div class="item-card__meta">
+                <span>Crianças</span>
+                <span>5 a 9 anos</span>
+              </div>
+              <h3>Musicalização</h3>
+              <p>Percepção rítmica, voz e contato com instrumentos reais.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 220</span>
+                <span class="item-card__detail">Notas</span>
+              </div>
+            </article>
+        </div>
       </div>
     </section>
 
-  </div>
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Calendário</span>
+            <h2>Turnos, encontros e ritmo</h2>
+          </div>
+          <p class="section__lead">Segunda a sábado, 9h às 21h. Atendimento em Vila Mariana, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>Segunda a sexta</strong></td>
+                  <td class="is-gold">9h às 21h</td>
+                  <td>Aulas individuais de 50 min</td>
+                </tr>
+                <tr>
+                  <td><strong>Quarta e quinta</strong></td>
+                  <td class="is-gold">19h30</td>
+                  <td>Prática de conjunto</td>
+                </tr>
+                <tr>
+                  <td><strong>Sábado</strong></td>
+                  <td class="is-gold">9h às 16h</td>
+                  <td>Aulas e estúdio aberto</td>
+                </tr>
+                <tr>
+                  <td><strong>Terceiro sábado</strong></td>
+                  <td class="is-gold">17h00</td>
+                  <td>Sarau com repertório real</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
 
+    <section class="section section--alt" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Docentes</span>
+            <h2>Professores e mentores da casa</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Notas.</p>
+        </div>
+        <div class="team-grid cards-grid--2">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">HM</div>
+              <h3>Henrique Matos</h3>
+              <p class="team-card__role">Guitarra e produção</p>
+              <p>Gravou discos independentes em São Paulo nos últimos dez anos.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">JB</div>
+              <h3>Juliana Bastos</h3>
+              <p class="team-card__role">Piano e voz</p>
+              <p>Formada em música popular com experiência em ensino para iniciantes.</p>
+            </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Ex-alunos</span>
+            <h2>Quem concluiu o programa</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>Sempre tive violão encostado e em três meses toquei minhas primeiras músicas no sarau.</blockquote>
+              <figcaption>
+                <strong>Marcos Vinícius</strong>
+                <span>Vila Mariana</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Tocar bateria em dupla com o professor acelera muito o senso de tempo.</blockquote>
+              <figcaption>
+                <strong>Rafael Lima</strong>
+                <span>Saúde</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>Ambiente sem pressão de conservatório, mas com ensino técnico sério.</blockquote>
+              <figcaption>
+                <strong>Camila Duarte</strong>
+                <span>Ipiranga</span>
+              </figcaption>
+            </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Matrícula</span>
+            <h2>Material, reposição e certificação</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Preciso ter instrumento na primeira aula?</summary>
+              <div class="faq-item__body">Não. A escola empresta violão, guitarra, teclado e bateria durante a aula.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Aceitam adultos que nunca tocaram?</summary>
+              <div class="faq-item__body">Sim, mais da metade dos nossos alunos começou depois dos 25 anos.</div>
+            </details>
+            <details class="faq-item">
+              <summary>O aluno escolhe o repertório?</summary>
+              <div class="faq-item__body">Sim, adaptamos as músicas que você gosta ao seu momento técnico.</div>
+            </details>
+            <details class="faq-item">
+              <summary>O estúdio pode ser usado para treinar?</summary>
+              <div class="faq-item__body">Alunos matriculados têm uma hora semanal gratuita mediante agendamento.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Agendar aula teste</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Rua Sena Madureira, 420, Vila Mariana, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Segunda a sábado, 9h às 21h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 5084 9120</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Henrique Matos, Músico e diretor</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-notas-escola">Seu nome</label>
+                <input id="nome-notas-escola" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-notas-escola">Telefone ou email</label>
+                <input id="contato-notas-escola" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-notas-escola">Interesse principal</label>
+              <select id="opcao-notas-escola" name="opcao">
+                <option value="Violão e guitarra">Violão e guitarra (R$ 240)</option><option value="Teclado e piano">Teclado e piano (R$ 240)</option><option value="Bateria">Bateria (R$ 270)</option><option value="Banda de alunos">Banda de alunos (R$ 160)</option><option value="Gravação em casa">Gravação em casa (R$ 310)</option><option value="Musicalização">Musicalização (R$ 220)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-notas-escola">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-notas-escola" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Agendar aula teste</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 </main>
 
 <footer class="site-footer">
-  <div class="wrap footer-grid">
-    <div>
-      <a class="brand" href="index.html">
-        <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64">
-        Notas
-      </a>
-      <p class="footer__p">Banco de erros, revisão espaçada e sala de estudo. Vila Mariana,
-        São Paulo.</p>
+  <div class="wrap">
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Notas</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Cursos</a>
+        <a href="#agenda">Calendário</a>
+        <a href="#equipe">Docentes</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </div>
     </div>
-    <div>
-      <h4>Página</h4>
-      <ul>
-        <li><a href="#metodo">O método</a></li>
-        <li><a href="#banco">Banco de erros</a></li>
-        <li><a href="#planos">Planos</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Contato</h4>
-      <ul>
-        <li><a href="tel:+551150824170">(11) 5082-4170</a></li>
-        <li><a href="mailto:sala@notasestudo.com.br">sala@notasestudo.com.br</a></li>
-      </ul>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Notas é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Escola de música · Vila Mariana, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
     </div>
   </div>
-  <p class="demo-notice">Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-    depoimentos são fictícios.</p>
 </footer>
 
-<a class="demo-chip" href="../../index.html">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H6"/><path d="m11 19-7-7 7-7"/></svg>
-  Voltar ao mostruário
-</a>
-
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

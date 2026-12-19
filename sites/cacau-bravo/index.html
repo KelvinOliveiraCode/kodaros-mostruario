@@ -1,288 +1,412 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-mode="light" data-style="atelier">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cacau Bravo — chocolate bean-to-bar na Vila Madalena | São Paulo</title>
-<meta name="description" content="Chocolate bean-to-bar na Vila Madalena. Cacau de quatro fazendas do sul da Bahia, fermentação de seis dias e barra de 70 g a R$ 28. Atelier de temperagem aos sábados.">
+<title>Cacau Bravo, Chocolate bean to bar</title>
+<meta name="description" content="Cacau Bravo: Chocolate feito da amêndoa à barra. Chocolate bean to bar em Vila Madalena, São Paulo. Barra 70 g R$ 28.">
+<meta name="theme-color" content="#f0e3d9">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Nunito+Sans:wght@300;400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/css/kit.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="masthead masthead--sticky cb-head">
-  <div class="wrap cb-head__in">
-    <a class="brand cb-brand" href="index.html">
-      <img class="brand__mark" src="assets/mark.svg" alt="" width="64" height="64" aria-hidden="true">
-      <span class="cb-brand__txt">Cacau Bravo</span>
+<header class="site-header">
+  <div class="site-header__bar">
+    <a class="brand" href="#conteudo" aria-label="Cacau Bravo, início">
+      <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+      <span class="brand__name">Cacau Bravo</span>
     </a>
-    <nav class="nav cb-nav" aria-label="Principal">
-      <a href="#cacau">O cacau</a>
-      <a href="#produtos">Barras</a>
-      <a href="#taller">Atelier</a>
-      <a href="#local">Loja</a>
-      <a href="#contato">Atacado</a>
+    <nav class="site-nav" aria-label="Seções">
+      <a href="#catalogo">Cardápio</a>
+      <a href="#agenda">Horários</a>
+      <a href="#equipe">Cozinha</a>
+      <a href="#duvidas">Dúvidas</a>
     </nav>
-    <p class="cb-head__tag mono">Vila Madalena · ter a dom, 10h–19h</p>
+    <div class="header-actions">
+      <a class="nav-cta" href="#contato">Ver catálogo</a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="drawer-cacau-bravo">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
-<main id="conteudo">
+<div class="mobile-drawer" id="drawer-cacau-bravo">
+  <nav aria-label="Menu mobile">
+    <a href="#catalogo">Cardápio</a>
+    <a href="#agenda">Horários</a>
+    <a href="#equipe">Cozinha</a>
+    <a href="#depoimentos">Clientes</a>
+    <a href="#duvidas">Dúvidas</a>
+  </nav>
+  <div class="mobile-drawer__foot">
+    <a class="btn btn--primary" href="#contato">Ver catálogo</a>
+    <a class="btn btn--outline" href="../../index.html">Voltar ao mostruário</a>
+  </div>
+</div>
 
-  <section class="cb-hero" aria-labelledby="cb-h">
-    <div class="wrap cb-hero__in">
-      <p class="eyebrow cb-eyebrow">Bean-to-bar · lote 41 · safra 2024</p>
-      <h1 id="cb-h" class="cb-hero__title">Da amêndoa à barra, com 70% de cacau</h1>
-      <p class="lede cb-hero__lede">Cacau de quatro fazendas do sul da Bahia, seis dias de
-        fermentação em caixa de madeira e 48 horas de concha. A barra de 70 g sai por R$ 28.</p>
-      <div class="cluster cb-hero__acts">
-        <a class="btn" href="#produtos">Ver as barras</a>
-        <a class="link-arrow cb-hero__link" href="#cacau">Como o cacau é fermentado
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
-        </a>
-      </div>
-
-      <div class="cb-plate">
-        <img class="cb-plate__img" src="assets/hero.svg" alt="Composição abstrata em marrom cacau e dourado: painel gráfico da Cacau Bravo" width="1200" height="900" fetchpriority="high">
-        <ul class="cb-plate__spec">
-          <li><span class="mono cb-plate__k">Lote</span>41 · safra 2024</li>
-          <li><span class="mono cb-plate__k">Origem</span>Uruçuca, Bahia</li>
-          <li><span class="mono cb-plate__k">Cacau</span>70%</li>
-          <li><span class="mono cb-plate__k">Peso</span>70 g</li>
-        </ul>
-      </div>
+<main id="conteudo" tabindex="-1">
+  
+      <section class="hero">
+        <div class="wrap">
+          <div class="hero__grid hero__grid--aside">
+            <div>
+              <p class="eyebrow">Alimentação · Vila Madalena, São Paulo</p>
+              <nav class="aside-index" aria-label="Navegação rápida">
+                <a href="#catalogo"><span>01</span> Cardápio</a>
+                <a href="#agenda"><span>02</span> Horários</a>
+                <a href="#equipe"><span>03</span> Cozinha</a>
+                <a href="#duvidas"><span>04</span> Dúvidas</a>
+                <a href="#contato"><span>05</span> Ver catálogo</a>
+              </nav>
+            </div>
+            <div>
+              
+    <div class="meta-line">
+      <span class="meta-accent">Alimentação</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Chocolate bean to bar</span>
+      <span class="meta-sep" aria-hidden="true">·</span>
+      <span>Vila Madalena, São Paulo</span>
     </div>
-  </section>
-
-  <section class="sec cb-cacau" id="cacau">
-    <div class="wrap">
-      <div class="sec__head cb-sec-head">
-        <h2>O caminho entre a cabaça e a barra</h2>
-        <p class="lede">Quatro fazendas, quatro produtores com nome e telefone na nossa lista. O
-          cacau chega em amêndoa crua, em sacas de 60 kg, e é torrado aqui na loja.</p>
-      </div>
-
-      <div class="feature-rows cb-rows">
-        <article class="feature-rows__item">
-          <figure class="cb-row__fig">
-            <img src="assets/work-2.svg" alt="Composição abstrata em marrom e dourado sobre fermentação de cacau" width="1200" height="900" loading="lazy">
-            <figcaption class="mono">Caixa de fermentação · 6 dias · virada a cada 24 h</figcaption>
-          </figure>
-          <div class="cb-row__body">
-            <p class="cb-row__step mono">Etapa 01</p>
-            <h3>Fermentação de seis dias em caixa de madeira</h3>
-            <p>A cabaça é aberta no campo e a amêndoa vai com a polpa para a caixa de cedro, coberta
-              com folha de bananeira. A massa chega a 48 °C no terceiro dia; o pH cai de 5,2 para
-              4,6. Sem essa queda, o chocolate fica com gosto de amido.</p>
-            <p class="cb-row__meta mono">Seu Domingos Alves · Uruçuca · 4,2 ha</p>
+              <h1 class="hero__title">Chocolate feito da amêndoa à barra</h1>
+              <p class="hero__lede">Barras com origem identificada no sul da Bahia, torra própria e açúcar orgânico.</p>
+              
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="#contato">Ver catálogo</a>
+      <a class="btn btn--outline" href="#catalogo">Cardápio</a>
+    </div>
+              
+    <figure class="hero__media">
+      <img src="hero.jpg" alt="Cacau Bravo, Chocolate bean to bar" width="960" height="540" referrerpolicy="no-referrer">
+    </figure>
+            </div>
           </div>
-        </article>
-
-        <article class="feature-rows__item">
-          <figure class="cb-row__fig">
-            <img src="assets/work-4.svg" alt="Composição abstrata em marrom e dourado sobre secagem de cacau" width="1200" height="900" loading="lazy">
-            <figcaption class="mono">Barcaça coberta · 12 dias · 4 viradas por dia</figcaption>
-          </figure>
-          <div class="cb-row__body">
-            <p class="cb-row__step mono">Etapa 02</p>
-            <h3>Doze dias de secagem até 7% de umidade</h3>
-            <p>As amêndoas secam em barcaça coberta, viradas quatro vezes por dia com rodinho de
-              madeira. Sai com 7% de umidade e vai para saco de juta, sem aditivo, direto para a
-              nossa bancada na Vila Madalena.</p>
-            <p class="cb-row__meta mono">Dona Marlene Santos · Ilhéus · 6,8 ha</p>
+          
+    <dl class="hero__facts">
+      
+        <div class="fact-item">
+          <dt>Origem</dt>
+          <dd>Sul da Bahia</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Concentração</dt>
+          <dd>50% a 85%</dd>
+        </div>
+        <div class="fact-item">
+          <dt>Produção</dt>
+          <dd>Lote artesanal</dd>
+        </div>
+    </dl>
+        </div>
+      </section>
+  
+    <section class="section section--alt" id="catalogo">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Cardápio</span>
+            <h2>Pratos, bebidas e valores da casa</h2>
           </div>
-        </article>
-      </div>
-
-      <ul class="stat-strip cb-strip">
-        <li class="stat">
-          <p class="stat__value">31,5 °C</p>
-          <p class="stat__label mono">temperagem no mármore</p>
-        </li>
-        <li class="stat">
-          <p class="stat__value">48 h</p>
-          <p class="stat__label mono">de concha por lote</p>
-        </li>
-        <li class="stat">
-          <p class="stat__value">40 kg</p>
-          <p class="stat__label mono">de amêndoa por fornada</p>
-        </li>
-        <li class="stat">
-          <p class="stat__value">4</p>
-          <p class="stat__label mono">fazendas fornecedoras</p>
-        </li>
-      </ul>
-    </div>
-  </section>
-
-  <section class="sec cb-produtos" id="produtos">
-    <div class="wrap">
-      <div class="sec__head cb-sec-head cb-produtos__head">
-        <h2>Quatro barras e o que mais sai da bancada</h2>
-        <p class="lede">Todas de 70 g, com a porcentagem na frente e a fazenda no verso. A
-          porcentagem é de cacau na massa total, não de "sabor de chocolate".</p>
-      </div>
-
-      <ul class="cb-bars">
-        <li class="cb-bar">
-          <p class="cb-bar__pct">70<span>%</span></p>
-          <h3 class="cb-bar__name">Uruçuca</h3>
-          <p class="cb-bar__desc">Uma fazenda só, seis dias de fermentação. Amargor redondo, castanha
-            do Pará e fruta seca no fim.</p>
-          <p class="cb-bar__meta mono">70 g · lote 41</p>
-          <p class="cb-bar__price mono">R$ 28</p>
-        </li>
-        <li class="cb-bar">
-          <p class="cb-bar__pct">75<span>%</span></p>
-          <h3 class="cb-bar__name">Serra do Conduru</h3>
-          <p class="cb-bar__desc">Amêndoa da reserva de Mata Atlântica. Acidez de fruta cítrica e
-            final mais longo, com 48 h de concha.</p>
-          <p class="cb-bar__meta mono">70 g · lote 38</p>
-          <p class="cb-bar__price mono">R$ 32</p>
-        </li>
-        <li class="cb-bar">
-          <p class="cb-bar__pct">85<span>%</span></p>
-          <h3 class="cb-bar__name">Bahia Sul</h3>
-          <p class="cb-bar__desc">Sem açúcar adicionado além do da própria amêndoa. Seco, com nota
-            de café torrado e tabaco. Não é barra de sobremesa.</p>
-          <p class="cb-bar__meta mono">70 g · lote 44</p>
-          <p class="cb-bar__price mono">R$ 34</p>
-        </li>
-        <li class="cb-bar">
-          <p class="cb-bar__pct">62<span>%</span></p>
-          <h3 class="cb-bar__name">Ao leite de cabra</h3>
-          <p class="cb-bar__desc">Leite de cabra da Serra da Mantiqueira em pó, 18% de açúcar
-            demerara. A barra que a gente dá para quem diz não gostar de amargo.</p>
-          <p class="cb-bar__meta mono">70 g · lote 45</p>
-          <p class="cb-bar__price mono">R$ 30</p>
-        </li>
-      </ul>
-
-      <div class="cb-outros">
-        <div class="cb-outros__col">
-          <h3 class="cb-outros__title">O que mais sai</h3>
-          <ul class="price-list cb-outros__list">
-            <li><span>Caixa com as quatro barras<small>70 g cada, caixa de papelão</small></span><b>R$ 108</b></li>
-            <li><span>Praliné de castanha<small>seis unidades, 62% ao leite</small></span><b>R$ 22</b></li>
-            <li><span>Nibs tostados<small>60 g, para iogurte e café</small></span><b>R$ 18</b></li>
-            <li><span>Bebida de cacau<small>250 g, 100% cacau em pó</small></span><b>R$ 46</b></li>
-            <li><span>Pasta de cacau<small>200 g, para brigadeiro</small></span><b>R$ 38</b></li>
-          </ul>
+          <p class="section__lead">Barra 70 g R$ 28. Filtre por categoria para consultar o que entra em cada opção.</p>
         </div>
-        <div class="cb-outros__col cb-outros__note">
-          <h3 class="cb-outros__title">Como a barra é feita</h3>
-          <ol class="cb-index">
-            <li>Torra de 22 minutos a 120 °C, amêndoa por amêndoa na classificadora.</li>
-            <li>Quebra e separação da casca; a nib vai para o moinho de granito.</li>
-            <li>48 horas de concha, com 30% de manteiga de cacau da mesma safra.</li>
-            <li>Temperagem no mármore a 31,5 °C, moldagem e 20 minutos na câmara a 12 °C.</li>
-          </ol>
+
+        <div class="tab-bar" role="tablist" aria-label="Filtrar opções" data-filter-bar="grid-cacau-bravo">
+          <button class="tab-btn" type="button" role="tab" aria-selected="true" data-filter="todos">Todos</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Barras">Barras</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Confeitaria">Confeitaria</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Oficina">Oficina</button><button class="tab-btn" type="button" role="tab" aria-selected="false" data-filter="Cafeteria">Cafeteria</button>
+        </div>
+
+        <div class="cards-grid" id="grid-cacau-bravo">
+          
+            <article class="item-card" data-group="Barras">
+              <div class="item-card__meta">
+                <span>Barras</span>
+                <span>70 g</span>
+              </div>
+              <h3>70% Ilhéus Clássico</h3>
+              <p>Notas de amêndoa tostada, acidez suave e textura firme.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 28</span>
+                <span class="item-card__detail">Cacau Bravo</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Barras">
+              <div class="item-card__meta">
+                <span>Barras</span>
+                <span>70 g</span>
+              </div>
+              <h3>85% Intenso</h3>
+              <p>Pouco açúcar e final prolongado de frutas secas e café.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 30</span>
+                <span class="item-card__detail">Cacau Bravo</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Barras">
+              <div class="item-card__meta">
+                <span>Barras</span>
+                <span>70 g</span>
+              </div>
+              <h3>55% Leite de Castanha</h3>
+              <p>Versão cremosa feita sem derivados de leite animal.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 32</span>
+                <span class="item-card__detail">Cacau Bravo</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Confeitaria">
+              <div class="item-card__meta">
+                <span>Confeitaria</span>
+                <span>180 g</span>
+              </div>
+              <h3>Praliné de castanha do Pará</h3>
+              <p>Pasta densa para passar no pão ou usar em receitas doces.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 44</span>
+                <span class="item-card__detail">Cacau Bravo</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Oficina">
+              <div class="item-card__meta">
+                <span>Oficina</span>
+                <span>60 min</span>
+              </div>
+              <h3>Degustação de origem</h3>
+              <p>Prova comentada do grão torrado ao chocolate temperado.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 85</span>
+                <span class="item-card__detail">Cacau Bravo</span>
+              </div>
+            </article>
+            <article class="item-card" data-group="Cafeteria">
+              <div class="item-card__meta">
+                <span>Cafeteria</span>
+                <span>120 ml</span>
+              </div>
+              <h3>Chocolate quente denso</h3>
+              <p>Barra 70% derretida em leite fresco ou vegetal.</p>
+              <div class="item-card__foot">
+                <span class="item-card__price price-val">R$ 19</span>
+                <span class="item-card__detail">Cacau Bravo</span>
+              </div>
+            </article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="band cb-taller" id="taller">
-    <div class="wrap cb-taller__in">
-      <div class="cb-taller__head">
-        <p class="eyebrow">Sábados, 9h às 12h</p>
-        <h2>Atelier de temperagem, seis pessoas por turma</h2>
-        <p class="lede">Três horas com a bancada aberta: você torra, moe e tempera 400 g de cacau.
-          Sai com seis barras de 70 g etiquetadas com o seu lote.</p>
-        <ul class="cb-taller__facts">
-          <li><span class="mono">Valor</span>R$ 320 por pessoa</li>
-          <li><span class="mono">Turma</span>6 pessoas, a partir de 16 anos</li>
-          <li><span class="mono">Levar</span>avental fechado e sapato fechado</li>
-          <li><span class="mono">Inclui</span>café coado e a caixa com as seis barras</li>
-        </ul>
-        <a class="btn cb-btn-ghost" href="#contato">Guardar uma vaga</a>
+    <section class="section" id="agenda">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Abertura</span>
+            <h2>Horários de salão e retirada</h2>
+          </div>
+          <p class="section__lead">Terça a domingo, 10h às 19h. Atendimento em Vila Madalena, São Paulo.</p>
+        </div>
+        <div class="table-scroll">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th>Etapa ou dia</th>
+                <th>Janela</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><strong>Terça a sexta</strong></td>
+                  <td class="is-gold">10h às 19h</td>
+                  <td>Loja e balcão de bebida quente</td>
+                </tr>
+                <tr>
+                  <td><strong>Sábado</strong></td>
+                  <td class="is-gold">10h às 19h</td>
+                  <td>Oficina guiada às 15h</td>
+                </tr>
+                <tr>
+                  <td><strong>Domingo</strong></td>
+                  <td class="is-gold">11h às 17h</td>
+                  <td>Retirada de caixas presente</td>
+                </tr>
+                <tr>
+                  <td><strong>Envio</strong></td>
+                  <td class="is-gold">Todo o Brasil</td>
+                  <td>Embalagem térmica no verão</td>
+                </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
-      <table class="schedule cb-taller__table">
-        <caption class="visually-hidden">Próximas turmas do atelier</caption>
-        <thead>
-          <tr><th scope="col">Data</th><th scope="col">Tema da bancada</th><th scope="col">Vagas</th></tr>
-        </thead>
-        <tbody>
-          <tr><td>16/11</td><td>Temperagem no mármore e curva de 31,5 °C</td><td>2 vagas</td></tr>
-          <tr><td>23/11</td><td>Barra de 85%: açúcar, acidez e concha</td><td>esgotado</td></tr>
-          <tr><td>30/11</td><td>Praliné de castanha e recheio de ganache</td><td>5 vagas</td></tr>
-          <tr><td>07/12</td><td>Barras para presente, molde e etiqueta</td><td>6 vagas</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
+    </section>
 
-  <section class="sec cb-local" id="local">
-    <div class="wrap cb-local__in">
-      <div class="cb-local__txt">
-        <h2>Rua Girassol, 512 — Vila Madalena</h2>
-        <p class="lede">Bancada de mármore na frente, forno e câmara fria atrás. Dá para ver a
-          temperagem pela vitrine; na quinta é dia de fornada cheia.</p>
-        <dl class="cb-hours">
-          <dt>Terça a sexta</dt><dd class="mono">10h – 19h</dd>
-          <dt>Sábado</dt><dd class="mono">10h – 19h</dd>
-          <dt>Domingo</dt><dd class="mono">11h – 16h</dd>
-          <dt>Segunda</dt><dd class="mono">fechado (fornada)</dd>
-        </dl>
-        <p class="cb-local__note mono">Metrô Fradique Coutinho a 700 m · prova de quatro barras R$ 20,
-          abatida na compra de três.</p>
+    <section class="section section--alt" id="depoimentos">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Clientes</span>
+            <h2>Quem já sentou à mesa</h2>
+          </div>
+        </div>
+        <div class="quotes-grid">
+          
+            <figure class="quote-card">
+              <blockquote>O 70% não tem amargor queimado. Dá para sentir o sabor da fruta logo na primeira mordida.</blockquote>
+              <figcaption>
+                <strong>Helena Costa</strong>
+                <span>Vila Madalena</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>A versão com castanha do Pará resolveu minha busca por chocolate sem lactose que realmente é bom.</blockquote>
+              <figcaption>
+                <strong>Marcos Vinícius</strong>
+                <span>Pinheiros</span>
+              </figcaption>
+            </figure>
+            <figure class="quote-card">
+              <blockquote>O chocolate quente da loja é denso na medida certa, não é achocolatado doce.</blockquote>
+              <figcaption>
+                <strong>Bianca Alves</strong>
+                <span>Perdizes</span>
+              </figcaption>
+            </figure>
+        </div>
       </div>
-      <div class="cb-local__gal">
-        <figure>
-          <img src="assets/work-1.svg" alt="Composição abstrata em marrom cacau, painel gráfico da Cacau Bravo" width="900" height="1200" loading="lazy">
-        </figure>
-        <figure>
-          <img src="assets/work-3.svg" alt="Composição abstrata em dourado e cacau, painel gráfico da Cacau Bravo" width="900" height="1200" loading="lazy">
-        </figure>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="band band--dark cb-contato" id="contato">
-    <div class="wrap cb-contato__in">
-      <div>
-        <h2>Atacado para cafés e restaurantes</h2>
-        <p class="lede">Mínimo de 40 barras por pedido, entrega em São Paulo em três dias úteis e
-          etiqueta com a sua marca a partir de 200 unidades. Quem responde é a Nadia Ferraz.</p>
-        <p class="cb-contato__mail mono"><a href="mailto:pedidos@cacaubravo.com.br">pedidos@cacaubravo.com.br</a></p>
+    <section class="section" id="equipe">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Cozinha</span>
+            <h2>Quem assina o preparo diário</h2>
+          </div>
+          <p class="section__lead">Equipe identificada com atuação direta no dia a dia de Cacau Bravo.</p>
+        </div>
+        <div class="team-grid cards-grid--2">
+          
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">LC</div>
+              <h3>Lígia Carvalho</h3>
+              <p class="team-card__role">Fundadora</p>
+              <p>Trabalha direto com fazendas familiares em Ilhéus e Itacaré.</p>
+            </article>
+            <article class="team-card">
+              <div class="team-card__init" aria-hidden="true">TF</div>
+              <h3>Tomás Ferreira</h3>
+              <p class="team-card__role">Conchagem</p>
+              <p>Acompanha moagem em pedra por 48 horas e temperagem das barras.</p>
+            </article>
+        </div>
       </div>
-      <ul class="cb-tiers">
-        <li><span class="mono">40 a 99 barras</span><b>R$ 21 cada</b></li>
-        <li><span class="mono">100 a 199 barras</span><b>R$ 19 cada</b></li>
-        <li><span class="mono">200 ou mais</span><b>R$ 17 cada</b></li>
-        <li><span class="mono">Etiqueta própria</span><b>a partir de 200</b></li>
-      </ul>
-    </div>
-  </section>
+    </section>
 
+    <section class="section section--alt" id="duvidas">
+      <div class="wrap">
+        <div class="section__head">
+          <div>
+            <span class="eyebrow">Informações</span>
+            <h2>Reservas, alergênicos e entrega</h2>
+          </div>
+        </div>
+        <div class="faq-list">
+          
+            <details class="faq-item">
+              <summary>Vocês usam manteiga de cacau extra ou gordura vegetal?</summary>
+              <div class="faq-item__body">Somente cacau, manteiga de cacau pura e açúcar orgânico.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Os produtos contêm glúten?</summary>
+              <div class="faq-item__body">Não trabalhamos com farinha de trigo na oficina de chocolate.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Qual a validade das barras?</summary>
+              <div class="faq-item__body">Nove meses guardadas longe de calor e umidade.</div>
+            </details>
+            <details class="faq-item">
+              <summary>Como participar da degustação de sábado?</summary>
+              <div class="faq-item__body">As vagas são limitadas a dez pessoas e podem ser reservadas pelo formulário.</div>
+            </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contato">
+      <div class="wrap">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow">Contato e atendimento</span>
+            <h2 class="contact-heading">Ver catálogo</h2>
+            <p class="section__lead contact-lead">Envie sua mensagem pelo formulário de demonstração ou confira endereço e horário abaixo.</p>
+            <dl class="contact-info">
+              <div class="info-block"><dt>Endereço</dt><dd>Rua Aspicuelta, 290, Vila Madalena, São Paulo</dd></div>
+              <div class="info-block"><dt>Horário</dt><dd>Terça a domingo, 10h às 19h</dd></div>
+              <div class="info-block"><dt>Contato direto</dt><dd class="num">(11) 3031 8045</dd></div>
+              <div class="info-block"><dt>Responsável</dt><dd>Lígia Carvalho, Mestre chocolateira</dd></div>
+            </dl>
+          </div>
+          <form class="demo-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="nome-cacau-bravo">Seu nome</label>
+                <input id="nome-cacau-bravo" name="nome" type="text" placeholder="Como podemos te chamar" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="contato-cacau-bravo">Telefone ou email</label>
+                <input id="contato-cacau-bravo" name="contato" type="text" placeholder="(11) 90000 0000" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="opcao-cacau-bravo">Interesse principal</label>
+              <select id="opcao-cacau-bravo" name="opcao">
+                <option value="70% Ilhéus Clássico">70% Ilhéus Clássico (R$ 28)</option><option value="85% Intenso">85% Intenso (R$ 30)</option><option value="55% Leite de Castanha">55% Leite de Castanha (R$ 32)</option><option value="Praliné de castanha do Pará">Praliné de castanha do Pará (R$ 44)</option><option value="Degustação de origem">Degustação de origem (R$ 85)</option><option value="Chocolate quente denso">Chocolate quente denso (R$ 19)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mensagem-cacau-bravo">Mensagem ou preferência de horário</label>
+              <textarea id="mensagem-cacau-bravo" name="mensagem" placeholder="Conte brevemente o que procura ou o melhor período para retorno."></textarea>
+            </div>
+            <button class="btn btn--primary" type="submit">Ver catálogo</button>
+            <div class="form-feedback" hidden role="status" aria-live="polite"></div>
+            <p class="form-note">Formulário ilustrativo do mostruário Kodaros. Nenhum dado é transmitido ou armazenado.</p>
+          </form>
+        </div>
+      </div>
+    </section>
 </main>
 
-<footer class="site-footer cb-foot">
-  <div class="wrap cb-foot__in">
-    <div>
-      <p class="cb-foot__name">Cacau Bravo</p>
-      <p class="mono cb-foot__small">Chocolate bean-to-bar e café especial<br>Vila Madalena, São Paulo</p>
-    </div>
-    <address class="cb-foot__addr">
-      Rua Girassol, 512 — Vila Madalena<br>
-      (11) 3814-9022 · CNPJ 34.115.660/0001-08
-    </address>
-    <p class="mono cb-foot__small">Ter a dom, 10h às 19h<br>Domingo até 16h</p>
-  </div>
+<footer class="site-footer">
   <div class="wrap">
-    <p class="demo-notice">Página de demonstração criada pela Kodaros. Nome, endereço, preços e
-      depoimentos são fictícios.</p>
+    <div class="site-footer__top">
+      <div class="brand">
+        <img class="brand__mark" src="mark.svg" alt="" width="28" height="28">
+        <span class="brand__name">Cacau Bravo</span>
+      </div>
+      <div class="site-footer__links">
+        <a href="#catalogo">Cardápio</a>
+        <a href="#agenda">Horários</a>
+        <a href="#equipe">Cozinha</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+      </div>
+    </div>
+    <p class="demo-notice">
+      Página de demonstração do mostruário Kodaros. Cacau Bravo é um negócio fictício criado para exibir identidade visual, tipografia, estrutura por nicho e redação. Endereço, telefone, preços, nomes e relatos são ilustrativos.
+    </p>
+    <div class="site-footer__bottom">
+      <span>Chocolate bean to bar · Vila Madalena, São Paulo</span>
+      <a class="demo-chip" href="../../index.html">Voltar ao mostruário</a>
+    </div>
   </div>
 </footer>
 
-<a class="demo-chip" href="../../index.html">
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 19 3 12l7-7"/><path d="M3 12h18"/></svg>
-  Voltar ao mostruário
-</a>
-
+<script src="../../assets/js/site.js"></script>
 </body>
 </html>

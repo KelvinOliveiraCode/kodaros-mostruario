@@ -1,0 +1,26 @@
+/* Brilho Auto: tema dark, estilo editorial. */
+:root {
+  --k-bg: #0d1c1e;
+  --k-surface: #14292c;
+  --k-surface-strong: #1c393c;
+  --k-fg: #e9f2f4;
+  --k-muted: #91adb5;
+  --k-line: #284a4e;
+  --k-accent: #5bc3bb;
+  --k-accent-2: #e7b569;
+  --k-accent-neutral: #91adb5;
+  --k-ink: #0d1a1f;
+  --k-hdr: rgba(13, 28, 30, 0.88);
+  --k-status: #e7b569;
+  --k-font-display: "Merriweather", Georgia, system-ui, sans-serif;
+  --k-font-body: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}

@@ -1,0 +1,26 @@
+/* Trilha Serra: tema dark, estilo swiss. */
+:root {
+  --k-bg: #0d0f0b;
+  --k-surface: #171a14;
+  --k-surface-strong: #21261c;
+  --k-fg: #eef2e8;
+  --k-muted: #a2ad95;
+  --k-line: #333a2c;
+  --k-accent: #cdd064;
+  --k-accent-2: #8ebb89;
+  --k-accent-neutral: #a2ad95;
+  --k-ink: #161a12;
+  --k-hdr: rgba(13, 15, 11, 0.88);
+  --k-status: #8ebb89;
+  --k-font-display: "Archivo", Georgia, system-ui, sans-serif;
+  --k-font-body: "Albert Sans", ui-sans-serif, system-ui, sans-serif;
+  --k-font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.site-page {
+  background: var(--k-bg);
+}
+
+.demo-notice {
+  color: var(--k-muted);
+}
